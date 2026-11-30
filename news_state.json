@@ -2,138 +2,138 @@
   "version": "Gaming News Bot",
   "feeds": {
     "https://feeds.ign.com/ign/all": {
-      "etag": "W/\"23c01-8cbf40qKhfuJvjxJc62NLlCe1PU\"",
+      "etag": "W/\"1e824-p3fyvb+1XJsTcXSEUEWZDMilGQY\"",
       "last_modified": null,
-      "last_checked": "2026-11-29T23:26:15.958989+06:00",
+      "last_checked": "2026-11-30T15:27:59.597306+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gamespot.com/feeds/mashup/": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-11-29T23:26:16.130657+06:00",
+      "last_checked": "2026-11-30T15:27:59.797202+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "\"6b0c600c-92f\"",
-      "last_modified": "Sun, 29 Nov 2026 17:25:32 GMT",
-      "last_checked": "2026-11-29T23:26:16.553940+06:00",
+      "etag": "\"6b0d410d-92f\"",
+      "last_modified": "Mon, 30 Nov 2026 09:25:33 GMT",
+      "last_checked": "2026-11-30T15:28:00.253176+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.eurogamer.net/?format=rss": {
       "etag": null,
-      "last_modified": "Sun, 29 Nov 2026 16:44:40 GMT",
-      "last_checked": "2026-11-29T23:26:16.801768+06:00",
+      "last_modified": "Mon, 30 Nov 2026 09:25:50 GMT",
+      "last_checked": "2026-11-30T15:28:00.505470+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gematsu.com/feed": {
-      "etag": "\"bbdf27de1eef945fc6bef42f4111ad63\"",
-      "last_modified": "Sun, 29 Nov 2026 17:05:06 GMT",
-      "last_checked": "2026-11-29T23:26:17.075917+06:00",
+      "etag": "W/\"61c263228bd6669ad4f5197c343bdb34\"",
+      "last_modified": "Mon, 30 Nov 2026 06:52:52 GMT",
+      "last_checked": "2026-11-30T15:28:00.826065+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.pcgamer.com/feeds.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-11-29T23:26:17.292914+06:00",
+      "last_checked": "2026-11-30T15:28:01.067379+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.polygon.com/rss/index.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-11-29T23:26:18.088821+06:00",
+      "last_checked": "2026-11-30T15:28:02.050343+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://kotaku.com/rss": {
-      "etag": "W/\"175e3ea5a0a4079433075505a2e24a0c\"",
-      "last_modified": "Sun, 29 Nov 2026 15:15:45 GMT",
-      "last_checked": "2026-11-29T23:26:18.316554+06:00",
+      "etag": "W/\"82ae72f654f1c1ab1a45d94612d4f732\"",
+      "last_modified": "Mon, 30 Nov 2026 08:22:09 GMT",
+      "last_checked": "2026-11-30T15:28:02.245119+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gamesradar.com/feeds.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-11-29T23:26:18.487245+06:00",
+      "last_checked": "2026-11-30T15:28:02.403428+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "http://feeds.feedburner.com/RockPaperShotgun": {
       "etag": null,
       "last_modified": "Sun, 29 Nov 2026 11:36:38 GMT",
-      "last_checked": "2026-11-29T23:26:19.029756+06:00",
+      "last_checked": "2026-11-30T15:28:02.958349+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gamedeveloper.com/rss.xml": {
       "etag": null,
-      "last_modified": "Sun, 29 Nov 2026 17:26:19 GMT",
-      "last_checked": "2026-11-29T23:26:19.957836+06:00",
+      "last_modified": "Mon, 30 Nov 2026 09:28:03 GMT",
+      "last_checked": "2026-11-30T15:28:03.614360+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"184413f06dafbfbb45fbd25ab91ac4ed\"",
-      "last_modified": "Sun, 29 Nov 2026 14:36:57 GMT",
-      "last_checked": "2026-11-29T23:26:20.078848+06:00",
+      "etag": "W/\"17db5bc648a5e1b2ccc7f1e28d8b252c\"",
+      "last_modified": "Sun, 29 Nov 2026 21:05:18 GMT",
+      "last_checked": "2026-11-30T15:28:03.697574+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.nintendolife.com/feeds/latest": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-11-29T23:26:20.455392+06:00",
+      "last_checked": "2026-11-30T15:28:04.143223+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.pushsquare.com/feeds/latest": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-11-29T23:26:20.753613+06:00",
+      "last_checked": "2026-11-30T15:28:04.373049+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.purexbox.com/feeds/latest": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-11-29T23:26:21.130250+06:00",
+      "last_checked": "2026-11-30T15:28:04.801916+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.shacknews.com/feed": {
-      "last_checked": "2026-11-29T23:26:21.369268+06:00",
-      "fail_count": 202,
+      "last_checked": "2026-11-30T15:28:04.968856+06:00",
+      "fail_count": 203,
       "alerted": true
     },
     "https://www.siliconera.com/feed/": {
-      "etag": "W/\"b904a47c50962094ab150d6d34a7fc45\"",
-      "last_modified": "Sun, 29 Nov 2026 14:00:18 GMT",
-      "last_checked": "2026-11-29T23:26:21.555786+06:00",
+      "etag": "W/\"b927bf817a49387ec0e1678b780d9062\"",
+      "last_modified": "Sun, 29 Nov 2026 20:00:09 GMT",
+      "last_checked": "2026-11-30T15:28:05.127820+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.vg247.com/feed": {
       "etag": null,
       "last_modified": "Tue, 02 Jun 2026 08:41:21 GMT",
-      "last_checked": "2026-11-29T23:26:21.733440+06:00",
+      "last_checked": "2026-11-30T15:28:05.328599+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://techraptor.net/gaming/rss.xml": {
-      "last_checked": "2026-11-29T23:26:21.915570+06:00",
-      "fail_count": 202,
+      "last_checked": "2026-11-30T15:28:05.549991+06:00",
+      "fail_count": 203,
       "alerted": true
     },
     "https://www.escapistmagazine.com/v2/feed/": {
-      "etag": "W/\"986643a05fb3ab4a13b288d677dba2af\"",
-      "last_modified": "Sun, 29 Nov 2026 06:13:10 GMT",
-      "last_checked": "2026-11-29T23:26:22.191586+06:00",
+      "etag": "W/\"6e32ca68b4ec0a3ccfbb87a5ccf61f5b\"",
+      "last_modified": "Mon, 30 Nov 2026 07:13:12 GMT",
+      "last_checked": "2026-11-30T15:28:05.650098+06:00",
       "fail_count": 0,
       "alerted": false
     }
@@ -170,38 +170,6 @@
       "status": "pending",
       "first_seen": "2026-11-25T02:59:29.821452+06:00",
       "last_seen": "2026-11-28T23:22:37.654877+06:00"
-    },
-    "polygon.com/torchwood-remains-the-best-doctor-who-spin-off": {
-      "title": "20 Years Later, One of TV’s Greatest Sci-Fi Franchises Still Hasn’t Topped Its Riskiest Spin-Off",
-      "url": "https://www.polygon.com/torchwood-remains-the-best-doctor-who-spin-off/",
-      "canonical": "polygon.com/torchwood-remains-the-best-doctor-who-spin-off",
-      "published_dt": "2026-11-26T15:00:17+06:00",
-      "published_date": "2026-11-26T15:00:17+06:00",
-      "source": "Polygon",
-      "region": "Gaming",
-      "excerpt": "Russell T. Davies did an amazing job on 'The War Between Land and Sea,' but if you ask us, it's still no 'Torchwood.'",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/cyberwoman-torchwood.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-11-26T15:10:25.107880+06:00",
-      "last_seen": "2026-11-26T15:10:25.107885+06:00"
-    },
-    "escapistmagazine.com/lords-of-the-fallen-ii-slips-to-april-2027-months-before-ci-games-bank-loan-falls-due": {
-      "title": "Lords of the Fallen II Slips to April 2027, Months Before CI Games’ Bank Loan Falls Due",
-      "url": "https://www.escapistmagazine.com/lords-of-the-fallen-ii-slips-to-april-2027-months-before-ci-games-bank-loan-falls-due/",
-      "canonical": "escapistmagazine.com/lords-of-the-fallen-ii-slips-to-april-2027-months-before-ci-games-bank-loan-falls-due",
-      "published_dt": "2026-11-26T13:23:14+06:00",
-      "published_date": "2026-11-26T13:23:14+06:00",
-      "source": "The Escapist",
-      "region": "Gaming",
-      "excerpt": "CI Games has pushed Lords of the Fallen II back again, this time to April 2027. The self-published sequel will now reach players only a few months before its bank loan must be repaid. The post Lords of the Fallen II Slips to April 2027, Months Before CI Games’ Bank Loan Falls Due appeared first on The Escapist .",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-11-26T15:10:28.220668+06:00",
-      "last_seen": "2026-11-26T15:10:28.220672+06:00"
     },
     "ign.com/articles/the-alan-lee-lord-of-the-rings-illustrated-editions-sale-amazon-black-friday-2026": {
       "title": "The Alan Lee Lord of the Rings Illustrated Editions Are at Their Lowest Price Ever for Black Friday",
@@ -2599,61 +2567,153 @@
       "status": "pending",
       "first_seen": "2026-11-29T23:26:23.535162+06:00",
       "last_seen": "2026-11-29T23:26:23.535167+06:00"
+    },
+    "ign.com/articles/the-newest-amazon-kindle-gets-its-first-discount-for-cyber-monday-2026": {
+      "title": "The Newest Amazon Kindle Gets Its First Discount for Cyber Monday",
+      "url": "https://www.ign.com/articles/the-newest-amazon-kindle-gets-its-first-discount-for-cyber-monday-2026",
+      "canonical": "ign.com/articles/the-newest-amazon-kindle-gets-its-first-discount-for-cyber-monday-2026",
+      "published_dt": "2026-11-30T14:22:50+06:00",
+      "published_date": "2026-11-30T14:22:50+06:00",
+      "source": "IGN",
+      "region": "Gaming",
+      "excerpt": "",
+      "image": "https://assets-prd.ignimgs.com/2026/11/30/kindle-deal-1796026839021.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-11-30T15:27:59.672491+06:00",
+      "last_seen": "2026-11-30T15:27:59.672496+06:00"
+    },
+    "ign.com/articles/amazon-cyber-monday-lego-deals-for-2026": {
+      "title": "Amazon Saved Its Best LEGO Deals for Cyber Monday This Year",
+      "url": "https://www.ign.com/articles/amazon-cyber-monday-lego-deals-for-2026",
+      "canonical": "ign.com/articles/amazon-cyber-monday-lego-deals-for-2026",
+      "published_dt": "2026-11-30T14:00:41+06:00",
+      "published_date": "2026-11-30T14:00:41+06:00",
+      "source": "IGN",
+      "region": "Gaming",
+      "excerpt": "",
+      "image": "https://assets-prd.ignimgs.com/2026/02/25/pokemon-lego-1768316454706-1772048955794.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-11-30T15:27:59.672601+06:00",
+      "last_seen": "2026-11-30T15:27:59.672604+06:00"
+    },
+    "eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6": {
+      "title": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever",
+      "url": "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6",
+      "canonical": "eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6",
+      "published_dt": "2026-11-30T15:25:50+06:00",
+      "published_date": "2026-11-30T15:25:50+06:00",
+      "source": "Eurogamer",
+      "region": "Gaming",
+      "excerpt": "The focus might be on Grand Theft Auto 6 at the moment, but Red Dead Redemption 2 just broke its all-time peak concurrent player record on Steam. Read more",
+      "image": "https://assetsio.gnwcdn.com/rdr2476298253_epic_games_wishlist_rdr2_2560x1440_v01_2560x1440_2a9ebe1f7ee202102555be202d5632ec.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-11-30T15:28:00.582238+06:00",
+      "last_seen": "2026-11-30T15:28:00.582243+06:00"
+    },
+    "pcgamer.com/hardware/make-the-pc-gamer-in-your-life-very-happy-with-the-best-cyber-monday-gift-ideas-under-usd50": {
+      "title": "Make the PC gamer in your life very happy with the best Cyber Monday gift ideas under $50",
+      "url": "https://www.pcgamer.com/hardware/make-the-pc-gamer-in-your-life-very-happy-with-the-best-cyber-monday-gift-ideas-under-usd50/",
+      "canonical": "pcgamer.com/hardware/make-the-pc-gamer-in-your-life-very-happy-with-the-best-cyber-monday-gift-ideas-under-usd50",
+      "published_dt": "2026-11-30T14:28:09+06:00",
+      "published_date": "2026-11-30T14:28:09+06:00",
+      "source": "PC Gamer",
+      "region": "Gaming",
+      "excerpt": "The PC gamer in your life could be you, that's okay, too.",
+      "image": "https://cdn.mos.cms.futurecdn.net/pR8MCQF3xqHu9vZk7cXK9b-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-11-30T15:28:01.690907+06:00",
+      "last_seen": "2026-11-30T15:28:01.690911+06:00"
+    },
+    "polygon.com/true-grit-1969-free-on-streaming": {
+      "title": "57 Years Later, One of John Wayne’s Greatest Westerns Is Streaming for Free",
+      "url": "https://www.polygon.com/true-grit-1969-free-on-streaming/",
+      "canonical": "polygon.com/true-grit-1969-free-on-streaming",
+      "published_dt": "2026-11-30T15:00:18+06:00",
+      "published_date": "2026-11-30T15:00:18+06:00",
+      "source": "Polygon",
+      "region": "Gaming",
+      "excerpt": "The 1969 John Wayne Western True Grit is free to stream on Pluto TV. Check out the Oscar-winning film with one of cinema’s best heroes",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/true-grit.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-11-30T15:28:02.056821+06:00",
+      "last_seen": "2026-11-30T15:28:02.056824+06:00"
+    },
+    "polygon.com/mortal-kombat-fight4-raiden-charity-auction": {
+      "title": "Mortal Kombat Creators Join Forces to Save a Real 6-Year-Old Boy Named Raiden",
+      "url": "https://www.polygon.com/mortal-kombat-fight4-raiden-charity-auction/",
+      "canonical": "polygon.com/mortal-kombat-fight4-raiden-charity-auction",
+      "published_dt": "2026-11-30T13:11:09+06:00",
+      "published_date": "2026-11-30T13:11:09+06:00",
+      "source": "Polygon",
+      "region": "Gaming",
+      "excerpt": "The Raiden Science Foundation's Mortal Kombat-themed auction and fundraiser aims to raise at least $500,000 by the end of the year",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/raiden-with-mk.png",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-11-30T15:28:02.056926+06:00",
+      "last_seen": "2026-11-30T15:28:02.056928+06:00"
+    },
+    "gamesradar.com/entertainment/sci-fi-movies/dune-3-director-denis-villeneuve-says-hes-still-a-bit-sad-that-avengers-doomsday-tried-to-vampire-his-release-date-but-doesnt-feel-in-competition-with-such-a-giant": {
+      "title": "Dune 3 director Denis Villeneuve says he's still \"a bit sad\" that Avengers: Doomsday \"tried to vampire\" his release date",
+      "url": "https://www.gamesradar.com/entertainment/sci-fi-movies/dune-3-director-denis-villeneuve-says-hes-still-a-bit-sad-that-avengers-doomsday-tried-to-vampire-his-release-date-but-doesnt-feel-in-competition-with-such-a-giant/",
+      "canonical": "gamesradar.com/entertainment/sci-fi-movies/dune-3-director-denis-villeneuve-says-hes-still-a-bit-sad-that-avengers-doomsday-tried-to-vampire-his-release-date-but-doesnt-feel-in-competition-with-such-a-giant",
+      "published_dt": "2026-11-30T15:00:00+06:00",
+      "published_date": "2026-11-30T15:00:00+06:00",
+      "source": "GamesRadar+",
+      "region": "Gaming",
+      "excerpt": "Denis Villeneuve addresses Doomsday and Dune 3 releasing on the same day",
+      "image": "https://cdn.mos.cms.futurecdn.net/rzhJsqQ6uJyWoEypdioUCd-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-11-30T15:28:02.692408+06:00",
+      "last_seen": "2026-11-30T15:28:02.692413+06:00"
+    },
+    "gamesradar.com/entertainment/marvel-movies/avengers-doomsday-co-director-joe-russo-wouldnt-mind-adapting-avengers-x-men-team-up-comic-house-of-m-for-the-big-screen": {
+      "title": "Avengers: Doomsday co-director wouldn’t mind adapting Avengers/X-Men team-up comic House of M",
+      "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-co-director-joe-russo-wouldnt-mind-adapting-avengers-x-men-team-up-comic-house-of-m-for-the-big-screen/",
+      "canonical": "gamesradar.com/entertainment/marvel-movies/avengers-doomsday-co-director-joe-russo-wouldnt-mind-adapting-avengers-x-men-team-up-comic-house-of-m-for-the-big-screen",
+      "published_dt": "2026-11-30T13:00:00+06:00",
+      "published_date": "2026-11-30T13:00:00+06:00",
+      "source": "GamesRadar+",
+      "region": "Gaming",
+      "excerpt": "\"There's certainly a more robust interpretation that could be done\"",
+      "image": "https://cdn.mos.cms.futurecdn.net/pxTZoo9ph3DndgrTVFcSE8-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-11-30T15:28:02.692512+06:00",
+      "last_seen": "2026-11-30T15:28:02.692514+06:00"
+    },
+    "escapistmagazine.com/fatal-fury-city-of-the-wolves-sets-reina-for-december-17-season-4-begins-january-2027": {
+      "title": "Fatal Fury: City of the Wolves sets Reina for December 17, Season 4 begins January 2027",
+      "url": "https://www.escapistmagazine.com/fatal-fury-city-of-the-wolves-sets-reina-for-december-17-season-4-begins-january-2027/",
+      "canonical": "escapistmagazine.com/fatal-fury-city-of-the-wolves-sets-reina-for-december-17-season-4-begins-january-2027",
+      "published_dt": "2026-11-30T13:13:12+06:00",
+      "published_date": "2026-11-30T13:13:12+06:00",
+      "source": "The Escapist",
+      "region": "Gaming",
+      "excerpt": "SNK has put a firm date on the final Season 3 fighter for Fatal Fury: City of the Wolves and confirmed a fourth season. Players now know when the Tekken collaboration arrives and that more characters follow in 2027. The post Fatal Fury: City of the Wolves sets Reina for December 17, Season 4 begins January 2027 appeared first on The Escapist .",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-11-30T15:28:05.677113+06:00",
+      "last_seen": "2026-11-30T15:28:05.677117+06:00"
     }
   },
   "events": {
-    "evt_443fe1d1e3787a": {
-      "event_id": "evt_443fe1d1e3787a",
-      "event_key": "ffxiv evercold releasedelay feb2027",
-      "event_subject": "Final Fantasy XIV Evercold",
-      "event_type": "release",
-      "event_frame": {
-        "event_key": "ffxiv evercold releasedelay feb2027",
-        "subject": "Final Fantasy XIV Evercold",
-        "event_type": "release",
-        "action": "delay_announcement",
-        "status": "delayed",
-        "modality": "unknown",
-        "game": "Final Fantasy XIV",
-        "franchise": "Final Fantasy",
-        "institution": "Square Enix",
-        "target": "players",
-        "platforms": [
-          "PC",
-          "Console",
-          "Switch"
-        ],
-        "topic": "expansion"
-      },
-      "sources": [
-        "Gematsu",
-        "Nintendo Life"
-      ],
-      "event_sources": [
-        "Gematsu",
-        "Nintendo Life"
-      ],
-      "claims": [],
-      "importance_score": 56,
-      "coverage_score": 6,
-      "originality_score": 10,
-      "significance_score": 20,
-      "freshness_score": 10,
-      "source_trust_score": 10,
-      "headline": "Final Fantasy XIV Evercold Expansion Delayed Until February 23, 2027",
-      "summary": "Square Enix announced the Final Fantasy XIV Evercold expansion will now launch on February 23, 2027, with early access starting February 19 and pre‑orders opening November 4.",
-      "published_at": "2026-10-31T10:25:20+06:00",
-      "selected_at": "2026-10-31T06:47:03.622829+00:00",
-      "status": "published",
-      "message_id": 912,
-      "published_versions": [
-        {
-          "published_at": "2026-10-31T06:47:03.622829+00:00",
-          "headline": "Final Fantasy XIV Evercold Expansion Delayed Until February 23, 2027",
-          "claims": []
-        }
-      ]
-    },
     "evt_2b147894682379": {
       "event_id": "evt_2b147894682379",
       "event_key": "ff14 evercold delay",
@@ -248622,6 +248682,377 @@
         "total": 31
       },
       "last_seen": "2026-11-29T23:28:27.880328+06:00"
+    },
+    "evt_2c4f83307b1610": {
+      "event_id": "evt_2c4f83307b1610",
+      "event_key": "rockstar reddeadredemption2 concurrent players record",
+      "event_subject": "Red Dead Redemption 2",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "rockstar reddeadredemption2 concurrent players record",
+        "subject": "Red Dead Redemption 2",
+        "event_type": "other",
+        "action": "reached",
+        "status": "confirmed",
+        "modality": "unknown",
+        "game": "Red Dead Redemption 2",
+        "franchise": "Red Dead",
+        "institution": "Rockstar Games",
+        "target": "Steam concurrent players",
+        "platforms": [
+          "PC"
+        ],
+        "topic": "player statistics"
+      },
+      "modality": "unknown",
+      "topic": "player statistics",
+      "institution": "Rockstar Games",
+      "sources": [
+        "Eurogamer"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "highest concurrent player count ever on Steam"
+      ],
+      "importance_score": 38,
+      "score_breakdown": {
+        "significance": 8,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 38
+      },
+      "last_seen": "2026-11-30T15:30:06.951402+06:00"
+    },
+    "evt_5172ddcbca64dd": {
+      "event_id": "evt_5172ddcbca64dd",
+      "event_key": "snk fatalfury cityofthewolves season4 announcement",
+      "event_subject": "Fatal Fury: City of the Wolves",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "snk fatalfury cityofthewolves season4 announcement",
+        "subject": "Fatal Fury: City of the Wolves",
+        "event_type": "other",
+        "action": "announced",
+        "status": "confirmed",
+        "modality": "unknown",
+        "game": "Fatal Fury: City of the Wolves",
+        "franchise": "Fatal Fury",
+        "institution": "SNK",
+        "target": "Season 4 start January 2027 and Reina release Dec 17",
+        "platforms": [],
+        "topic": "updates"
+      },
+      "modality": "unknown",
+      "topic": "updates",
+      "institution": "SNK",
+      "sources": [
+        "The Escapist"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Season 4 will begin Jan 2027, Reina drops Dec 17"
+      ],
+      "importance_score": 32,
+      "score_breakdown": {
+        "significance": 6,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 32
+      },
+      "last_seen": "2026-11-30T15:30:06.951423+06:00"
+    },
+    "evt_87c43ae14c3193": {
+      "event_id": "evt_87c43ae14c3193",
+      "event_key": "mortalkombat raiden science foundation fundraiser",
+      "event_subject": "Raiden Science Foundation",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "mortalkombat raiden science foundation fundraiser",
+        "subject": "Raiden Science Foundation",
+        "event_type": "other",
+        "action": "organized",
+        "status": "ongoing",
+        "modality": "unknown",
+        "game": "Mortal Kombat",
+        "franchise": "Mortal Kombat",
+        "institution": "Raiden Science Foundation",
+        "target": "6‑year‑old boy named Raiden",
+        "platforms": [],
+        "topic": "fundraising"
+      },
+      "modality": "unknown",
+      "topic": "fundraising",
+      "institution": "Raiden Science Foundation",
+      "sources": [
+        "Polygon"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "aims to raise at least $500,000 by year‑end"
+      ],
+      "importance_score": 35,
+      "score_breakdown": {
+        "significance": 5,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 35
+      },
+      "last_seen": "2026-11-30T15:30:06.951429+06:00"
+    },
+    "evt_eeb3f09e661785": {
+      "event_id": "evt_eeb3f09e661785",
+      "event_key": "avengersdoomsday codirector houseofm interest",
+      "event_subject": "Avengers: Doomsday co‑director",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "avengersdoomsday codirector houseofm interest",
+        "subject": "Avengers: Doomsday co‑director",
+        "event_type": "other",
+        "action": "expressed",
+        "status": "stated",
+        "modality": "unknown",
+        "game": "Avengers: Doomsday",
+        "franchise": "Avengers",
+        "institution": "",
+        "target": "House of M comic adaptation",
+        "platforms": [],
+        "topic": "future projects"
+      },
+      "modality": "unknown",
+      "topic": "future projects",
+      "institution": "",
+      "sources": [
+        "GamesRadar+"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "wouldn't mind adapting Avengers/X‑Men team‑up comic"
+      ],
+      "importance_score": 29,
+      "score_breakdown": {
+        "significance": 3,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 29
+      },
+      "last_seen": "2026-11-30T15:30:06.951433+06:00"
+    },
+    "evt_28592668620963": {
+      "event_id": "evt_28592668620963",
+      "event_key": "truegrit free streaming plutotv",
+      "event_subject": "True Grit (1969)",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "truegrit free streaming plutotv",
+        "subject": "True Grit (1969)",
+        "event_type": "other",
+        "action": "made available",
+        "status": "confirmed",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Pluto TV",
+        "target": "free streaming",
+        "platforms": [],
+        "topic": "streaming"
+      },
+      "modality": "unknown",
+      "topic": "streaming",
+      "institution": "Pluto TV",
+      "sources": [
+        "Polygon"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "film available for free on Pluto TV"
+      ],
+      "importance_score": 32,
+      "score_breakdown": {
+        "significance": 2,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 32
+      },
+      "last_seen": "2026-11-30T15:30:06.951437+06:00"
+    },
+    "evt_dcd23158155738": {
+      "event_id": "evt_dcd23158155738",
+      "event_key": "villeneuve dune3 release date conflict statement",
+      "event_subject": "Denis Villeneuve",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "villeneuve dune3 release date conflict statement",
+        "subject": "Denis Villeneuve",
+        "event_type": "other",
+        "action": "commented",
+        "status": "confirmed",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "",
+        "target": "release date clash with Avengers: Doomsday",
+        "platforms": [],
+        "topic": "release schedule"
+      },
+      "modality": "unknown",
+      "topic": "release schedule",
+      "institution": "",
+      "sources": [
+        "GamesRadar+"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "still sad about overlapping release dates"
+      ],
+      "importance_score": 28,
+      "score_breakdown": {
+        "significance": 2,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 28
+      },
+      "last_seen": "2026-11-30T15:30:06.951441+06:00"
+    },
+    "evt_110982ee3e4ed0": {
+      "event_id": "evt_110982ee3e4ed0",
+      "event_key": "cybermonday pc gift guide under 50",
+      "event_subject": "PC gamers",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "cybermonday pc gift guide under 50",
+        "subject": "PC gamers",
+        "event_type": "other",
+        "action": "recommended",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "PC Gamer",
+        "target": "gift ideas under $50",
+        "platforms": [],
+        "topic": "shopping"
+      },
+      "modality": "unknown",
+      "topic": "shopping",
+      "institution": "PC Gamer",
+      "sources": [
+        "PC Gamer"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "best Cyber Monday gifts for PC gamers under $50"
+      ],
+      "importance_score": 31,
+      "score_breakdown": {
+        "significance": 1,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 31
+      },
+      "last_seen": "2026-11-30T15:30:06.951444+06:00"
+    },
+    "evt_a8f7c9dbbffa93": {
+      "event_id": "evt_a8f7c9dbbffa93",
+      "event_key": "cybermonday amazon kindle discount",
+      "event_subject": "Amazon Kindle",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "cybermonday amazon kindle discount",
+        "subject": "Amazon Kindle",
+        "event_type": "other",
+        "action": "offered",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Amazon",
+        "target": "Kindle devices",
+        "platforms": [],
+        "topic": "shopping"
+      },
+      "modality": "unknown",
+      "topic": "shopping",
+      "institution": "Amazon",
+      "sources": [
+        "IGN"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "first discount for Cyber Monday"
+      ],
+      "importance_score": 30,
+      "score_breakdown": {
+        "significance": 0,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 30
+      },
+      "last_seen": "2026-11-30T15:30:06.951447+06:00"
+    },
+    "evt_fa0fbb1587eef1": {
+      "event_id": "evt_fa0fbb1587eef1",
+      "event_key": "cybermonday amazon lego deals",
+      "event_subject": "Amazon LEGO products",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "cybermonday amazon lego deals",
+        "subject": "Amazon LEGO products",
+        "event_type": "other",
+        "action": "saved",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Amazon",
+        "target": "LEGO sets",
+        "platforms": [],
+        "topic": "shopping"
+      },
+      "modality": "unknown",
+      "topic": "shopping",
+      "institution": "Amazon",
+      "sources": [
+        "IGN"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "best LEGO deals saved for Cyber Monday"
+      ],
+      "importance_score": 30,
+      "score_breakdown": {
+        "significance": 0,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 30
+      },
+      "last_seen": "2026-11-30T15:30:06.951450+06:00"
     }
   },
   "posted_event_ids": [
@@ -249127,12 +249558,6 @@
     "evt_daccc4da1aae47"
   ],
   "recent_titles": [
-    "sega temporarily delists total war shogun 2 complete edition",
-    "valorant game changers finale moves to champions 2027 in austin",
-    "hitman absolution nintendo switch 2 edition launches october 22 with free upgrade offer",
-    "fire emblem fortune s weave expansion pass launches with new dlc",
-    "supermarket simulator launches on ps5 this november with physical edition in december",
-    "kingdom hearts collection tops japanese physical chart with 23 411 units sold",
     "blizzard begins cinematic shoot for diablo 5 aiming spring 2029 release",
     "congressman ritchie torres pushes power to the players law to secure game ownership",
     "inside system brings brave dungeon dark witch s story combat to ps5 on oct 24",
