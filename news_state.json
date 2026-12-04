@@ -2,287 +2,143 @@
   "version": "Gaming News Bot",
   "feeds": {
     "https://feeds.ign.com/ign/all": {
-      "etag": "W/\"20643-6xdBjEp3pzxnRtBiJ+5ZDn8233M\"",
+      "etag": "W/\"244a7-W3eHTgVJBuK6kUUqmeJOcTIFlBA\"",
       "last_modified": null,
-      "last_checked": "2026-12-04T07:45:09.154885+06:00",
+      "last_checked": "2026-12-04T19:38:56.658978+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gamespot.com/feeds/mashup/": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-04T07:45:09.376226+06:00",
+      "last_checked": "2026-12-04T19:38:56.862848+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "\"6b121a10-a33\"",
-      "last_modified": "Fri, 04 Dec 2026 01:40:32 GMT",
-      "last_checked": "2026-12-04T07:45:09.784704+06:00",
+      "etag": "\"6b12c1a4-9ed\"",
+      "last_modified": "Fri, 04 Dec 2026 13:35:32 GMT",
+      "last_checked": "2026-12-04T19:38:57.201074+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.eurogamer.net/?format=rss": {
       "etag": null,
-      "last_modified": "Thu, 03 Dec 2026 22:00:00 GMT",
-      "last_checked": "2026-12-04T07:45:10.476686+06:00",
+      "last_modified": "Fri, 04 Dec 2026 13:07:40 GMT",
+      "last_checked": "2026-12-04T19:38:57.720410+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gematsu.com/feed": {
-      "etag": "W/\"4277e2485a1d23fae5aad6ae666f4a45\"",
-      "last_modified": "Fri, 04 Dec 2026 01:06:55 GMT",
-      "last_checked": "2026-12-04T07:45:10.772387+06:00",
+      "etag": "W/\"e909c6e994fcb60fb17f58225d9d8079\"",
+      "last_modified": "Fri, 04 Dec 2026 13:20:31 GMT",
+      "last_checked": "2026-12-04T19:38:58.028313+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.pcgamer.com/feeds.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-04T07:45:10.934198+06:00",
+      "last_checked": "2026-12-04T19:38:58.228318+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.polygon.com/rss/index.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-04T07:45:11.440300+06:00",
+      "last_checked": "2026-12-04T19:38:59.001195+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://kotaku.com/rss": {
-      "etag": "W/\"940b9905d73a90d35e316a58435439ac\"",
-      "last_modified": "Thu, 03 Dec 2026 23:30:11 GMT",
-      "last_checked": "2026-12-04T07:45:11.618508+06:00",
+      "etag": "W/\"31c455cf69c27e5df9830f8b7f2d9426\"",
+      "last_modified": "Fri, 04 Dec 2026 13:15:39 GMT",
+      "last_checked": "2026-12-04T19:38:59.216790+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gamesradar.com/feeds.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-04T07:45:11.774275+06:00",
+      "last_checked": "2026-12-04T19:38:59.274602+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "http://feeds.feedburner.com/RockPaperShotgun": {
       "etag": null,
-      "last_modified": "Thu, 3 Dec 2026 23:28:28 GMT",
-      "last_checked": "2026-12-04T07:45:12.138702+06:00",
+      "last_modified": "Fri, 4 Dec 2026 12:42:15 GMT",
+      "last_checked": "2026-12-04T19:38:59.645660+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gamedeveloper.com/rss.xml": {
       "etag": null,
-      "last_modified": "Fri, 04 Dec 2026 01:45:12 GMT",
-      "last_checked": "2026-12-04T07:45:12.663754+06:00",
+      "last_modified": "Fri, 04 Dec 2026 13:39:00 GMT",
+      "last_checked": "2026-12-04T19:39:00.257303+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"dbee12fd996917e31588145de48627ae\"",
-      "last_modified": "Thu, 03 Dec 2026 23:31:53 GMT",
-      "last_checked": "2026-12-04T07:45:12.762928+06:00",
+      "etag": "W/\"b0811f1b0ce18f5ddcaf52d43b58a4e0\"",
+      "last_modified": "Fri, 04 Dec 2026 13:26:35 GMT",
+      "last_checked": "2026-12-04T19:39:00.373773+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.nintendolife.com/feeds/latest": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-04T07:45:13.021940+06:00",
+      "last_checked": "2026-12-04T19:39:00.856987+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.pushsquare.com/feeds/latest": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-04T07:45:13.369491+06:00",
+      "last_checked": "2026-12-04T19:39:01.363732+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.purexbox.com/feeds/latest": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-04T07:45:13.647361+06:00",
+      "last_checked": "2026-12-04T19:39:01.907869+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.shacknews.com/feed": {
-      "last_checked": "2026-12-04T07:45:13.820963+06:00",
-      "fail_count": 207,
+      "last_checked": "2026-12-04T19:39:02.262721+06:00",
+      "fail_count": 208,
       "alerted": true
     },
     "https://www.siliconera.com/feed/": {
-      "etag": "W/\"55b35c830c37629d9ef0ea00c8dad170\"",
-      "last_modified": "Thu, 03 Dec 2026 23:00:46 GMT",
-      "last_checked": "2026-12-04T07:45:13.928646+06:00",
+      "etag": "W/\"2edbd3a8888788451d52d503cbf756b6\"",
+      "last_modified": "Fri, 04 Dec 2026 11:00:03 GMT",
+      "last_checked": "2026-12-04T19:39:02.359042+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.vg247.com/feed": {
       "etag": null,
       "last_modified": "Tue, 02 Jun 2026 08:41:21 GMT",
-      "last_checked": "2026-12-04T07:45:14.129872+06:00",
+      "last_checked": "2026-12-04T19:39:02.493915+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://techraptor.net/gaming/rss.xml": {
-      "last_checked": "2026-12-04T07:45:14.311786+06:00",
-      "fail_count": 207,
+      "last_checked": "2026-12-04T19:39:02.638159+06:00",
+      "fail_count": 208,
       "alerted": true
     },
     "https://www.escapistmagazine.com/v2/feed/": {
-      "etag": "W/\"2916fe71ba5a5a396b381cda31351385\"",
-      "last_modified": "Thu, 03 Dec 2026 06:13:24 GMT",
-      "last_checked": "2026-12-04T07:45:14.445019+06:00",
+      "etag": "W/\"e555fcf8a9fdce455b8ab2d2ca88fae5\"",
+      "last_modified": "Fri, 04 Dec 2026 06:13:16 GMT",
+      "last_checked": "2026-12-04T19:39:03.589333+06:00",
       "fail_count": 0,
       "alerted": false
     }
   },
   "queue": {
-    "ign.com/articles/the-newest-amazon-kindle-gets-its-first-discount-for-cyber-monday-2026": {
-      "title": "The Newest Amazon Kindle Gets Its First Discount for Cyber Monday",
-      "url": "https://www.ign.com/articles/the-newest-amazon-kindle-gets-its-first-discount-for-cyber-monday-2026",
-      "canonical": "ign.com/articles/the-newest-amazon-kindle-gets-its-first-discount-for-cyber-monday-2026",
-      "published_dt": "2026-11-30T14:22:50+06:00",
-      "published_date": "2026-11-30T14:22:50+06:00",
-      "source": "IGN",
-      "region": "Gaming",
-      "excerpt": "",
-      "image": "https://assets-prd.ignimgs.com/2026/11/30/kindle-deal-1796026839021.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-11-30T15:27:59.672491+06:00",
-      "last_seen": "2026-11-30T15:27:59.672496+06:00"
-    },
-    "ign.com/articles/amazon-cyber-monday-lego-deals-for-2026": {
-      "title": "Amazon Saved Its Best LEGO Deals for Cyber Monday This Year",
-      "url": "https://www.ign.com/articles/amazon-cyber-monday-lego-deals-for-2026",
-      "canonical": "ign.com/articles/amazon-cyber-monday-lego-deals-for-2026",
-      "published_dt": "2026-11-30T14:00:41+06:00",
-      "published_date": "2026-11-30T14:00:41+06:00",
-      "source": "IGN",
-      "region": "Gaming",
-      "excerpt": "",
-      "image": "https://assets-prd.ignimgs.com/2026/02/25/pokemon-lego-1768316454706-1772048955794.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-11-30T15:27:59.672601+06:00",
-      "last_seen": "2026-11-30T15:27:59.672604+06:00"
-    },
-    "eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6": {
-      "title": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever",
-      "url": "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6",
-      "canonical": "eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6",
-      "published_dt": "2026-11-30T15:25:50+06:00",
-      "published_date": "2026-11-30T15:25:50+06:00",
-      "source": "Eurogamer",
-      "region": "Gaming",
-      "excerpt": "The focus might be on Grand Theft Auto 6 at the moment, but Red Dead Redemption 2 just broke its all-time peak concurrent player record on Steam. Read more",
-      "image": "https://assetsio.gnwcdn.com/rdr2476298253_epic_games_wishlist_rdr2_2560x1440_v01_2560x1440_2a9ebe1f7ee202102555be202d5632ec.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-11-30T15:28:00.582238+06:00",
-      "last_seen": "2026-11-30T15:28:00.582243+06:00"
-    },
-    "pcgamer.com/hardware/make-the-pc-gamer-in-your-life-very-happy-with-the-best-cyber-monday-gift-ideas-under-usd50": {
-      "title": "Make the PC gamer in your life very happy with the best Cyber Monday gift ideas under $50",
-      "url": "https://www.pcgamer.com/hardware/make-the-pc-gamer-in-your-life-very-happy-with-the-best-cyber-monday-gift-ideas-under-usd50/",
-      "canonical": "pcgamer.com/hardware/make-the-pc-gamer-in-your-life-very-happy-with-the-best-cyber-monday-gift-ideas-under-usd50",
-      "published_dt": "2026-11-30T14:28:09+06:00",
-      "published_date": "2026-11-30T14:28:09+06:00",
-      "source": "PC Gamer",
-      "region": "Gaming",
-      "excerpt": "The PC gamer in your life could be you, that's okay, too.",
-      "image": "https://cdn.mos.cms.futurecdn.net/pR8MCQF3xqHu9vZk7cXK9b-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-11-30T15:28:01.690907+06:00",
-      "last_seen": "2026-11-30T15:28:01.690911+06:00"
-    },
-    "polygon.com/true-grit-1969-free-on-streaming": {
-      "title": "57 Years Later, One of John Wayne’s Greatest Westerns Is Streaming for Free",
-      "url": "https://www.polygon.com/true-grit-1969-free-on-streaming/",
-      "canonical": "polygon.com/true-grit-1969-free-on-streaming",
-      "published_dt": "2026-11-30T15:00:18+06:00",
-      "published_date": "2026-11-30T15:00:18+06:00",
-      "source": "Polygon",
-      "region": "Gaming",
-      "excerpt": "The 1969 John Wayne Western True Grit is free to stream on Pluto TV. Check out the Oscar-winning film with one of cinema’s best heroes",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/true-grit.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-11-30T15:28:02.056821+06:00",
-      "last_seen": "2026-11-30T15:28:02.056824+06:00"
-    },
-    "polygon.com/mortal-kombat-fight4-raiden-charity-auction": {
-      "title": "Mortal Kombat Creators Join Forces to Save a Real 6-Year-Old Boy Named Raiden",
-      "url": "https://www.polygon.com/mortal-kombat-fight4-raiden-charity-auction/",
-      "canonical": "polygon.com/mortal-kombat-fight4-raiden-charity-auction",
-      "published_dt": "2026-11-30T13:11:09+06:00",
-      "published_date": "2026-11-30T13:11:09+06:00",
-      "source": "Polygon",
-      "region": "Gaming",
-      "excerpt": "The Raiden Science Foundation's Mortal Kombat-themed auction and fundraiser aims to raise at least $500,000 by the end of the year",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/raiden-with-mk.png",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-11-30T15:28:02.056926+06:00",
-      "last_seen": "2026-11-30T15:28:02.056928+06:00"
-    },
-    "gamesradar.com/entertainment/sci-fi-movies/dune-3-director-denis-villeneuve-says-hes-still-a-bit-sad-that-avengers-doomsday-tried-to-vampire-his-release-date-but-doesnt-feel-in-competition-with-such-a-giant": {
-      "title": "Dune 3 director Denis Villeneuve says he's still \"a bit sad\" that Avengers: Doomsday \"tried to vampire\" his release date",
-      "url": "https://www.gamesradar.com/entertainment/sci-fi-movies/dune-3-director-denis-villeneuve-says-hes-still-a-bit-sad-that-avengers-doomsday-tried-to-vampire-his-release-date-but-doesnt-feel-in-competition-with-such-a-giant/",
-      "canonical": "gamesradar.com/entertainment/sci-fi-movies/dune-3-director-denis-villeneuve-says-hes-still-a-bit-sad-that-avengers-doomsday-tried-to-vampire-his-release-date-but-doesnt-feel-in-competition-with-such-a-giant",
-      "published_dt": "2026-11-30T15:00:00+06:00",
-      "published_date": "2026-11-30T15:00:00+06:00",
-      "source": "GamesRadar+",
-      "region": "Gaming",
-      "excerpt": "Denis Villeneuve addresses Doomsday and Dune 3 releasing on the same day",
-      "image": "https://cdn.mos.cms.futurecdn.net/rzhJsqQ6uJyWoEypdioUCd-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-11-30T15:28:02.692408+06:00",
-      "last_seen": "2026-11-30T15:28:02.692413+06:00"
-    },
-    "gamesradar.com/entertainment/marvel-movies/avengers-doomsday-co-director-joe-russo-wouldnt-mind-adapting-avengers-x-men-team-up-comic-house-of-m-for-the-big-screen": {
-      "title": "Avengers: Doomsday co-director wouldn’t mind adapting Avengers/X-Men team-up comic House of M",
-      "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-co-director-joe-russo-wouldnt-mind-adapting-avengers-x-men-team-up-comic-house-of-m-for-the-big-screen/",
-      "canonical": "gamesradar.com/entertainment/marvel-movies/avengers-doomsday-co-director-joe-russo-wouldnt-mind-adapting-avengers-x-men-team-up-comic-house-of-m-for-the-big-screen",
-      "published_dt": "2026-11-30T13:00:00+06:00",
-      "published_date": "2026-11-30T13:00:00+06:00",
-      "source": "GamesRadar+",
-      "region": "Gaming",
-      "excerpt": "\"There's certainly a more robust interpretation that could be done\"",
-      "image": "https://cdn.mos.cms.futurecdn.net/pxTZoo9ph3DndgrTVFcSE8-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-11-30T15:28:02.692512+06:00",
-      "last_seen": "2026-11-30T15:28:02.692514+06:00"
-    },
-    "escapistmagazine.com/fatal-fury-city-of-the-wolves-sets-reina-for-december-17-season-4-begins-january-2027": {
-      "title": "Fatal Fury: City of the Wolves sets Reina for December 17, Season 4 begins January 2027",
-      "url": "https://www.escapistmagazine.com/fatal-fury-city-of-the-wolves-sets-reina-for-december-17-season-4-begins-january-2027/",
-      "canonical": "escapistmagazine.com/fatal-fury-city-of-the-wolves-sets-reina-for-december-17-season-4-begins-january-2027",
-      "published_dt": "2026-11-30T13:13:12+06:00",
-      "published_date": "2026-11-30T13:13:12+06:00",
-      "source": "The Escapist",
-      "region": "Gaming",
-      "excerpt": "SNK has put a firm date on the final Season 3 fighter for Fatal Fury: City of the Wolves and confirmed a fourth season. Players now know when the Tekken collaboration arrives and that more characters follow in 2027. The post Fatal Fury: City of the Wolves sets Reina for December 17, Season 4 begins January 2027 appeared first on The Escapist .",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-11-30T15:28:05.677113+06:00",
-      "last_seen": "2026-11-30T15:28:05.677117+06:00"
-    },
     "ign.com/articles/valve-cancels-february-next-fest-to-make-improvements": {
       "title": "Valve Cancels February Next Fest to 'Make Improvements'",
       "url": "https://www.ign.com/articles/valve-cancels-february-next-fest-to-make-improvements",
@@ -3448,115 +3304,975 @@
       "status": "pending",
       "first_seen": "2026-12-04T07:45:29.340896+06:00",
       "last_seen": "2026-12-04T07:45:29.340901+06:00"
+    },
+    "ign.com/articles/this-is-the-new-benchmark-video-game-developers-blown-away-by-gta-6": {
+      "title": "'This Is the New Benchmark for All of Us' — Video Game Developers Explain Why GTA 6 Is So Special",
+      "url": "https://www.ign.com/articles/this-is-the-new-benchmark-video-game-developers-blown-away-by-gta-6",
+      "canonical": "ign.com/articles/this-is-the-new-benchmark-video-game-developers-blown-away-by-gta-6",
+      "published_dt": "2026-12-04T18:36:15+06:00",
+      "published_date": "2026-12-04T18:36:15+06:00",
+      "source": "IGN",
+      "region": "Gaming",
+      "excerpt": "How do other game developers feel about GTA 6? Is it the technological leap it seems to be, and what stands out to other industry professionals the most? IGN asked devs from across the industry to share what makes GTA 6 special for them.",
+      "image": "https://assets-prd.ignimgs.com/2026/12/04/gtavi-16-1796387738542.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:56.720306+06:00",
+      "last_seen": "2026-12-04T19:38:56.720312+06:00"
+    },
+    "ign.com/articles/some-gta-6-players-are-confused-about-how-to-get-the-various-chapter-3-final-mission-endings-heres-how-it-actually-works": {
+      "title": "Some GTA 6 Players Are Confused About How to Get the Various Chapter 3 Final Mission Endings — Here's How It Actually Works",
+      "url": "https://www.ign.com/articles/some-gta-6-players-are-confused-about-how-to-get-the-various-chapter-3-final-mission-endings-heres-how-it-actually-works",
+      "canonical": "ign.com/articles/some-gta-6-players-are-confused-about-how-to-get-the-various-chapter-3-final-mission-endings-heres-how-it-actually-works",
+      "published_dt": "2026-12-04T18:21:21+06:00",
+      "published_date": "2026-12-04T18:21:21+06:00",
+      "source": "IGN",
+      "region": "Gaming",
+      "excerpt": "Some GTA 6 players are confused about how to get the various Chapter 3 final mission endings — here's how it actually works.",
+      "image": "https://assets-prd.ignimgs.com/2026/12/04/gta-6-chap-3-blog-1796386525818.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:56.720435+06:00",
+      "last_seen": "2026-12-04T19:38:56.720438+06:00"
+    },
+    "ign.com/articles/avengers-doomsday-red-carpet-rushed-chris-hemsworth": {
+      "title": "Infamous Red Carpet Gate Crasher Rushes Thor Actor Chris Hemsworth at Avengers: Doomsday Event",
+      "url": "https://www.ign.com/articles/avengers-doomsday-red-carpet-rushed-chris-hemsworth",
+      "canonical": "ign.com/articles/avengers-doomsday-red-carpet-rushed-chris-hemsworth",
+      "published_dt": "2026-12-04T18:15:33+06:00",
+      "published_date": "2026-12-04T18:15:33+06:00",
+      "source": "IGN",
+      "region": "Gaming",
+      "excerpt": "An Avengers: Doomsday event was interrupted when an individual leapt over a security barrier and rushed Thor actor Chris Hemsworth.",
+      "image": "https://assets-prd.ignimgs.com/2026/12/04/gettyimages-2308198881-1796387392591.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:56.720526+06:00",
+      "last_seen": "2026-12-04T19:38:56.720527+06:00"
+    },
+    "ign.com/articles/there-are-really-only-two-things-you-need-to-see-to-understand-avengers-doomsday-the-russo-brothers-insist": {
+      "title": "There Are Really Only Two Things You Need to See to Understand Avengers: Doomsday, the Russo Brothers Insist",
+      "url": "https://www.ign.com/articles/there-are-really-only-two-things-you-need-to-see-to-understand-avengers-doomsday-the-russo-brothers-insist",
+      "canonical": "ign.com/articles/there-are-really-only-two-things-you-need-to-see-to-understand-avengers-doomsday-the-russo-brothers-insist",
+      "published_dt": "2026-12-04T18:00:08+06:00",
+      "published_date": "2026-12-04T18:00:08+06:00",
+      "source": "IGN",
+      "region": "Gaming",
+      "excerpt": "There are really only two MCY movies or TV shows you need to see to understand Avengers: Doomsday, the Russo brothers have insisted.",
+      "image": "https://assets-prd.ignimgs.com/2026/11/24/mixcollage-23-nov-2026-11-43-pm-3459-1795495388581.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:56.720605+06:00",
+      "last_seen": "2026-12-04T19:38:56.720607+06:00"
+    },
+    "ign.com/articles/disney-dreamlight-valleys-lilo-stitch-update-home-alone": {
+      "title": "The Home Alone House Is Coming to Disney Dreamlight Valley",
+      "url": "https://www.ign.com/articles/disney-dreamlight-valleys-lilo-stitch-update-home-alone",
+      "canonical": "ign.com/articles/disney-dreamlight-valleys-lilo-stitch-update-home-alone",
+      "published_dt": "2026-12-04T17:09:55+06:00",
+      "published_date": "2026-12-04T17:09:55+06:00",
+      "source": "IGN",
+      "region": "Gaming",
+      "excerpt": "The house from Home Alone will be available in the Disney Dreamlight Valley store very soon.",
+      "image": "https://assets-prd.ignimgs.com/2026/12/04/home-alone-1796382585906.png",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:56.720682+06:00",
+      "last_seen": "2026-12-04T19:38:56.720683+06:00"
+    },
+    "gamespot.com/articles/sony-selling-preorders-for-refurbished-ps5-consoles-is-proof-we-live-in-hell": {
+      "title": "Sony Selling Preorders For Refurbished PS5 Consoles Is Proof We Live In Hell",
+      "url": "https://www.gamespot.com/articles/sony-selling-preorders-for-refurbished-ps5-consoles-is-proof-we-live-in-hell/",
+      "canonical": "gamespot.com/articles/sony-selling-preorders-for-refurbished-ps5-consoles-is-proof-we-live-in-hell",
+      "published_dt": "2026-12-04T18:24:11+06:00",
+      "published_date": "2026-12-04T18:24:11+06:00",
+      "source": "GameSpot",
+      "region": "Gaming",
+      "excerpt": "If you're looking for a PlayStation 5 this holiday season, your best bet might be to preorder a refurbished console directly through Sony. With all new consoles completely sold out, the stock situation is apparently so dire that Sony is now offering preorders on used hardware. Since the staggeringly huge release of GTA 6 , it's been nearly impossible to buy any PS5 console, with standard, slim, and pro models sold out at all retailers. Sony has just two purchase options available at the moment--a refurbished digital edition slim console , and a refurbished disc edition slim console . The digital edition comes with a red DualSense controller, while the disc edition comes with a black one--both refurbished consoles come without the PS5 vertical stand, and Sony warns they may have \"minor cosmetic imperfections.\" https://www.youtube.com/watch?v=4FatSqS3VYY&t=19s The refurbished consoles are, at least, $100 cheaper than their brand-new counterparts. The digital edition is retailing for $499, while the disc edition is $549. Despite the caveats that come with buying a secondhand console, even these options are unlikely to last long, so get in quick if you're looking for a PS5 ahead of the holiday season. This batch of less-than-new consoles will release on December 18. GTA 6's console-only release has compounded existing hardware shortages, making the PS5 just as hard to buy as it was when it first launched. Online stock trackers show PS5 restocks and preorders selling out within minutes—bad news for anyone looking to gift a PS5 this holiday season, or buy one themselves to get stuck into GTA 6.",
+      "image": "https://www.gamespot.com/wp-content/uploads/2026/08/4540889-9441912227-ps5-p.webp?w=300",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:56.935006+06:00",
+      "last_seen": "2026-12-04T19:38:56.935015+06:00"
+    },
+    "videogameschronicle.com/guide/gta-6-giant-karkinos-crab-walkthrough-secret-unique-animal": {
+      "title": "GTA 6: Full Giant Crab mission walkthrough, secret Unique Animal",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-giant-karkinos-crab-walkthrough-secret-unique-animal/",
+      "canonical": "videogameschronicle.com/guide/gta-6-giant-karkinos-crab-walkthrough-secret-unique-animal",
+      "published_dt": "2026-12-04T18:55:50+06:00",
+      "published_date": "2026-12-04T18:55:50+06:00",
+      "source": "VGC",
+      "region": "Gaming",
+      "excerpt": "Every code and puzzle solution to find and hunt the Giant Mutant Karkinos Crab in Grand Theft Auto 6",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:57.207594+06:00",
+      "last_seen": "2026-12-04T19:38:57.207598+06:00"
+    },
+    "eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified": {
+      "title": "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'",
+      "url": "https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified",
+      "canonical": "eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified",
+      "published_dt": "2026-12-04T19:07:40+06:00",
+      "published_date": "2026-12-04T19:07:40+06:00",
+      "source": "Eurogamer",
+      "region": "Gaming",
+      "excerpt": "Arc System Works has announced 'Nexus Controls' for Guilty Gear Strive , the brilliant fighting game that launched in 2021 and has been consistently and thoughtfully updated ever since. These new controls are similar to Street Fighter 6's controversial 'Modern Controls' : the new method sits alongside a 'Classic' input layout, but everything is simplified and much easier to pull off in the new-fangled setup. Read more",
+      "image": "https://assetsio.gnwcdn.com/GGS-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2026-12-04T19:38:57.786374+06:00",
+      "last_seen": "2026-12-04T19:38:57.786380+06:00",
+      "posted_at": "2026-12-04T19:53:29.504358+06:00"
+    },
+    "eurogamer.net/no-mans-sky-light-no-fire-hello-games-sean-murray-its-coming": {
+      "title": "No Man's Sky boss assures eager fans planet sim Light No Fire is still on the way, but the studio isn't showing \"anything new just yet\"",
+      "url": "https://www.eurogamer.net/no-mans-sky-light-no-fire-hello-games-sean-murray-its-coming",
+      "canonical": "eurogamer.net/no-mans-sky-light-no-fire-hello-games-sean-murray-its-coming",
+      "published_dt": "2026-12-04T18:58:10+06:00",
+      "published_date": "2026-12-04T18:58:10+06:00",
+      "source": "Eurogamer",
+      "region": "Gaming",
+      "excerpt": "It's been close to three years since No Man's Sky follow-up Light No Fire made its intriguing Game Awards debut, and we've seen nothing more of the promising planet simulator since then. In a new interview, Hello Games boss Sean Murray has suggested that isn't likely to change in the immediate term, although he assured eager fans \"it's coming\". Read more",
+      "image": "https://assetsio.gnwcdn.com/light-no-fire-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:57.786595+06:00",
+      "last_seen": "2026-12-04T19:38:57.786597+06:00"
+    },
+    "eurogamer.net/uk-government-loot-boxes-report": {
+      "title": "UK government: games industry \"must strengthen protections around loot boxes\" because it's not been protecting children",
+      "url": "https://www.eurogamer.net/uk-government-loot-boxes-report",
+      "canonical": "eurogamer.net/uk-government-loot-boxes-report",
+      "published_dt": "2026-12-04T18:03:50+06:00",
+      "published_date": "2026-12-04T18:03:50+06:00",
+      "source": "Eurogamer",
+      "region": "Gaming",
+      "excerpt": "The campaign against loot boxes is gathering momentum, it seems.  The UK government has just announced the results of independent research into loot boxes - paid-for packs or containers containing randomised items - in games, concluding that the industry \"must strengthen protections\" because the current measures \"have not been fully effective in protecting children\". Read more",
+      "image": "https://assetsio.gnwcdn.com/overwatch-2-loot-box-uk-government.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:57.786760+06:00",
+      "last_seen": "2026-12-04T19:38:57.786762+06:00"
+    },
+    "gematsu.com/2026/12/genshin-impact-version-version-7-3-update-the-world-she-loves-launches-december-16": {
+      "title": "Genshin Impact Version version 7.3 update ‘The World She Loves’ launches December 16",
+      "url": "https://www.gematsu.com/2026/12/genshin-impact-version-version-7-3-update-the-world-she-loves-launches-december-16",
+      "canonical": "gematsu.com/2026/12/genshin-impact-version-version-7-3-update-the-world-she-loves-launches-december-16",
+      "published_dt": "2026-12-04T19:17:52+06:00",
+      "published_date": "2026-12-04T19:17:52+06:00",
+      "source": "Gematsu",
+      "region": "Gaming",
+      "excerpt": "The version 7.3 update for Genshin Impact, dubbed “The World She Loves,” will launch on …",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:58.044038+06:00",
+      "last_seen": "2026-12-04T19:38:58.044042+06:00"
+    },
+    "pcgamer.com/software/windows/microsoft-confirms-some-pcs-arent-starting-after-the-latest-windows-update-and-gives-a-whole-string-of-commands-to-get-them-working": {
+      "title": "Microsoft confirms some PCs aren't starting after the latest Windows update and gives a whole string of commands to get them working",
+      "url": "https://www.pcgamer.com/software/windows/microsoft-confirms-some-pcs-arent-starting-after-the-latest-windows-update-and-gives-a-whole-string-of-commands-to-get-them-working/",
+      "canonical": "pcgamer.com/software/windows/microsoft-confirms-some-pcs-arent-starting-after-the-latest-windows-update-and-gives-a-whole-string-of-commands-to-get-them-working",
+      "published_dt": "2026-12-04T18:53:18+06:00",
+      "published_date": "2026-12-04T18:53:18+06:00",
+      "source": "PC Gamer",
+      "region": "Gaming",
+      "excerpt": "Microsoft says it is working on a resolution for this problem that will be coming in the near future.",
+      "image": "https://cdn.mos.cms.futurecdn.net/zyVbUadgdCMF66LuN3cMge-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2026-12-04T19:38:58.461880+06:00",
+      "last_seen": "2026-12-04T19:38:58.461886+06:00",
+      "posted_at": "2026-12-04T19:53:18.258443+06:00"
+    },
+    "pcgamer.com/games/sim/one-of-thiefs-most-beloved-fan-expansions-is-all-spruced-up-and-ready-to-go-for-nightdives-remaster": {
+      "title": "One of Thief's most beloved fan-expansions is all spruced up and ready to go for Nightdive's remaster",
+      "url": "https://www.pcgamer.com/games/sim/one-of-thiefs-most-beloved-fan-expansions-is-all-spruced-up-and-ready-to-go-for-nightdives-remaster/",
+      "canonical": "pcgamer.com/games/sim/one-of-thiefs-most-beloved-fan-expansions-is-all-spruced-up-and-ready-to-go-for-nightdives-remaster",
+      "published_dt": "2026-12-04T18:19:34+06:00",
+      "published_date": "2026-12-04T18:19:34+06:00",
+      "source": "PC Gamer",
+      "region": "Gaming",
+      "excerpt": "Don't mind if I do.",
+      "image": "https://cdn.mos.cms.futurecdn.net/JhduTjq5c4BdXhQFz9BFfZ-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:58.461982+06:00",
+      "last_seen": "2026-12-04T19:38:58.461984+06:00"
+    },
+    "pcgamer.com/games/rpg/genshin-impact-codes-7-3-livestream": {
+      "title": "All Genshin Impact 7.3 livestream codes",
+      "url": "https://www.pcgamer.com/games/rpg/genshin-impact-codes-7-3-livestream/",
+      "canonical": "pcgamer.com/games/rpg/genshin-impact-codes-7-3-livestream",
+      "published_dt": "2026-12-04T18:08:02+06:00",
+      "published_date": "2026-12-04T18:08:02+06:00",
+      "source": "PC Gamer",
+      "region": "Gaming",
+      "excerpt": "Grab the latest Primogems from the special program.",
+      "image": "https://cdn.mos.cms.futurecdn.net/zg86g4hA873Px3DW5bbW46-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:58.462064+06:00",
+      "last_seen": "2026-12-04T19:38:58.462066+06:00"
+    },
+    "pcgamer.com/software/security/google-microsoft-anthropic-and-openai-join-the-nsa-in-push-for-even-more-advanced-encryption-as-soon-as-possible": {
+      "title": "Google, Microsoft, Anthropic and OpenAI join the NSA in push for even more advanced encryption 'as soon as possible'",
+      "url": "https://www.pcgamer.com/software/security/google-microsoft-anthropic-and-openai-join-the-nsa-in-push-for-even-more-advanced-encryption-as-soon-as-possible/",
+      "canonical": "pcgamer.com/software/security/google-microsoft-anthropic-and-openai-join-the-nsa-in-push-for-even-more-advanced-encryption-as-soon-as-possible",
+      "published_dt": "2026-12-04T17:26:44+06:00",
+      "published_date": "2026-12-04T17:26:44+06:00",
+      "source": "PC Gamer",
+      "region": "Gaming",
+      "excerpt": "'We're all trying to find the guy who did this,' the AI companies say in perfect unison.",
+      "image": "https://cdn.mos.cms.futurecdn.net/8NaUUUYSKGJEUWdEkRLAoD-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:58.462158+06:00",
+      "last_seen": "2026-12-04T19:38:58.462160+06:00"
+    },
+    "pcgamer.com/games/resident-evil/resident-evil-requiem-producer-confirms-that-development-is-proceeding-smoothly-for-its-upcoming-mystery-dlc": {
+      "title": "Resident Evil Requiem producer confirms that 'development is proceeding smoothly' for its upcoming mystery DLC",
+      "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-requiem-producer-confirms-that-development-is-proceeding-smoothly-for-its-upcoming-mystery-dlc/",
+      "canonical": "pcgamer.com/games/resident-evil/resident-evil-requiem-producer-confirms-that-development-is-proceeding-smoothly-for-its-upcoming-mystery-dlc",
+      "published_dt": "2026-12-04T17:05:20+06:00",
+      "published_date": "2026-12-04T17:05:20+06:00",
+      "source": "PC Gamer",
+      "region": "Gaming",
+      "excerpt": "What's nine more months?",
+      "image": "https://cdn.mos.cms.futurecdn.net/ZF2EqvDR8JEm2GFnstf6Yd-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:58.462236+06:00",
+      "last_seen": "2026-12-04T19:38:58.462238+06:00"
+    },
+    "pcgamer.com/games/adventure/dispatch-season-2-is-in-development-and-your-choices-from-season-1-will-matter": {
+      "title": "Dispatch season 2 is in development, and 'your choices from Season 1' will matter",
+      "url": "https://www.pcgamer.com/games/adventure/dispatch-season-2-is-in-development-and-your-choices-from-season-1-will-matter/",
+      "canonical": "pcgamer.com/games/adventure/dispatch-season-2-is-in-development-and-your-choices-from-season-1-will-matter",
+      "published_dt": "2026-12-04T16:58:49+06:00",
+      "published_date": "2026-12-04T16:58:49+06:00",
+      "source": "PC Gamer",
+      "region": "Gaming",
+      "excerpt": "Invisigal will remember this.",
+      "image": "https://cdn.mos.cms.futurecdn.net/65bx2jmZHJ6ibaxNKfwxFX-1920-80.png",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:58.462311+06:00",
+      "last_seen": "2026-12-04T19:38:58.462312+06:00"
+    },
+    "polygon.com/janet-varney-interview-avatar-korra-seven-havens": {
+      "title": "15 Years Later, the Star of 'Legend of Korra' Looks Back: \"All These Avatars Leave an Imperfect Past\"",
+      "url": "https://www.polygon.com/janet-varney-interview-avatar-korra-seven-havens/",
+      "canonical": "polygon.com/janet-varney-interview-avatar-korra-seven-havens",
+      "published_dt": "2026-12-04T19:00:18+06:00",
+      "published_date": "2026-12-04T19:00:18+06:00",
+      "source": "Polygon",
+      "region": "Gaming",
+      "excerpt": "Janet Varney talks Korrassami, the truth behind all the online Korra hate, and her experience watching 'Avatar: Seven Havens'",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/korra.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:59.008349+06:00",
+      "last_seen": "2026-12-04T19:38:59.008353+06:00"
+    },
+    "polygon.com/star-wars-episode-x-casting-begun-skywalker-saga": {
+      "title": "Lucasfilm Begins Casting for New Star Wars Movie, and It's Brilliant",
+      "url": "https://www.polygon.com/star-wars-episode-x-casting-begun-skywalker-saga/",
+      "canonical": "polygon.com/star-wars-episode-x-casting-begun-skywalker-saga",
+      "published_dt": "2026-12-04T18:53:37+06:00",
+      "published_date": "2026-12-04T18:53:37+06:00",
+      "source": "Polygon",
+      "region": "Gaming",
+      "excerpt": "Jon Watts and Simon Kinberg's new Star Wars Skywalker trilogy is already looking for its leads.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/epmikkglpgvelwdwdsgfkb.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:59.008450+06:00",
+      "last_seen": "2026-12-04T19:38:59.008452+06:00"
+    },
+    "polygon.com/how-jingle-all-the-way-and-dawn-of-the-dead-influenced-violent-night-2": {
+      "title": "Arnold Schwarzenegger's Action Cult Classic Inspired the Wildest R-Rated Movie of 2026",
+      "url": "https://www.polygon.com/how-jingle-all-the-way-and-dawn-of-the-dead-influenced-violent-night-2/",
+      "canonical": "polygon.com/how-jingle-all-the-way-and-dawn-of-the-dead-influenced-violent-night-2",
+      "published_dt": "2026-12-04T18:00:18+06:00",
+      "published_date": "2026-12-04T18:00:18+06:00",
+      "source": "Polygon",
+      "region": "Gaming",
+      "excerpt": "Interviews with director Tommy Wirkola and stars David Harbour, Kristen Bell, and Joe Pantoliano about the mall setting of Violent Night 2",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23073012/image_w1280__1_.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:59.008540+06:00",
+      "last_seen": "2026-12-04T19:38:59.008542+06:00"
+    },
+    "polygon.com/alien-trilogy-remaster-nightdive": {
+      "title": "Classic Alien Trilogy Game Officially Returns With a Full Remaster",
+      "url": "https://www.polygon.com/alien-trilogy-remaster-nightdive/",
+      "canonical": "polygon.com/alien-trilogy-remaster-nightdive",
+      "published_dt": "2026-12-04T16:54:05+06:00",
+      "published_date": "2026-12-04T16:54:05+06:00",
+      "source": "Polygon",
+      "region": "Gaming",
+      "excerpt": "Nightdive Studios is bringing back the cult classic Alien Trilogy with a full remaster with updated graphics and quality-of-life improvements.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/aliens-trilogy-remaster.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:59.008622+06:00",
+      "last_seen": "2026-12-04T19:38:59.008623+06:00"
+    },
+    "polygon.com/game-of-thrones-a-knight-of-the-seven-kingdoms-season-2-release-date-leaked": {
+      "title": "HBO's Game of Thrones Spinoff Reportedly Sets Release Date",
+      "url": "https://www.polygon.com/game-of-thrones-a-knight-of-the-seven-kingdoms-season-2-release-date-leaked/",
+      "canonical": "polygon.com/game-of-thrones-a-knight-of-the-seven-kingdoms-season-2-release-date-leaked",
+      "published_dt": "2026-12-04T16:42:01+06:00",
+      "published_date": "2026-12-04T16:42:01+06:00",
+      "source": "Polygon",
+      "region": "Gaming",
+      "excerpt": "The director of A Knight of the Seven Kingdoms reportedly leaked the show's release date by mistake.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/peter-claffey_1.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:59.008703+06:00",
+      "last_seen": "2026-12-04T19:38:59.008705+06:00"
+    },
+    "kotaku.com/bitcoin-value-crashes-following-joint-ai-cryptography-warning-by-anthropic-google-and-microsoft-2001004181": {
+      "title": "Bitcoin Value Crashes Following Joint AI Cryptography Warning By Anthropic, Google, And Microsoft",
+      "url": "https://kotaku.com/bitcoin-value-crashes-following-joint-ai-cryptography-warning-by-anthropic-google-and-microsoft-2001004181",
+      "canonical": "kotaku.com/bitcoin-value-crashes-following-joint-ai-cryptography-warning-by-anthropic-google-and-microsoft-2001004181",
+      "published_dt": "2026-12-04T19:00:57+06:00",
+      "published_date": "2026-12-04T19:00:57+06:00",
+      "source": "Kotaku",
+      "region": "Gaming",
+      "excerpt": "Cryptocurrency markets are in tatters following the NSA's warning that stronger 'cryptographic protections' are now required as a result of AI advancements",
+      "image": "https://kotaku.com/app/uploads/2026/12/Cryptoland-official-image-with-Bitcoin-price-overtop.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:59.227067+06:00",
+      "last_seen": "2026-12-04T19:38:59.227071+06:00"
+    },
+    "kotaku.com/thief-reign-of-ash-waves-all-day-deadly-shadows-deckbuilder-stealth-2001004182": {
+      "title": "Thief Is Back! But As A Top-Down Deckbuilder…And I’m Struggling To Get My Head Around That",
+      "url": "https://kotaku.com/thief-reign-of-ash-waves-all-day-deadly-shadows-deckbuilder-stealth-2001004182",
+      "canonical": "kotaku.com/thief-reign-of-ash-waves-all-day-deadly-shadows-deckbuilder-stealth-2001004182",
+      "published_dt": "2026-12-04T18:00:59+06:00",
+      "published_date": "2026-12-04T18:00:59+06:00",
+      "source": "Kotaku",
+      "region": "Gaming",
+      "excerpt": "Looking Glass alumni Randy Smith Evergreen and Daniel Thron have a new take on the classic series",
+      "image": "https://kotaku.com/app/uploads/2026/12/thief-ash1-1280x720.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:59.227230+06:00",
+      "last_seen": "2026-12-04T19:38:59.227233+06:00"
+    },
+    "kotaku.com/unity-promises-ai-vibecoding-tools-that-would-let-anyone-make-a-game-without-even-booting-its-engine-2001003448": {
+      "title": "Unity Promises AI Vibecoding Tools That Would Let Anyone Make A Game Without Even Booting Its Engine",
+      "url": "https://kotaku.com/unity-promises-ai-vibecoding-tools-that-would-let-anyone-make-a-game-without-even-booting-its-engine-2001003448",
+      "canonical": "kotaku.com/unity-promises-ai-vibecoding-tools-that-would-let-anyone-make-a-game-without-even-booting-its-engine-2001003448",
+      "published_dt": "2026-12-04T17:30:21+06:00",
+      "published_date": "2026-12-04T17:30:21+06:00",
+      "source": "Kotaku",
+      "region": "Gaming",
+      "excerpt": "'In the age of AI game development, there’s a possibility developers may not ever have to actively launch Unity.'",
+      "image": "https://kotaku.com/app/uploads/2026/12/Unity-Engine-1280x720.jpeg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2026-12-04T19:38:59.227318+06:00",
+      "last_seen": "2026-12-04T19:38:59.227320+06:00",
+      "posted_at": "2026-12-04T19:53:13.184464+06:00"
+    },
+    "kotaku.com/dispatch-season-2-adhoc-confirmed-critical-role-steam-episodic-adventure-2001003451": {
+      "title": "It’s Official! Dispatch Is Getting A Season 2",
+      "url": "https://kotaku.com/dispatch-season-2-adhoc-confirmed-critical-role-steam-episodic-adventure-2001003451",
+      "canonical": "kotaku.com/dispatch-season-2-adhoc-confirmed-critical-role-steam-episodic-adventure-2001003451",
+      "published_dt": "2026-12-04T17:00:20+06:00",
+      "published_date": "2026-12-04T17:00:20+06:00",
+      "source": "Kotaku",
+      "region": "Gaming",
+      "excerpt": "Indie studio ends one-year anniversary celebrations with news of a sequel to the superhero adventure",
+      "image": "https://kotaku.com/app/uploads/2026/12/Dispatch-Season-2-1280x720.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:59.227393+06:00",
+      "last_seen": "2026-12-04T19:38:59.227395+06:00"
+    },
+    "gamesradar.com/games/grand-theft-auto/gta-6-nile-monitor": {
+      "title": "How to find a nile monitor in GTA 6",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-nile-monitor/",
+      "canonical": "gamesradar.com/games/grand-theft-auto/gta-6-nile-monitor",
+      "published_dt": "2026-12-04T19:07:06+06:00",
+      "published_date": "2026-12-04T19:07:06+06:00",
+      "source": "GamesRadar+",
+      "region": "Gaming",
+      "excerpt": "Here's where you need to look to find Nile monitors for Bret in Grand Theft Auto 6",
+      "image": "https://cdn.mos.cms.futurecdn.net/xNCkw5LjDjxG3e4Y4TqPgi-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:59.416582+06:00",
+      "last_seen": "2026-12-04T19:38:59.416587+06:00"
+    },
+    "gamesradar.com/entertainment/marvel-movies/thunderbolts-is-the-movie-that-best-sets-up-avengers-doomsday-because-it-shows-how-fractured-the-mcu-is": {
+      "title": "Thunderbolts is the movie that best sets up Avengers: Doomsday because it shows how fractured the MCU is",
+      "url": "https://www.gamesradar.com/entertainment/marvel-movies/thunderbolts-is-the-movie-that-best-sets-up-avengers-doomsday-because-it-shows-how-fractured-the-mcu-is/",
+      "canonical": "gamesradar.com/entertainment/marvel-movies/thunderbolts-is-the-movie-that-best-sets-up-avengers-doomsday-because-it-shows-how-fractured-the-mcu-is",
+      "published_dt": "2026-12-04T19:00:00+06:00",
+      "published_date": "2026-12-04T19:00:00+06:00",
+      "source": "GamesRadar+",
+      "region": "Gaming",
+      "excerpt": "On the road to Avengers: Doomsday, we revisit Thunderbolts*, or should we say, The New Avengers",
+      "image": "https://cdn.mos.cms.futurecdn.net/MimTcqAyiHpSKbySiQhvtH-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:59.416684+06:00",
+      "last_seen": "2026-12-04T19:38:59.416686+06:00"
+    },
+    "gamesradar.com/games/fortnite/fortnite-infinite": {
+      "title": "When does Fortnite Infinite start, and Portal codes confirmed",
+      "url": "https://www.gamesradar.com/games/fortnite/fortnite-infinite/",
+      "canonical": "gamesradar.com/games/fortnite/fortnite-infinite",
+      "published_dt": "2026-12-04T18:52:01+06:00",
+      "published_date": "2026-12-04T18:52:01+06:00",
+      "source": "GamesRadar+",
+      "region": "Gaming",
+      "excerpt": "Fortnite Chapter 8 launches on December 5, is called Infinite, and here's what we know about it so far",
+      "image": "https://cdn.mos.cms.futurecdn.net/MssNNCjDNXiX6geL3CdrMf-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2026-12-04T19:38:59.416771+06:00",
+      "last_seen": "2026-12-04T19:38:59.416773+06:00",
+      "posted_at": "2026-12-04T19:53:34.847726+06:00"
+    },
+    "gamesradar.com/games/world-of-warcraft/world-of-warcraft-forever-unveils-surprise-new-pirate-raid-a-10-man-encounter-blizzards-keeping-quiet-about-for-now": {
+      "title": "WoW: Forever unveils surprise new pirate raid – a 10-man that Blizzard's not ready to fully reveal",
+      "url": "https://www.gamesradar.com/games/world-of-warcraft/world-of-warcraft-forever-unveils-surprise-new-pirate-raid-a-10-man-encounter-blizzards-keeping-quiet-about-for-now/",
+      "canonical": "gamesradar.com/games/world-of-warcraft/world-of-warcraft-forever-unveils-surprise-new-pirate-raid-a-10-man-encounter-blizzards-keeping-quiet-about-for-now",
+      "published_dt": "2026-12-04T18:40:56+06:00",
+      "published_date": "2026-12-04T18:40:56+06:00",
+      "source": "GamesRadar+",
+      "region": "Gaming",
+      "excerpt": "The MMO's fans are already cookin' up theories",
+      "image": "https://cdn.mos.cms.futurecdn.net/YQZW9smDr7HXAVZ5ognYEg-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:59.416855+06:00",
+      "last_seen": "2026-12-04T19:38:59.416857+06:00"
+    },
+    "gamesradar.com/entertainment/anime-shows/the-leaks-are-true-jojos-bizarre-adventure-is-taking-another-six-month-break": {
+      "title": "The leaks are true: JoJo's Bizarre Adventure is taking another six-month break",
+      "url": "https://www.gamesradar.com/entertainment/anime-shows/the-leaks-are-true-jojos-bizarre-adventure-is-taking-another-six-month-break/",
+      "canonical": "gamesradar.com/entertainment/anime-shows/the-leaks-are-true-jojos-bizarre-adventure-is-taking-another-six-month-break",
+      "published_dt": "2026-12-04T18:25:45+06:00",
+      "published_date": "2026-12-04T18:25:45+06:00",
+      "source": "GamesRadar+",
+      "region": "Gaming",
+      "excerpt": "Steel Ball Run will return next year",
+      "image": "https://cdn.mos.cms.futurecdn.net/My4ift9H8miUhVmKh7XWpe-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:59.416929+06:00",
+      "last_seen": "2026-12-04T19:38:59.416931+06:00"
+    },
+    "gamesradar.com/games/grand-theft-auto/gta-6-had-to-draw-the-line-with-realism-to-avoid-boring-features-says-rockstar-boss-were-not-going-to-go-up-to-the-cashier-and-pay": {
+      "title": "GTA 6 had to draw the line with realism to avoid \"boring\" features, says Rockstar boss",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-had-to-draw-the-line-with-realism-to-avoid-boring-features-says-rockstar-boss-were-not-going-to-go-up-to-the-cashier-and-pay/",
+      "canonical": "gamesradar.com/games/grand-theft-auto/gta-6-had-to-draw-the-line-with-realism-to-avoid-boring-features-says-rockstar-boss-were-not-going-to-go-up-to-the-cashier-and-pay",
+      "published_dt": "2026-12-04T18:25:16+06:00",
+      "published_date": "2026-12-04T18:25:16+06:00",
+      "source": "GamesRadar+",
+      "region": "Gaming",
+      "excerpt": "Moments of role-play have to feel \"additive,\" otherwise they \"would be an annoying level of realism\"",
+      "image": "https://cdn.mos.cms.futurecdn.net/BaZVBJYGymFMbx4HnaNUZh-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:59.417004+06:00",
+      "last_seen": "2026-12-04T19:38:59.417005+06:00"
+    },
+    "gamesradar.com/games/jrpg/one-of-the-best-jrpgs-of-2025-just-got-a-huge-content-update-with-a-new-superboss-and-a-bunch-of-square-enix-crossover-characters-to-recruit": {
+      "title": "One of the best JRPGs of 2025 just got a huge content update with a new superboss",
+      "url": "https://www.gamesradar.com/games/jrpg/one-of-the-best-jrpgs-of-2025-just-got-a-huge-content-update-with-a-new-superboss-and-a-bunch-of-square-enix-crossover-characters-to-recruit/",
+      "canonical": "gamesradar.com/games/jrpg/one-of-the-best-jrpgs-of-2025-just-got-a-huge-content-update-with-a-new-superboss-and-a-bunch-of-square-enix-crossover-characters-to-recruit",
+      "published_dt": "2026-12-04T18:18:05+06:00",
+      "published_date": "2026-12-04T18:18:05+06:00",
+      "source": "GamesRadar+",
+      "region": "Gaming",
+      "excerpt": "Octopath Traveler 0 is now a year old",
+      "image": "https://cdn.mos.cms.futurecdn.net/7UqSRvMduXvRFwDntRk2hR-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:59.417075+06:00",
+      "last_seen": "2026-12-04T19:38:59.417089+06:00"
+    },
+    "gamesradar.com/games/grand-theft-auto/gta-6-bravado-banshee": {
+      "title": "Where to get a GTA 6 Bravado Banshee for Randy",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bravado-banshee/",
+      "canonical": "gamesradar.com/games/grand-theft-auto/gta-6-bravado-banshee",
+      "published_dt": "2026-12-04T18:15:12+06:00",
+      "published_date": "2026-12-04T18:15:12+06:00",
+      "source": "GamesRadar+",
+      "region": "Gaming",
+      "excerpt": "If you're looking to pick up a Bravado Banshee in GTA 6, there's one in particular that I recommend",
+      "image": "https://cdn.mos.cms.futurecdn.net/9S4j7wr3C8U95xv3cn4LDU-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:59.417161+06:00",
+      "last_seen": "2026-12-04T19:38:59.417163+06:00"
+    },
+    "gamesradar.com/games/final-fantasy/final-fantasy-14-evercold-benchmark-arrives-in-3-days-giving-us-our-first-taste-of-the-mmos-new-character-creation-tools": {
+      "title": "Final Fantasy 14 Evercold benchmark arrives in 3 days, giving us a taste of 8.0 character creation",
+      "url": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-14-evercold-benchmark-arrives-in-3-days-giving-us-our-first-taste-of-the-mmos-new-character-creation-tools/",
+      "canonical": "gamesradar.com/games/final-fantasy/final-fantasy-14-evercold-benchmark-arrives-in-3-days-giving-us-our-first-taste-of-the-mmos-new-character-creation-tools",
+      "published_dt": "2026-12-04T17:48:15+06:00",
+      "published_date": "2026-12-04T17:48:15+06:00",
+      "source": "GamesRadar+",
+      "region": "Gaming",
+      "excerpt": "Be still, my catgirl heart",
+      "image": "https://cdn.mos.cms.futurecdn.net/9mKqj7z7bmaJT2T65p5zcY-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:59.417233+06:00",
+      "last_seen": "2026-12-04T19:38:59.417235+06:00"
+    },
+    "gamesradar.com/games/adventure/dispatch-season-2-finally-announced-by-adhoc-studio-but-it-might-be-a-while-before-the-telltale-inspired-superhero-comedy-actually-returns": {
+      "title": "Dispatch season 2 finally announced, but it might be a while before it actually returns",
+      "url": "https://www.gamesradar.com/games/adventure/dispatch-season-2-finally-announced-by-adhoc-studio-but-it-might-be-a-while-before-the-telltale-inspired-superhero-comedy-actually-returns/",
+      "canonical": "gamesradar.com/games/adventure/dispatch-season-2-finally-announced-by-adhoc-studio-but-it-might-be-a-while-before-the-telltale-inspired-superhero-comedy-actually-returns",
+      "published_dt": "2026-12-04T17:34:59+06:00",
+      "published_date": "2026-12-04T17:34:59+06:00",
+      "source": "GamesRadar+",
+      "region": "Gaming",
+      "excerpt": "Could we see more at a certain awards show?",
+      "image": "https://cdn.mos.cms.futurecdn.net/BBSonvTgu4horBv4h4UZ5U-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:59.417303+06:00",
+      "last_seen": "2026-12-04T19:38:59.417305+06:00"
+    },
+    "gamesradar.com/entertainment/marvel-movies/marvel-has-hidden-a-tony-stark-easter-egg-in-the-new-avengers-doomsday-song": {
+      "title": "Marvel has hidden a Tony Stark Easter egg in the new Avengers: Doomsday song",
+      "url": "https://www.gamesradar.com/entertainment/marvel-movies/marvel-has-hidden-a-tony-stark-easter-egg-in-the-new-avengers-doomsday-song/",
+      "canonical": "gamesradar.com/entertainment/marvel-movies/marvel-has-hidden-a-tony-stark-easter-egg-in-the-new-avengers-doomsday-song",
+      "published_dt": "2026-12-04T17:20:55+06:00",
+      "published_date": "2026-12-04T17:20:55+06:00",
+      "source": "GamesRadar+",
+      "region": "Gaming",
+      "excerpt": "\"Mr. Stark, I don't feel so good\"",
+      "image": "https://cdn.mos.cms.futurecdn.net/NSV3SaqjpKYTCcjfHGpSG-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:59.417372+06:00",
+      "last_seen": "2026-12-04T19:38:59.417373+06:00"
+    },
+    "gamesradar.com/entertainment/marvel-movies/robert-downey-jr-says-doomsday-proves-everybody-is-one-decision-away-from-becoming-a-villain-and-now-were-more-convinced-than-ever-that-iron-man-caused-doom": {
+      "title": "Robert Downey Jr. says Doomsday proves everybody is \"one decision\" away from being a villain, so did Stark create Doom?",
+      "url": "https://www.gamesradar.com/entertainment/marvel-movies/robert-downey-jr-says-doomsday-proves-everybody-is-one-decision-away-from-becoming-a-villain-and-now-were-more-convinced-than-ever-that-iron-man-caused-doom/",
+      "canonical": "gamesradar.com/entertainment/marvel-movies/robert-downey-jr-says-doomsday-proves-everybody-is-one-decision-away-from-becoming-a-villain-and-now-were-more-convinced-than-ever-that-iron-man-caused-doom",
+      "published_dt": "2026-12-04T17:11:22+06:00",
+      "published_date": "2026-12-04T17:11:22+06:00",
+      "source": "GamesRadar+",
+      "region": "Gaming",
+      "excerpt": "Robert Downey Jr. won't reveal how Doctor Doom and Tony Stark are connected, but says both were \"one event\" away from either being a hero or a villain",
+      "image": "https://cdn.mos.cms.futurecdn.net/9tUySExnZiboFqMZNiYwuW-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:59.417443+06:00",
+      "last_seen": "2026-12-04T19:38:59.417445+06:00"
+    },
+    "gamesradar.com/entertainment/star-wars-movies/star-wars-screen-tests-are-starting-for-jon-watts-new-trilogy-and-a-new-generation-of-actors-are-linked": {
+      "title": "Star Wars screen tests are starting for Jon Watts' new trilogy – and a new generation are linked",
+      "url": "https://www.gamesradar.com/entertainment/star-wars-movies/star-wars-screen-tests-are-starting-for-jon-watts-new-trilogy-and-a-new-generation-of-actors-are-linked/",
+      "canonical": "gamesradar.com/entertainment/star-wars-movies/star-wars-screen-tests-are-starting-for-jon-watts-new-trilogy-and-a-new-generation-of-actors-are-linked",
+      "published_dt": "2026-12-04T17:05:37+06:00",
+      "published_date": "2026-12-04T17:05:37+06:00",
+      "source": "GamesRadar+",
+      "region": "Gaming",
+      "excerpt": "Casting is beginning for Episode 10",
+      "image": "https://cdn.mos.cms.futurecdn.net/y4QgDqVjDcyC6WLoD9abQb-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:59.417512+06:00",
+      "last_seen": "2026-12-04T19:38:59.417514+06:00"
+    },
+    "gamesradar.com/games/survival/palworld-1-1-is-an-update-based-on-fan-requests-pocketpair-lead-teases-and-its-arriving-in-under-2-weeks": {
+      "title": "Palworld 1.1 is an update \"based on fan requests,\" Pocketpair lead teases, and it's arriving in under 2 weeks",
+      "url": "https://www.gamesradar.com/games/survival/palworld-1-1-is-an-update-based-on-fan-requests-pocketpair-lead-teases-and-its-arriving-in-under-2-weeks/",
+      "canonical": "gamesradar.com/games/survival/palworld-1-1-is-an-update-based-on-fan-requests-pocketpair-lead-teases-and-its-arriving-in-under-2-weeks",
+      "published_dt": "2026-12-04T16:59:50+06:00",
+      "published_date": "2026-12-04T16:59:50+06:00",
+      "source": "GamesRadar+",
+      "region": "Gaming",
+      "excerpt": "Side by Side is all about \"community feedback\"",
+      "image": "https://cdn.mos.cms.futurecdn.net/7UsL9WmSqy6RNpbnsETqvL-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:59.417581+06:00",
+      "last_seen": "2026-12-04T19:38:59.417582+06:00"
+    },
+    "gamesradar.com/entertainment/marvel-movies/avengers-secret-wars-has-started-filming-ahead-of-its-december-2027-release-date": {
+      "title": "Avengers: Secret Wars has started filming ahead of its December 2027 release date",
+      "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-secret-wars-has-started-filming-ahead-of-its-december-2027-release-date/",
+      "canonical": "gamesradar.com/entertainment/marvel-movies/avengers-secret-wars-has-started-filming-ahead-of-its-december-2027-release-date",
+      "published_dt": "2026-12-04T16:54:57+06:00",
+      "published_date": "2026-12-04T16:54:57+06:00",
+      "source": "GamesRadar+",
+      "region": "Gaming",
+      "excerpt": "The Avengers: Doomsday sequel has started filming",
+      "image": "https://cdn.mos.cms.futurecdn.net/pxTZoo9ph3DndgrTVFcSE8-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:59.417648+06:00",
+      "last_seen": "2026-12-04T19:38:59.417649+06:00"
+    },
+    "rockpapershotgun.com/deltarune-chapter-5-delivers-a-final-goofy-misadventure-before-its-endgame-and-its-well-worth-the-jaunt": {
+      "title": "Deltarune: Chapter 5 delivers a final goofy misadventure before its endgame, and it's well worth the jaunt",
+      "url": "https://www.rockpapershotgun.com/deltarune-chapter-5-delivers-a-final-goofy-misadventure-before-its-endgame-and-its-well-worth-the-jaunt",
+      "canonical": "rockpapershotgun.com/deltarune-chapter-5-delivers-a-final-goofy-misadventure-before-its-endgame-and-its-well-worth-the-jaunt",
+      "published_dt": "2026-12-04T18:00:30+06:00",
+      "published_date": "2026-12-04T18:00:30+06:00",
+      "source": "Rock Paper Shotgun",
+      "region": "Gaming",
+      "excerpt": "Christmas is a time of togetherness. For tightening bonds with your peculiar mates, enjoying the good times even as darkness dawns, and for teaming up to fight a sentient flower given stupid, sexy human form. The game behind today’s door knows a little something about all three. It's Deltarune : Chapter 5! Read more",
+      "image": "https://assetsio.gnwcdn.com/Deltarune-Chapter-5-Advent-Calendar-2026.png?width=690&quality=85&format=jpg&auto=webp",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:38:59.710225+06:00",
+      "last_seen": "2026-12-04T19:38:59.710231+06:00"
+    },
+    "insider-gaming.com/escape-from-tarkov-end-of-wipe-event-start": {
+      "title": "Escape from Tarkov’s ‘End of Wipe’ Event Has Started",
+      "url": "https://insider-gaming.com/escape-from-tarkov-end-of-wipe-event-start/",
+      "canonical": "insider-gaming.com/escape-from-tarkov-end-of-wipe-event-start",
+      "published_dt": "2026-12-04T19:26:34+06:00",
+      "published_date": "2026-12-04T19:26:34+06:00",
+      "source": "Insider Gaming",
+      "region": "Gaming",
+      "excerpt": "Escape from Tarkov's next major seasonal update is coming, and a pre-wipe event has started, just like the old days. The post Escape from Tarkov’s ‘End of Wipe’ Event Has Started appeared first on Insider Gaming .",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2026-12-04T19:39:00.382029+06:00",
+      "last_seen": "2026-12-04T19:39:00.382033+06:00",
+      "posted_at": "2026-12-04T19:53:24.196201+06:00"
+    },
+    "insider-gaming.com/petit-planet-consoles-platforms": {
+      "title": "Is Petit Planet on PlayStation, XBOX, or Nintendo Switch Consoles? All Platforms, Explained",
+      "url": "https://insider-gaming.com/petit-planet-consoles-platforms/",
+      "canonical": "insider-gaming.com/petit-planet-consoles-platforms",
+      "published_dt": "2026-12-04T19:22:47+06:00",
+      "published_date": "2026-12-04T19:22:47+06:00",
+      "source": "Insider Gaming",
+      "region": "Gaming",
+      "excerpt": "Check out if HoYoverse's Petit Planet can be enjoyed on either PS5, XBOX Series X|S, or the Nintendo Switch or Switch consoles. The post Is Petit Planet on PlayStation, XBOX, or Nintendo Switch Consoles? All Platforms, Explained appeared first on Insider Gaming .",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:39:00.382292+06:00",
+      "last_seen": "2026-12-04T19:39:00.382296+06:00"
+    },
+    "insider-gaming.com/gta-6-chatfield-storage-logistics-all-key-valuables": {
+      "title": "How to Find and Complete Chatfield Storage & Logistics Illegal Operation in GTA 6—All Key Valuables",
+      "url": "https://insider-gaming.com/gta-6-chatfield-storage-logistics-all-key-valuables/",
+      "canonical": "insider-gaming.com/gta-6-chatfield-storage-logistics-all-key-valuables",
+      "published_dt": "2026-12-04T19:21:41+06:00",
+      "published_date": "2026-12-04T19:21:41+06:00",
+      "source": "Insider Gaming",
+      "region": "Gaming",
+      "excerpt": "Here’s a guide to finding the Chatfield Storage & Logistics illegal operation in GTA 6 and grabbing all its key valuables. The post How to Find and Complete Chatfield Storage & Logistics Illegal Operation in GTA 6—All Key Valuables appeared first on Insider Gaming .",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:39:00.382506+06:00",
+      "last_seen": "2026-12-04T19:39:00.382508+06:00"
+    },
+    "insider-gaming.com/can-you-get-jasons-car-back-in-gta-6-hidden-garage-location-explained": {
+      "title": "Can You Get Jason’s Car Back in GTA 6? Hidden Garage Location, Explained",
+      "url": "https://insider-gaming.com/can-you-get-jasons-car-back-in-gta-6-hidden-garage-location-explained/",
+      "canonical": "insider-gaming.com/can-you-get-jasons-car-back-in-gta-6-hidden-garage-location-explained",
+      "published_dt": "2026-12-04T18:53:04+06:00",
+      "published_date": "2026-12-04T18:53:04+06:00",
+      "source": "Insider Gaming",
+      "region": "Gaming",
+      "excerpt": "If you're trying to find Jason's original car in GTA 6, you won't need to look for, but you do have a massive task to accomplish first... The post Can You Get Jason’s Car Back in GTA 6? Hidden Garage Location, Explained appeared first on Insider Gaming .",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:39:00.382682+06:00",
+      "last_seen": "2026-12-04T19:39:00.382684+06:00"
+    },
+    "insider-gaming.com/genshin-impact-7-3-livestream-redeem-codes": {
+      "title": "All Redeem Codes For Genshin Impact 7.3 Livestream & How to Redeem Them",
+      "url": "https://insider-gaming.com/genshin-impact-7-3-livestream-redeem-codes/",
+      "canonical": "insider-gaming.com/genshin-impact-7-3-livestream-redeem-codes",
+      "published_dt": "2026-12-04T18:28:43+06:00",
+      "published_date": "2026-12-04T18:28:43+06:00",
+      "source": "Insider Gaming",
+      "region": "Gaming",
+      "excerpt": "Here are the three new redeem codes revealed during the Genshin Impact version 7.3 livestream. They give 300 Primogems and additional rewards. The post All Redeem Codes For Genshin Impact 7.3 Livestream & How to Redeem Them appeared first on Insider Gaming .",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:39:00.382842+06:00",
+      "last_seen": "2026-12-04T19:39:00.382844+06:00"
+    },
+    "insider-gaming.com/gta-6-leonida-carrier-warehouse-all-key-valuables": {
+      "title": "How to Find and Complete the Leonida Carrier Warehouse Illegal Operation in GTA 6—All Key Valuables",
+      "url": "https://insider-gaming.com/gta-6-leonida-carrier-warehouse-all-key-valuables/",
+      "canonical": "insider-gaming.com/gta-6-leonida-carrier-warehouse-all-key-valuables",
+      "published_dt": "2026-12-04T18:26:05+06:00",
+      "published_date": "2026-12-04T18:26:05+06:00",
+      "source": "Insider Gaming",
+      "region": "Gaming",
+      "excerpt": "Here’s a guide to finding the Leonida Carrier Warehouse illegal operation in GTA 6 and grabbing all its key valuables. The post How to Find and Complete the Leonida Carrier Warehouse Illegal Operation in GTA 6—All Key Valuables appeared first on Insider Gaming .",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:39:00.383009+06:00",
+      "last_seen": "2026-12-04T19:39:00.383011+06:00"
+    },
+    "insider-gaming.com/all-petit-planet-codes-how-to-redeem-them-december-2026": {
+      "title": "All Petit Planet Codes & How To Redeem Them (December 2026)",
+      "url": "https://insider-gaming.com/all-petit-planet-codes-how-to-redeem-them-december-2026/",
+      "canonical": "insider-gaming.com/all-petit-planet-codes-how-to-redeem-them-december-2026",
+      "published_dt": "2026-12-04T18:17:17+06:00",
+      "published_date": "2026-12-04T18:17:17+06:00",
+      "source": "Insider Gaming",
+      "region": "Gaming",
+      "excerpt": "Here's every active reward code for Petit Planet, as well as a handy guide as to how to redeem them all in-game. The post All Petit Planet Codes & How To Redeem Them (December 2026) appeared first on Insider Gaming .",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:39:00.383194+06:00",
+      "last_seen": "2026-12-04T19:39:00.383197+06:00"
+    },
+    "insider-gaming.com/contexto-hints-answer-for-december-4-2026": {
+      "title": "Contexto Hints & Answer For December 4, 2026",
+      "url": "https://insider-gaming.com/contexto-hints-answer-for-december-4-2026/",
+      "canonical": "insider-gaming.com/contexto-hints-answer-for-december-4-2026",
+      "published_dt": "2026-12-04T17:36:02+06:00",
+      "published_date": "2026-12-04T17:36:02+06:00",
+      "source": "Insider Gaming",
+      "region": "Gaming",
+      "excerpt": "Are you stuck trying to guess today’s Contexto answer? Get today’s hints and full answer for December 4, 2026. The post Contexto Hints & Answer For December 4, 2026 appeared first on Insider Gaming .",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:39:00.383356+06:00",
+      "last_seen": "2026-12-04T19:39:00.383358+06:00"
+    },
+    "insider-gaming.com/where-is-the-alien-building-in-gta-6-alien-bunker-code-puzzle-explained": {
+      "title": "Where is the ‘Alien Building’ in GTA 6? Alien Bunker Code & Puzzle, Explained",
+      "url": "https://insider-gaming.com/where-is-the-alien-building-in-gta-6-alien-bunker-code-puzzle-explained/",
+      "canonical": "insider-gaming.com/where-is-the-alien-building-in-gta-6-alien-bunker-code-puzzle-explained",
+      "published_dt": "2026-12-04T17:28:21+06:00",
+      "published_date": "2026-12-04T17:28:21+06:00",
+      "source": "Insider Gaming",
+      "region": "Gaming",
+      "excerpt": "There's a secret alien bunker in GTA 6, but where is it, what's the code to get in, and how do you resolve the puzzle inside? The post Where is the ‘Alien Building’ in GTA 6? Alien Bunker Code & Puzzle, Explained appeared first on Insider Gaming .",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:39:00.383524+06:00",
+      "last_seen": "2026-12-04T19:39:00.383526+06:00"
+    },
+    "insider-gaming.com/where-to-find-lucias-original-leak-outfit-in-gta-6": {
+      "title": "Where To Find Lucia’s Original ‘Leak’ Outfit in GTA 6",
+      "url": "https://insider-gaming.com/where-to-find-lucias-original-leak-outfit-in-gta-6/",
+      "canonical": "insider-gaming.com/where-to-find-lucias-original-leak-outfit-in-gta-6",
+      "published_dt": "2026-12-04T17:02:22+06:00",
+      "published_date": "2026-12-04T17:02:22+06:00",
+      "source": "Insider Gaming",
+      "region": "Gaming",
+      "excerpt": "Lucia's iconic blue and pink 'leak outfit' from GTA 6 can be bought in a cheap and easy store, but where is it? Find out here. The post Where To Find Lucia’s Original ‘Leak’ Outfit in GTA 6 appeared first on Insider Gaming .",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:39:00.383684+06:00",
+      "last_seen": "2026-12-04T19:39:00.383686+06:00"
+    },
+    "nintendolife.com/guides/last-chance-to-check-out-these-24-great-games-in-nintendos-cyber-deals-eshop-sale-europe": {
+      "title": "Guide: Last Chance To Check Out These 24 Great Games In Nintendo's 'Cyber Deals' eShop Sale (Europe)",
+      "url": "https://www.nintendolife.com/guides/last-chance-to-check-out-these-24-great-games-in-nintendos-cyber-deals-eshop-sale-europe",
+      "canonical": "nintendolife.com/guides/last-chance-to-check-out-these-24-great-games-in-nintendos-cyber-deals-eshop-sale-europe",
+      "published_dt": "2026-12-04T19:30:00+06:00",
+      "published_date": "2026-12-04T19:30:00+06:00",
+      "source": "Nintendo Life",
+      "region": "Gaming",
+      "excerpt": "Yep, another one. This is your friendly reminder that the European eShop 'Cyber Deals' sale ends this Sunday (6th December), so you only have a couple of days left to make the most of the discounts in this one! Now, we know what you're thinking. Hold on, didn't Nintendo just have a sale on the European eShop? Yes, that is correct. But that was the Black Friday savings, and now it's time for Cyber Monday. Read the full article on nintendolife.com",
+      "image": "https://images.nintendolife.com/898e53bece0e6/large.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:39:00.871184+06:00",
+      "last_seen": "2026-12-04T19:39:00.871189+06:00"
+    },
+    "nintendolife.com/news/2026/12/resident-evil-requiems-dlc-expansion-is-progressing-smoothly": {
+      "title": "Resident Evil Requiem's DLC Expansion Is \"Progressing Smoothly\"",
+      "url": "https://www.nintendolife.com/news/2026/12/resident-evil-requiems-dlc-expansion-is-progressing-smoothly",
+      "canonical": "nintendolife.com/news/2026/12/resident-evil-requiems-dlc-expansion-is-progressing-smoothly",
+      "published_dt": "2026-12-04T17:45:00+06:00",
+      "published_date": "2026-12-04T17:45:00+06:00",
+      "source": "Nintendo Life",
+      "region": "Gaming",
+      "excerpt": "Could it appear at The Game Awards? It's been such an exceptionally busy year, it's easy to forget that Resident Evil Requiem hit shelves back in February. Yet as we gradually approach the game's one year anniversary, there's still no sign of its upcoming DLC expansion. In a new interview with Capcom producer Masato Kumazawa, however, it seems the new content is \"progressing smoothly\" (thanks, Destructoid ). Read the full article on nintendolife.com",
+      "image": "https://images.nintendolife.com/fea471aac64cc/large.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:39:00.871453+06:00",
+      "last_seen": "2026-12-04T19:39:00.871456+06:00"
+    },
+    "nintendolife.com/news/2026/12/dispatch-will-serve-up-more-superhero-drama-in-upcoming-season-2": {
+      "title": "Dispatch Will Serve Up More Superhero Drama In Upcoming 'Season 2'",
+      "url": "https://www.nintendolife.com/news/2026/12/dispatch-will-serve-up-more-superhero-drama-in-upcoming-season-2",
+      "canonical": "nintendolife.com/news/2026/12/dispatch-will-serve-up-more-superhero-drama-in-upcoming-season-2",
+      "published_dt": "2026-12-04T17:00:00+06:00",
+      "published_date": "2026-12-04T17:00:00+06:00",
+      "source": "Nintendo Life",
+      "region": "Gaming",
+      "excerpt": "Mecha exciting. Well, we thought this might happen at some point. AdHoc Studio has announced that the beloved superhero drama Dispatch is getting a 'Season 2' follow-up. The team made the announcement at last night's 'Dispatch: Night Shift' event in Los Angeles, celebrating the game's one-year anniversary. Read the full article on nintendolife.com",
+      "image": "https://images.nintendolife.com/f8fc840ee2e58/large.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:39:00.871676+06:00",
+      "last_seen": "2026-12-04T19:39:00.871678+06:00"
+    },
+    "pushsquare.com/news/2026/12/youll-be-able-to-buy-iron-man-ps5-on-disc-before-sony-deadline": {
+      "title": "You'll Be Able to Buy Iron Man PS5 on Disc Before Sony Deadline",
+      "url": "https://www.pushsquare.com/news/2026/12/youll-be-able-to-buy-iron-man-ps5-on-disc-before-sony-deadline",
+      "canonical": "pushsquare.com/news/2026/12/youll-be-able-to-buy-iron-man-ps5-on-disc-before-sony-deadline",
+      "published_dt": "2026-12-04T19:30:00+06:00",
+      "published_date": "2026-12-04T19:30:00+06:00",
+      "source": "Push Square",
+      "region": "Gaming",
+      "excerpt": "No microtransactions in EA release. Marvel’s Iron Man , the new superhero adventure from EA Motive, will be available physically before Sony’s deadline in January 2028 . Speaking with IGN , representatives for the publisher confirmed its plans to release the game on Blu-ray disc, meaning fans will be able to add it to their collection alongside Insomniac’s Marvel’s Spider-Man games. Read the full article on pushsquare.com",
+      "image": "https://images.pushsquare.com/1508f71eec1e8/large.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:39:01.378948+06:00",
+      "last_seen": "2026-12-04T19:39:01.378952+06:00"
+    },
+    "pushsquare.com/news/2026/12/the-highly-acclaimed-mouse-p-i-for-hire-is-getting-story-dlc-early-next-year": {
+      "title": "The Highly Acclaimed MOUSE: P.I. For Hire Is Getting Story DLC Early Next Year",
+      "url": "https://www.pushsquare.com/news/2026/12/the-highly-acclaimed-mouse-p-i-for-hire-is-getting-story-dlc-early-next-year",
+      "canonical": "pushsquare.com/news/2026/12/the-highly-acclaimed-mouse-p-i-for-hire-is-getting-story-dlc-early-next-year",
+      "published_dt": "2026-12-04T17:15:00+06:00",
+      "published_date": "2026-12-04T17:15:00+06:00",
+      "source": "Push Square",
+      "region": "Gaming",
+      "excerpt": "The Invincible Trio coming soon. In a strong year for games, MOUSE: P.I. for Hire managed to stand out from the crowd, becoming a breakout indie hit back in April. Fans will be pleased to know that DLC is coming very soon. Developer Fumi Games has announced The Invincible Trio , a prequel story chapter that arrives on 10th February, 2027: Read the full article on pushsquare.com",
+      "image": "https://images.pushsquare.com/a5b37a93a3370/large.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:39:01.379223+06:00",
+      "last_seen": "2026-12-04T19:39:01.379227+06:00"
+    },
+    "purexbox.com/news/2026/12/six-xbox-game-pass-titles-get-new-reveals-at-most-wanted-2026-showcase": {
+      "title": "Six Xbox Game Pass Titles Get New Reveals At Most Wanted 2026 Showcase",
+      "url": "https://www.purexbox.com/news/2026/12/six-xbox-game-pass-titles-get-new-reveals-at-most-wanted-2026-showcase",
+      "canonical": "purexbox.com/news/2026/12/six-xbox-game-pass-titles-get-new-reveals-at-most-wanted-2026-showcase",
+      "published_dt": "2026-12-04T19:00:00+06:00",
+      "published_date": "2026-12-04T19:00:00+06:00",
+      "source": "Pure Xbox",
+      "region": "Gaming",
+      "excerpt": "Including a brand-new Game Pass announcement. Last night, the PC Gaming Show's \"Most Wanted\" stream delivered a plethora of new Xbox reveals. Of the 20 Xbox announcements, six upcoming Xbox Game Pass titles received updated release window trailers, including a brand-new addition to the 2027's lineup. We got fresh looks at Stranger Than Heaven , The Expanse: Osiris Reborn , and a few others. Read the full article on purexbox.com",
+      "image": "https://images.purexbox.com/a5ac3c54bcd2c/large.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:39:01.921721+06:00",
+      "last_seen": "2026-12-04T19:39:01.921724+06:00"
+    },
+    "purexbox.com/news/2026/12/roundup-all-the-xbox-reveals-from-the-pc-gaming-show-most-wanted-2026": {
+      "title": "Roundup: All The Xbox Reveals From The PC Gaming Show Most Wanted 2026",
+      "url": "https://www.purexbox.com/news/2026/12/roundup-all-the-xbox-reveals-from-the-pc-gaming-show-most-wanted-2026",
+      "canonical": "purexbox.com/news/2026/12/roundup-all-the-xbox-reveals-from-the-pc-gaming-show-most-wanted-2026",
+      "published_dt": "2026-12-04T18:00:00+06:00",
+      "published_date": "2026-12-04T18:00:00+06:00",
+      "source": "Pure Xbox",
+      "region": "Gaming",
+      "excerpt": "Alien, Talos Principle 3 and a whole lot more! Before we get to the big Game Awards event next week, we were treated to a special PC Gaming Show \"Most Wanted\" edition last night via the folks at PC Gamer, and it happened to include over 20 Xbox reveals in all. There were some pretty big announcements in here as well, including the Alien Trilogy: Definitive Edition from Nightdive Studios, an Xbox reveal for The Talos Principle 3 (which was previously believed to be skipping the platform), and dates and trailers for a whole bunch of 2027 Xbox Game Pass titles. Read the full article on purexbox.com",
+      "image": "https://images.purexbox.com/5dbb29c2b7163/large.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2026-12-04T19:39:01.921942+06:00",
+      "last_seen": "2026-12-04T19:39:01.921944+06:00",
+      "posted_at": "2026-12-04T19:53:08.839332+06:00"
+    },
+    "purexbox.com/news/2026/12/10plus-xbox-games-are-out-today-including-a-new-co-op-game-about-digging-a-hole-december-4": {
+      "title": "10+ Xbox Games Are Out Today, Including A New Co-op Game About Digging A Hole (December 4)",
+      "url": "https://www.purexbox.com/news/2026/12/10plus-xbox-games-are-out-today-including-a-new-co-op-game-about-digging-a-hole-december-4",
+      "canonical": "purexbox.com/news/2026/12/10plus-xbox-games-are-out-today-including-a-new-co-op-game-about-digging-a-hole-december-4",
+      "published_dt": "2026-12-04T17:00:00+06:00",
+      "published_date": "2026-12-04T17:00:00+06:00",
+      "source": "Pure Xbox",
+      "region": "Gaming",
+      "excerpt": "Shovel-core on Xbox Game Pass. Happy Friday, folks! Let's take a look at all the new games launching on Xbox today There's a handful of games coming out of the wild today, with the main highlights being a bop for Xbox Game Pass and a pretty decent-looking horror game called Bleeding Nightmare . Read the full article on purexbox.com",
+      "image": "https://images.purexbox.com/eb1bf2c74f5a7/large.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-04T19:39:01.922160+06:00",
+      "last_seen": "2026-12-04T19:39:01.922163+06:00"
     }
   },
   "events": {
-    "evt_7587a180812893": {
-      "event_id": "evt_7587a180812893",
-      "event_key": "the elder scrolls vi title sentinel",
-      "event_subject": "The Elder Scrolls VI",
-      "event_type": "other",
-      "event_frame": {
-        "event_key": "the elder scrolls vi title sentinel",
-        "subject": "The Elder Scrolls VI",
-        "event_type": "other",
-        "action": "announced title and setting",
-        "status": "confirmed",
-        "modality": "unknown",
-        "game": "The Elder Scrolls VI",
-        "franchise": "The Elder Scrolls",
-        "institution": "Bethesda Game Studios",
-        "target": "fans",
-        "platforms": [
-          "PC",
-          "PlayStation",
-          "Xbox"
-        ],
-        "topic": "game announcement"
-      },
-      "sources": [
-        "The Escapist"
-      ],
-      "event_sources": [
-        "The Escapist"
-      ],
-      "claims": [
-        "Title is Sentinel, set in Hammerfell, no release date"
-      ],
-      "importance_score": 46,
-      "coverage_score": 2,
-      "originality_score": 8,
-      "significance_score": 20,
-      "freshness_score": 10,
-      "source_trust_score": 6,
-      "headline": "Bethesda Reveals Elder Scrolls VI Title “Sentinel” with Hammerfell Setting",
-      "summary": "Bethesda Game Studios announced the official name Sentinel for The Elder Scrolls VI, confirming a Hammerfell backdrop but offering no release date.",
-      "published_at": "2026-11-04T12:13:14+06:00",
-      "selected_at": "2026-11-04T07:23:19.054006+00:00",
-      "status": "published",
-      "message_id": 930,
-      "published_versions": [
-        {
-          "published_at": "2026-11-04T07:23:19.054006+00:00",
-          "headline": "Bethesda Reveals Elder Scrolls VI Title “Sentinel” with Hammerfell Setting",
-          "claims": [
-            "Title is Sentinel, set in Hammerfell, no release date"
-          ]
-        }
-      ]
-    },
-    "evt_1f1f2bd323a918": {
-      "event_id": "evt_1f1f2bd323a918",
-      "event_key": "goddess of victory nikke security launcher tampering",
-      "event_subject": "Goddess of Victory: NIKKE",
-      "event_type": "other",
-      "event_frame": {
-        "event_key": "goddess of victory nikke security launcher tampering",
-        "subject": "Goddess of Victory: NIKKE",
-        "event_type": "other",
-        "action": "reported third‑party tampering of PC launcher",
-        "status": "confirmed",
-        "modality": "unknown",
-        "game": "Goddess of Victory: NIKKE",
-        "franchise": "NIKKE",
-        "institution": "Siliconera",
-        "target": "PC players",
-        "platforms": [
-          "PC"
-        ],
-        "topic": "cybersecurity"
-      },
-      "sources": [
-        "Siliconera"
-      ],
-      "event_sources": [
-        "Siliconera"
-      ],
-      "claims": [
-        "PC launcher may be infected by a stealer agent"
-      ],
-      "importance_score": 38,
-      "coverage_score": 2,
-      "originality_score": 8,
-      "significance_score": 12,
-      "freshness_score": 10,
-      "source_trust_score": 6,
-      "headline": "Goddess of Victory: NIKKE PC Launcher Compromised by Third Party",
-      "summary": "A third‑party tampered the Goddess of Victory: NIKKE PC launcher, exposing players to a stealer agent that can harvest passwords, payment data and crypto wallets.",
-      "published_at": "2026-11-04T10:30:00+06:00",
-      "selected_at": "2026-11-04T07:23:26.315919+00:00",
-      "status": "published",
-      "message_id": 931,
-      "published_versions": [
-        {
-          "published_at": "2026-11-04T07:23:26.315919+00:00",
-          "headline": "Goddess of Victory: NIKKE PC Launcher Compromised by Third Party",
-          "claims": [
-            "PC launcher may be infected by a stealer agent"
-          ]
-        }
-      ]
-    },
     "evt_2480ecc79ddea3": {
       "event_id": "evt_2480ecc79ddea3",
       "event_key": "accessible games initiative tag adoption by major publishers",
@@ -15225,6 +15941,318 @@
           "published_at": "2026-12-04T01:50:21.866466+00:00",
           "headline": "Devolver Direct Unveils Atmospheric Ice‑Skating Adventure North Shore",
           "claims": []
+        }
+      ]
+    },
+    "evt_df292fa2702cde": {
+      "event_id": "evt_df292fa2702cde",
+      "event_key": "xbox reveals at pc gaming show most wanted 2026",
+      "event_subject": "Xbox announcements",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "xbox reveals at pc gaming show most wanted 2026",
+        "subject": "Xbox announcements",
+        "event_type": "other",
+        "action": "reveal",
+        "status": "confirmed",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "Xbox",
+        "institution": "Microsoft",
+        "target": "gamers",
+        "platforms": [],
+        "topic": "gaming announcements"
+      },
+      "sources": [
+        "Pure Xbox"
+      ],
+      "event_sources": [
+        "Pure Xbox"
+      ],
+      "claims": [
+        "multiple Xbox titles announced including Alien Trilogy Definitive Edition and Talos Principle 3"
+      ],
+      "importance_score": 60,
+      "coverage_score": 2,
+      "originality_score": 10,
+      "significance_score": 30,
+      "freshness_score": 10,
+      "source_trust_score": 8,
+      "headline": "Xbox Unveils Massive Lineup of 2027 Game Pass Titles at PC Gaming Show",
+      "summary": "The PC Gaming Show Most Wanted 2026 revealed over 20 Xbox announcements, including new releases, DLCs, and the highly anticipated Talos Principle 3.",
+      "published_at": "2026-12-04T18:00:00+06:00",
+      "selected_at": "2026-12-04T13:53:08.839364+00:00",
+      "status": "published",
+      "message_id": 1178,
+      "published_versions": [
+        {
+          "published_at": "2026-12-04T13:53:08.839364+00:00",
+          "headline": "Xbox Unveils Massive Lineup of 2027 Game Pass Titles at PC Gaming Show",
+          "claims": [
+            "multiple Xbox titles announced including Alien Trilogy Definitive Edition and Talos Principle 3"
+          ]
+        }
+      ]
+    },
+    "evt_a4a22eb4cf963c": {
+      "event_id": "evt_a4a22eb4cf963c",
+      "event_key": "unity ai vibecoding tool promise",
+      "event_subject": "Unity AI Vibecoding tools",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "unity ai vibecoding tool promise",
+        "subject": "Unity AI Vibecoding tools",
+        "event_type": "other",
+        "action": "promise",
+        "status": "planned",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Unity Technologies",
+        "target": "developers",
+        "platforms": [],
+        "topic": "game development AI"
+      },
+      "sources": [
+        "Kotaku"
+      ],
+      "event_sources": [
+        "Kotaku"
+      ],
+      "claims": [
+        "AI tools could allow game creation without launching engine"
+      ],
+      "importance_score": 51,
+      "coverage_score": 2,
+      "originality_score": 8,
+      "significance_score": 25,
+      "freshness_score": 10,
+      "source_trust_score": 6,
+      "headline": "Unity Unveils AI Vibecoding Tools to Build Games Without Opening Engine",
+      "summary": "Unity announced AI‑driven vibecoding that lets developers give natural‑language instructions to create and test games without ever launching the engine.",
+      "published_at": "2026-12-04T17:30:21+06:00",
+      "selected_at": "2026-12-04T13:53:13.184496+00:00",
+      "status": "published",
+      "message_id": 1179,
+      "published_versions": [
+        {
+          "published_at": "2026-12-04T13:53:13.184496+00:00",
+          "headline": "Unity Unveils AI Vibecoding Tools to Build Games Without Opening Engine",
+          "claims": [
+            "AI tools could allow game creation without launching engine"
+          ]
+        }
+      ]
+    },
+    "evt_62cf8abe789692": {
+      "event_id": "evt_62cf8abe789692",
+      "event_key": "microsoft windowsupdate pcs not starting issue report",
+      "event_subject": "Microsoft confirms PCs failing to start after latest Windows update",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "microsoft windowsupdate pcs not starting issue report",
+        "subject": "Microsoft confirms PCs failing to start after latest Windows update",
+        "event_type": "other",
+        "action": "acknowledge_issue",
+        "status": "investigating",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Microsoft",
+        "target": "PC owners",
+        "platforms": [
+          "Windows PC"
+        ],
+        "topic": "software_issue"
+      },
+      "sources": [
+        "PC Gamer"
+      ],
+      "event_sources": [
+        "PC Gamer"
+      ],
+      "claims": [
+        "Provides commands to recover affected systems"
+      ],
+      "importance_score": 42,
+      "coverage_score": 2,
+      "originality_score": 10,
+      "significance_score": 12,
+      "freshness_score": 10,
+      "source_trust_score": 8,
+      "headline": "Microsoft Confirms PCs Won’t Boot After Latest Windows Update",
+      "summary": "Users with the October KB5127936 update and older Photoshop Elements or disc‑burning software may find their PCs stuck at the Windows logo.",
+      "published_at": "2026-12-04T18:53:18+06:00",
+      "selected_at": "2026-12-04T13:53:18.258471+00:00",
+      "status": "published",
+      "message_id": 1180,
+      "published_versions": [
+        {
+          "published_at": "2026-12-04T13:53:18.258471+00:00",
+          "headline": "Microsoft Confirms PCs Won’t Boot After Latest Windows Update",
+          "claims": [
+            "Provides commands to recover affected systems"
+          ]
+        }
+      ]
+    },
+    "evt_f9a5a496475ed9": {
+      "event_id": "evt_f9a5a496475ed9",
+      "event_key": "battlestategames escapefromtarkov endofwipe event start",
+      "event_subject": "Escape from Tarkov “End of Wipe” event",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "battlestategames escapefromtarkov endofwipe event start",
+        "subject": "Escape from Tarkov “End of Wipe” event",
+        "event_type": "other",
+        "action": "start",
+        "status": "ongoing",
+        "modality": "unknown",
+        "game": "Escape from Tarkov",
+        "franchise": "Escape from Tarkov",
+        "institution": "Battlestate Games",
+        "target": "players",
+        "platforms": [
+          "PC"
+        ],
+        "topic": "seasonal_update"
+      },
+      "sources": [
+        "Insider Gaming"
+      ],
+      "event_sources": [
+        "Insider Gaming"
+      ],
+      "claims": [
+        "Pre‑wipe seasonal event has begun"
+      ],
+      "importance_score": 41,
+      "coverage_score": 2,
+      "originality_score": 12,
+      "significance_score": 7,
+      "freshness_score": 10,
+      "source_trust_score": 10,
+      "headline": "Escape from Tarkov Launches End‑of‑Wipe Event Ahead of UNTAR Control",
+      "summary": "Battlestate Games introduces a three‑day global End‑of‑Wipe event in the PvP Season mode as the Kord Breach season concludes on December 7.",
+      "published_at": "2026-12-04T19:26:34+06:00",
+      "selected_at": "2026-12-04T13:53:24.196230+00:00",
+      "status": "published",
+      "message_id": 1181,
+      "published_versions": [
+        {
+          "published_at": "2026-12-04T13:53:24.196230+00:00",
+          "headline": "Escape from Tarkov Launches End‑of‑Wipe Event Ahead of UNTAR Control",
+          "claims": [
+            "Pre‑wipe seasonal event has begun"
+          ]
+        }
+      ]
+    },
+    "evt_10343c0043cf69": {
+      "event_id": "evt_10343c0043cf69",
+      "event_key": "arcsystemworks guiltygearstrive nexuscontrols feature introduction",
+      "event_subject": "Guilty Gear Strive introduces “Nexus Controls”",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "arcsystemworks guiltygearstrive nexuscontrols feature introduction",
+        "subject": "Guilty Gear Strive introduces “Nexus Controls”",
+        "event_type": "other",
+        "action": "add_control_scheme",
+        "status": "confirmed",
+        "modality": "unknown",
+        "game": "Guilty Gear Strive",
+        "franchise": "Guilty Gear",
+        "institution": "Arc System Works",
+        "target": "players",
+        "platforms": [
+          "PS5",
+          "Xbox Series X|S",
+          "PC"
+        ],
+        "topic": "gameplay_features"
+      },
+      "sources": [
+        "Eurogamer"
+      ],
+      "event_sources": [
+        "Eurogamer"
+      ],
+      "claims": [
+        "New simplified control option similar to Street Fighter 6’s Modern Controls"
+      ],
+      "importance_score": 38,
+      "coverage_score": 2,
+      "originality_score": 10,
+      "significance_score": 8,
+      "freshness_score": 10,
+      "source_trust_score": 8,
+      "headline": "Guilty Gear Strive Unveils Nexus Controls to Simplify Fighting Gameplay",
+      "summary": "Arc System Works introduces Nexus Controls, a streamlined input scheme that sits alongside classic buttons, aiming to lower the skill barrier for new and disabled players.",
+      "published_at": "2026-12-04T19:07:40+06:00",
+      "selected_at": "2026-12-04T13:53:29.504386+00:00",
+      "status": "published",
+      "message_id": 1182,
+      "published_versions": [
+        {
+          "published_at": "2026-12-04T13:53:29.504386+00:00",
+          "headline": "Guilty Gear Strive Unveils Nexus Controls to Simplify Fighting Gameplay",
+          "claims": [
+            "New simplified control option similar to Street Fighter 6’s Modern Controls"
+          ]
+        }
+      ]
+    },
+    "evt_768aea3c0f1488": {
+      "event_id": "evt_768aea3c0f1488",
+      "event_key": "epicgames fortnite infinite season start",
+      "event_subject": "Fortnite Chapter 8 “Infinite” start date and portal codes",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "epicgames fortnite infinite season start",
+        "subject": "Fortnite Chapter 8 “Infinite” start date and portal codes",
+        "event_type": "other",
+        "action": "announce_start",
+        "status": "upcoming",
+        "modality": "unknown",
+        "game": "Fortnite",
+        "franchise": "Fortnite",
+        "institution": "Epic Games",
+        "target": "players",
+        "platforms": [
+          "PC",
+          "Console",
+          "Mobile"
+        ],
+        "topic": "season_release"
+      },
+      "sources": [
+        "GamesRadar+"
+      ],
+      "event_sources": [
+        "GamesRadar+"
+      ],
+      "claims": [
+        "Chapter 8 launches 5 December 2026 with portal codes"
+      ],
+      "importance_score": 35,
+      "coverage_score": 2,
+      "originality_score": 8,
+      "significance_score": 9,
+      "freshness_score": 10,
+      "source_trust_score": 6,
+      "headline": "Fortnite Infinite Launches December 5 with New Portal Codes",
+      "summary": "Fortnite Chapter 8, dubbed Infinite, arrives on December 5, 2026, introducing portal codes, map overhauls, first‑person view and a standard 800 V‑Bucks Battle Pass.",
+      "published_at": "2026-12-04T18:52:01+06:00",
+      "selected_at": "2026-12-04T13:53:34.847756+00:00",
+      "status": "published",
+      "message_id": 1183,
+      "published_versions": [
+        {
+          "published_at": "2026-12-04T13:53:34.847756+00:00",
+          "headline": "Fortnite Infinite Launches December 5 with New Portal Codes",
+          "claims": [
+            "Chapter 8 launches 5 December 2026 with portal codes"
+          ]
         }
       ]
     }
@@ -257233,15 +258261,2198 @@
         "total": 32
       },
       "last_seen": "2026-12-04T07:45:34.932193+06:00"
+    },
+    "evt_df292fa2702cde": {
+      "event_id": "evt_df292fa2702cde",
+      "event_key": "xbox reveals at pc gaming show most wanted 2026",
+      "event_subject": "Xbox announcements",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "xbox reveals at pc gaming show most wanted 2026",
+        "subject": "Xbox announcements",
+        "event_type": "other",
+        "action": "reveal",
+        "status": "confirmed",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "Xbox",
+        "institution": "Microsoft",
+        "target": "gamers",
+        "platforms": [],
+        "topic": "gaming announcements"
+      },
+      "modality": "unknown",
+      "topic": "gaming announcements",
+      "institution": "Microsoft",
+      "sources": [
+        "Pure Xbox"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "multiple Xbox titles announced including Alien Trilogy Definitive Edition and Talos Principle 3"
+      ],
+      "importance_score": 60,
+      "score_breakdown": {
+        "significance": 30,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 60
+      },
+      "last_seen": "2026-12-04T19:49:06.129028+06:00"
+    },
+    "evt_e8588fc561d819": {
+      "event_id": "evt_e8588fc561d819",
+      "event_key": "tech firms join nsa push for advanced encryption",
+      "event_subject": "AI companies encryption push",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "tech firms join nsa push for advanced encryption",
+        "subject": "AI companies encryption push",
+        "event_type": "other",
+        "action": "join",
+        "status": "ongoing",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Google, Microsoft, Anthropic, OpenAI, NSA",
+        "target": "government",
+        "platforms": [],
+        "topic": "security"
+      },
+      "modality": "unknown",
+      "topic": "security",
+      "institution": "Google, Microsoft, Anthropic, OpenAI, NSA",
+      "sources": [
+        "PC Gamer"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "advocating faster advanced encryption deployment"
+      ],
+      "importance_score": 58,
+      "score_breakdown": {
+        "significance": 28,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 58
+      },
+      "last_seen": "2026-12-04T19:49:06.129050+06:00"
+    },
+    "evt_a4a22eb4cf963c": {
+      "event_id": "evt_a4a22eb4cf963c",
+      "event_key": "unity ai vibecoding tool promise",
+      "event_subject": "Unity AI Vibecoding tools",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "unity ai vibecoding tool promise",
+        "subject": "Unity AI Vibecoding tools",
+        "event_type": "other",
+        "action": "promise",
+        "status": "planned",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Unity Technologies",
+        "target": "developers",
+        "platforms": [],
+        "topic": "game development AI"
+      },
+      "modality": "unknown",
+      "topic": "game development AI",
+      "institution": "Unity Technologies",
+      "sources": [
+        "Kotaku"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "AI tools could allow game creation without launching engine"
+      ],
+      "importance_score": 51,
+      "score_breakdown": {
+        "significance": 25,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 51
+      },
+      "last_seen": "2026-12-04T19:49:06.129056+06:00"
+    },
+    "evt_8c38f4c1a03eea": {
+      "event_id": "evt_8c38f4c1a03eea",
+      "event_key": "alien trilogy definitive edition full remaster by nightdive studios",
+      "event_subject": "Alien Trilogy remaster",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "alien trilogy definitive edition full remaster by nightdive studios",
+        "subject": "Alien Trilogy remaster",
+        "event_type": "other",
+        "action": "announce",
+        "status": "confirmed",
+        "modality": "unknown",
+        "game": "Alien Trilogy",
+        "franchise": "Alien",
+        "institution": "Nightdive Studios",
+        "target": "players",
+        "platforms": [],
+        "topic": "remaster"
+      },
+      "modality": "unknown",
+      "topic": "remaster",
+      "institution": "Nightdive Studios",
+      "sources": [
+        "Polygon"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "full graphics and QoL improvements"
+      ],
+      "importance_score": 48,
+      "score_breakdown": {
+        "significance": 18,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 48
+      },
+      "last_seen": "2026-12-04T19:49:06.129062+06:00"
+    },
+    "evt_397dbea915a6e5": {
+      "event_id": "evt_397dbea915a6e5",
+      "event_key": "sony ps5 refurbished preorder stock shortage",
+      "event_subject": "Sony sells refurbished PS5 pre‑orders amid console shortage",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "sony ps5 refurbished preorder stock shortage",
+        "subject": "Sony sells refurbished PS5 pre‑orders amid console shortage",
+        "event_type": "other",
+        "action": "open_preorder",
+        "status": "available",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Sony Interactive Entertainment",
+        "target": "consumers",
+        "platforms": [
+          "PS5"
+        ],
+        "topic": "hardware_shortage"
+      },
+      "modality": "unknown",
+      "topic": "hardware_shortage",
+      "institution": "Sony Interactive Entertainment",
+      "sources": [
+        "GameSpot"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Refurbished units available from 18 December 2026 due to GTA 6 launch demand"
+      ],
+      "importance_score": 43,
+      "score_breakdown": {
+        "significance": 13,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 43
+      },
+      "last_seen": "2026-12-04T19:49:06.129067+06:00"
+    },
+    "evt_46d7c5bc07ec71": {
+      "event_id": "evt_46d7c5bc07ec71",
+      "event_key": "dispatch season 2 announced at dispatch night shift event",
+      "event_subject": "Dispatch Season 2",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "dispatch season 2 announced at dispatch night shift event",
+        "subject": "Dispatch Season 2",
+        "event_type": "other",
+        "action": "announce",
+        "status": "confirmed",
+        "modality": "unknown",
+        "game": "Dispatch",
+        "franchise": "Dispatch",
+        "institution": "AdHoc Studio",
+        "target": "players",
+        "platforms": [],
+        "topic": "game sequel"
+      },
+      "modality": "unknown",
+      "topic": "game sequel",
+      "institution": "AdHoc Studio",
+      "sources": [
+        "GamesRadar+",
+        "Kotaku",
+        "Nintendo Life",
+        "PC Gamer"
+      ],
+      "source_count": 4,
+      "independent_source_count": 4,
+      "claims": [
+        "season 2 confirmed but may be delayed",
+        "season 2 is official",
+        "season 2 revealed during one‑year anniversary event",
+        "choices from Season 1 will affect Season 2"
+      ],
+      "importance_score": 55,
+      "score_breakdown": {
+        "significance": 12,
+        "coverage": 14,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 9,
+        "total": 55
+      },
+      "last_seen": "2026-12-04T19:49:06.129072+06:00"
+    },
+    "evt_62cf8abe789692": {
+      "event_id": "evt_62cf8abe789692",
+      "event_key": "microsoft windowsupdate pcs not starting issue report",
+      "event_subject": "Microsoft confirms PCs failing to start after latest Windows update",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "microsoft windowsupdate pcs not starting issue report",
+        "subject": "Microsoft confirms PCs failing to start after latest Windows update",
+        "event_type": "other",
+        "action": "acknowledge_issue",
+        "status": "investigating",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Microsoft",
+        "target": "PC owners",
+        "platforms": [
+          "Windows PC"
+        ],
+        "topic": "software_issue"
+      },
+      "modality": "unknown",
+      "topic": "software_issue",
+      "institution": "Microsoft",
+      "sources": [
+        "PC Gamer"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Provides commands to recover affected systems"
+      ],
+      "importance_score": 42,
+      "score_breakdown": {
+        "significance": 12,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 42
+      },
+      "last_seen": "2026-12-04T19:49:06.129092+06:00"
+    },
+    "evt_4a3dbab7653f02": {
+      "event_id": "evt_4a3dbab7653f02",
+      "event_key": "ukgovernment lootboxes regulation industry must strengthen protections",
+      "event_subject": "UK government says games industry must strengthen loot‑box protections",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "ukgovernment lootboxes regulation industry must strengthen protections",
+        "subject": "UK government says games industry must strengthen loot‑box protections",
+        "event_type": "other",
+        "action": "issue_recommendation",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "UK Government",
+        "target": "games industry",
+        "platforms": [],
+        "topic": "regulation"
+      },
+      "modality": "unknown",
+      "topic": "regulation",
+      "institution": "UK Government",
+      "sources": [
+        "Eurogamer"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Current measures insufficient to protect children"
+      ],
+      "importance_score": 42,
+      "score_breakdown": {
+        "significance": 12,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 42
+      },
+      "last_seen": "2026-12-04T19:49:06.129097+06:00"
+    },
+    "evt_22922f89cc45f7": {
+      "event_id": "evt_22922f89cc45f7",
+      "event_key": "gta 6 alien bunker location guide",
+      "event_subject": "GTA 6 alien bunker",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "gta 6 alien bunker location guide",
+        "subject": "GTA 6 alien bunker",
+        "event_type": "other",
+        "action": "explain",
+        "status": "available",
+        "modality": "unknown",
+        "game": "Grand Theft Auto VI",
+        "franchise": "Grand Theft Auto",
+        "institution": "Rockstar Games",
+        "target": "players",
+        "platforms": [],
+        "topic": "game secrets"
+      },
+      "modality": "unknown",
+      "topic": "game secrets",
+      "institution": "Rockstar Games",
+      "sources": [
+        "Insider Gaming"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "details location, code and puzzle solution"
+      ],
+      "importance_score": 44,
+      "score_breakdown": {
+        "significance": 10,
+        "coverage": 2,
+        "originality": 12,
+        "freshness": 10,
+        "source_trust": 10,
+        "total": 44
+      },
+      "last_seen": "2026-12-04T19:49:06.129102+06:00"
+    },
+    "evt_9f5cde6a8a87a1": {
+      "event_id": "evt_9f5cde6a8a87a1",
+      "event_key": "ign gta6 dev testimonials industry opinion",
+      "event_subject": "Developers explain why GTA 6 is special",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "ign gta6 dev testimonials industry opinion",
+        "subject": "Developers explain why GTA 6 is special",
+        "event_type": "other",
+        "action": "collect_testimonials",
+        "status": "published",
+        "modality": "unknown",
+        "game": "Grand Theft Auto VI",
+        "franchise": "Grand Theft Auto",
+        "institution": "IGN",
+        "target": "readers",
+        "platforms": [],
+        "topic": "industry_analysis"
+      },
+      "modality": "unknown",
+      "topic": "industry_analysis",
+      "institution": "IGN",
+      "sources": [
+        "IGN"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Various devs discuss GTA 6’s technological leap"
+      ],
+      "importance_score": 40,
+      "score_breakdown": {
+        "significance": 10,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 40
+      },
+      "last_seen": "2026-12-04T19:49:06.129106+06:00"
+    },
+    "evt_9e14d5461e035f": {
+      "event_id": "evt_9e14d5461e035f",
+      "event_key": "mouse p i for hire invincible trio story dlc release feb 2027",
+      "event_subject": "MOUSE: P.I. for Hire DLC",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "mouse p i for hire invincible trio story dlc release feb 2027",
+        "subject": "MOUSE: P.I. for Hire DLC",
+        "event_type": "other",
+        "action": "announce",
+        "status": "upcoming",
+        "modality": "unknown",
+        "game": "MOUSE: P.I. for Hire",
+        "franchise": "MOUSE: P.I. for Hire",
+        "institution": "Fumi Games",
+        "target": "players",
+        "platforms": [],
+        "topic": "game DLC"
+      },
+      "modality": "unknown",
+      "topic": "game DLC",
+      "institution": "Fumi Games",
+      "sources": [
+        "Push Square"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Invincible Trio prequel chapter releasing 10 Feb 2027"
+      ],
+      "importance_score": 40,
+      "score_breakdown": {
+        "significance": 10,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 40
+      },
+      "last_seen": "2026-12-04T19:49:06.129111+06:00"
+    },
+    "evt_a158596f2c1df2": {
+      "event_id": "evt_a158596f2c1df2",
+      "event_key": "xboxgamepass mostwanted2026 title reveals",
+      "event_subject": "Six Xbox Game Pass titles get new reveals at Most Wanted 2026 showcase",
+      "event_type": "reveal",
+      "event_frame": {
+        "event_key": "xboxgamepass mostwanted2026 title reveals",
+        "subject": "Six Xbox Game Pass titles get new reveals at Most Wanted 2026 showcase",
+        "event_type": "reveal",
+        "action": "showcase_titles",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Microsoft/Xbox",
+        "target": "Game Pass subscribers",
+        "platforms": [
+          "Xbox Series X|S",
+          "PC"
+        ],
+        "topic": "game_pass_updates"
+      },
+      "modality": "unknown",
+      "topic": "game_pass_updates",
+      "institution": "Microsoft/Xbox",
+      "sources": [
+        "Pure Xbox"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Updated trailers for six upcoming titles"
+      ],
+      "importance_score": 40,
+      "score_breakdown": {
+        "significance": 10,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 40
+      },
+      "last_seen": "2026-12-04T19:49:06.129116+06:00"
+    },
+    "evt_328291de6b4cd0": {
+      "event_id": "evt_328291de6b4cd0",
+      "event_key": "mihoyo genshinimpact version7 3 update release",
+      "event_subject": "Genshin Impact version 7.3 “The World She Loves” update launch",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "mihoyo genshinimpact version7 3 update release",
+        "subject": "Genshin Impact version 7.3 “The World She Loves” update launch",
+        "event_type": "other",
+        "action": "launch",
+        "status": "upcoming",
+        "modality": "unknown",
+        "game": "Genshin Impact",
+        "franchise": "Genshin Impact",
+        "institution": "miHoYo",
+        "target": "players",
+        "platforms": [
+          "PC",
+          "Mobile",
+          "PS5",
+          "Xbox Series X|S"
+        ],
+        "topic": "content_update"
+      },
+      "modality": "unknown",
+      "topic": "content_update",
+      "institution": "miHoYo",
+      "sources": [
+        "Gematsu"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Release scheduled for 16 December 2026"
+      ],
+      "importance_score": 43,
+      "score_breakdown": {
+        "significance": 9,
+        "coverage": 2,
+        "originality": 12,
+        "freshness": 10,
+        "source_trust": 10,
+        "total": 43
+      },
+      "last_seen": "2026-12-04T19:49:06.129121+06:00"
+    },
+    "evt_768aea3c0f1488": {
+      "event_id": "evt_768aea3c0f1488",
+      "event_key": "epicgames fortnite infinite season start",
+      "event_subject": "Fortnite Chapter 8 “Infinite” start date and portal codes",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "epicgames fortnite infinite season start",
+        "subject": "Fortnite Chapter 8 “Infinite” start date and portal codes",
+        "event_type": "other",
+        "action": "announce_start",
+        "status": "upcoming",
+        "modality": "unknown",
+        "game": "Fortnite",
+        "franchise": "Fortnite",
+        "institution": "Epic Games",
+        "target": "players",
+        "platforms": [
+          "PC",
+          "Console",
+          "Mobile"
+        ],
+        "topic": "season_release"
+      },
+      "modality": "unknown",
+      "topic": "season_release",
+      "institution": "Epic Games",
+      "sources": [
+        "GamesRadar+"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Chapter 8 launches 5 December 2026 with portal codes"
+      ],
+      "importance_score": 35,
+      "score_breakdown": {
+        "significance": 9,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 35
+      },
+      "last_seen": "2026-12-04T19:49:06.129126+06:00"
+    },
+    "evt_d92811b7eee2d6": {
+      "event_id": "evt_d92811b7eee2d6",
+      "event_key": "nightdive thief topdown deckbuilder remaster feature",
+      "event_subject": "Thief returns as a top‑down deck‑builder in Nightdive’s remaster",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "nightdive thief topdown deckbuilder remaster feature",
+        "subject": "Thief returns as a top‑down deck‑builder in Nightdive’s remaster",
+        "event_type": "other",
+        "action": "reimagine_genre",
+        "status": "announced",
+        "modality": "unknown",
+        "game": "Thief",
+        "franchise": "Thief",
+        "institution": "Nightdive Studios",
+        "target": "players",
+        "platforms": [
+          "PC",
+          "Console"
+        ],
+        "topic": "game_design"
+      },
+      "modality": "unknown",
+      "topic": "game_design",
+      "institution": "Nightdive Studios",
+      "sources": [
+        "Kotaku"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Classic series reworked into deck‑builder format"
+      ],
+      "importance_score": 35,
+      "score_breakdown": {
+        "significance": 9,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 35
+      },
+      "last_seen": "2026-12-04T19:49:06.129131+06:00"
+    },
+    "evt_abc5b1cb69a48a": {
+      "event_id": "evt_abc5b1cb69a48a",
+      "event_key": "resident evil requiem dlc expansion development update",
+      "event_subject": "Resident Evil Requiem DLC",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "resident evil requiem dlc expansion development update",
+        "subject": "Resident Evil Requiem DLC",
+        "event_type": "other",
+        "action": "interview",
+        "status": "in progress",
+        "modality": "confirmed",
+        "game": "Resident Evil Requiem",
+        "franchise": "Resident Evil",
+        "institution": "Capcom",
+        "target": "players",
+        "platforms": [],
+        "topic": "game DLC"
+      },
+      "modality": "confirmed",
+      "topic": "game DLC",
+      "institution": "Capcom",
+      "sources": [
+        "Nintendo Life",
+        "PC Gamer"
+      ],
+      "source_count": 2,
+      "independent_source_count": 2,
+      "claims": [
+        "DLC is progressing smoothly",
+        "development proceeding smoothly"
+      ],
+      "importance_score": 43,
+      "score_breakdown": {
+        "significance": 8,
+        "coverage": 6,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 9,
+        "total": 43
+      },
+      "last_seen": "2026-12-04T19:49:06.129137+06:00"
+    },
+    "evt_10343c0043cf69": {
+      "event_id": "evt_10343c0043cf69",
+      "event_key": "arcsystemworks guiltygearstrive nexuscontrols feature introduction",
+      "event_subject": "Guilty Gear Strive introduces “Nexus Controls”",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "arcsystemworks guiltygearstrive nexuscontrols feature introduction",
+        "subject": "Guilty Gear Strive introduces “Nexus Controls”",
+        "event_type": "other",
+        "action": "add_control_scheme",
+        "status": "confirmed",
+        "modality": "unknown",
+        "game": "Guilty Gear Strive",
+        "franchise": "Guilty Gear",
+        "institution": "Arc System Works",
+        "target": "players",
+        "platforms": [
+          "PS5",
+          "Xbox Series X|S",
+          "PC"
+        ],
+        "topic": "gameplay_features"
+      },
+      "modality": "unknown",
+      "topic": "gameplay_features",
+      "institution": "Arc System Works",
+      "sources": [
+        "Eurogamer"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "New simplified control option similar to Street Fighter 6’s Modern Controls"
+      ],
+      "importance_score": 38,
+      "score_breakdown": {
+        "significance": 8,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 38
+      },
+      "last_seen": "2026-12-04T19:49:06.129142+06:00"
+    },
+    "evt_5e680f64095827": {
+      "event_id": "evt_5e680f64095827",
+      "event_key": "ea motive ironman ps5 physical release",
+      "event_subject": "Marvel Iron Man (EA) physical disc release for PS5",
+      "event_type": "release",
+      "event_frame": {
+        "event_key": "ea motive ironman ps5 physical release",
+        "subject": "Marvel Iron Man (EA) physical disc release for PS5",
+        "event_type": "release",
+        "action": "physical_release",
+        "status": "confirmed",
+        "modality": "unknown",
+        "game": "Marvel Iron Man",
+        "franchise": "Marvel",
+        "institution": "EA Motive",
+        "target": "PS5 owners",
+        "platforms": [
+          "PS5"
+        ],
+        "topic": "physical edition"
+      },
+      "modality": "unknown",
+      "topic": "physical edition",
+      "institution": "EA Motive",
+      "sources": [
+        "Push Square"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Will be available on Blu‑ray disc before Sony's Jan 2028 deadline"
+      ],
+      "importance_score": 38,
+      "score_breakdown": {
+        "significance": 8,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 38
+      },
+      "last_seen": "2026-12-04T19:49:06.129147+06:00"
+    },
+    "evt_a3608f30a28d41": {
+      "event_id": "evt_a3608f30a28d41",
+      "event_key": "xbox game pass new releases dec 4 2026",
+      "event_subject": "Xbox new releases",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "xbox game pass new releases dec 4 2026",
+        "subject": "Xbox new releases",
+        "event_type": "other",
+        "action": "list",
+        "status": "released",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "Xbox Game Pass",
+        "institution": "Microsoft",
+        "target": "players",
+        "platforms": [],
+        "topic": "game releases"
+      },
+      "modality": "unknown",
+      "topic": "game releases",
+      "institution": "Microsoft",
+      "sources": [
+        "Pure Xbox"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "over 10 games launched including co‑op digging game"
+      ],
+      "importance_score": 38,
+      "score_breakdown": {
+        "significance": 8,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 38
+      },
+      "last_seen": "2026-12-04T19:49:06.129152+06:00"
+    },
+    "evt_ada5e784079f89": {
+      "event_id": "evt_ada5e784079f89",
+      "event_key": "tobyfox deltarune chapter5 final misadventure release",
+      "event_subject": "Deltarune Chapter 5 delivers final goofy misadventure before endgame",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "tobyfox deltarune chapter5 final misadventure release",
+        "subject": "Deltarune Chapter 5 delivers final goofy misadventure before endgame",
+        "event_type": "other",
+        "action": "launch",
+        "status": "released",
+        "modality": "unknown",
+        "game": "Deltarune",
+        "franchise": "Deltarune",
+        "institution": "Toby Fox",
+        "target": "players",
+        "platforms": [
+          "PC",
+          "Console"
+        ],
+        "topic": "game_review"
+      },
+      "modality": "unknown",
+      "topic": "game_review",
+      "institution": "Toby Fox",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Chapter 5 offers comedic finale before endgame"
+      ],
+      "importance_score": 34,
+      "score_breakdown": {
+        "significance": 8,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 34
+      },
+      "last_seen": "2026-12-04T19:49:06.129156+06:00"
+    },
+    "evt_4e3d1f5ed44540": {
+      "event_id": "evt_4e3d1f5ed44540",
+      "event_key": "blizzard wow forever pirate raid preview",
+      "event_subject": "WoW: Forever unveils surprise new pirate raid",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "blizzard wow forever pirate raid preview",
+        "subject": "WoW: Forever unveils surprise new pirate raid",
+        "event_type": "other",
+        "action": "reveal_raid",
+        "status": "teaser",
+        "modality": "unknown",
+        "game": "World of Warcraft: Forever",
+        "franchise": "WoW",
+        "institution": "Blizzard Entertainment",
+        "target": "players",
+        "platforms": [
+          "PC"
+        ],
+        "topic": "raid_preview"
+      },
+      "modality": "unknown",
+      "topic": "raid_preview",
+      "institution": "Blizzard Entertainment",
+      "sources": [
+        "GamesRadar+"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "10‑man raid not fully revealed yet"
+      ],
+      "importance_score": 34,
+      "score_breakdown": {
+        "significance": 8,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 34
+      },
+      "last_seen": "2026-12-04T19:49:06.129161+06:00"
+    },
+    "evt_f9a5a496475ed9": {
+      "event_id": "evt_f9a5a496475ed9",
+      "event_key": "battlestategames escapefromtarkov endofwipe event start",
+      "event_subject": "Escape from Tarkov “End of Wipe” event",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "battlestategames escapefromtarkov endofwipe event start",
+        "subject": "Escape from Tarkov “End of Wipe” event",
+        "event_type": "other",
+        "action": "start",
+        "status": "ongoing",
+        "modality": "unknown",
+        "game": "Escape from Tarkov",
+        "franchise": "Escape from Tarkov",
+        "institution": "Battlestate Games",
+        "target": "players",
+        "platforms": [
+          "PC"
+        ],
+        "topic": "seasonal_update"
+      },
+      "modality": "unknown",
+      "topic": "seasonal_update",
+      "institution": "Battlestate Games",
+      "sources": [
+        "Insider Gaming"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Pre‑wipe seasonal event has begun"
+      ],
+      "importance_score": 41,
+      "score_breakdown": {
+        "significance": 7,
+        "coverage": 2,
+        "originality": 12,
+        "freshness": 10,
+        "source_trust": 10,
+        "total": 41
+      },
+      "last_seen": "2026-12-04T19:49:06.129165+06:00"
+    },
+    "evt_7e25581cb38c0d": {
+      "event_id": "evt_7e25581cb38c0d",
+      "event_key": "nightdive thief fan expansion remaster release",
+      "event_subject": "Beloved Thief fan‑expansion ready for Nightdive’s remaster",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "nightdive thief fan expansion remaster release",
+        "subject": "Beloved Thief fan‑expansion ready for Nightdive’s remaster",
+        "event_type": "other",
+        "action": "announce_release",
+        "status": "upcoming",
+        "modality": "unknown",
+        "game": "Thief",
+        "franchise": "Thief",
+        "institution": "Nightdive Studios",
+        "target": "players",
+        "platforms": [
+          "PC",
+          "Console"
+        ],
+        "topic": "remaster"
+      },
+      "modality": "unknown",
+      "topic": "remaster",
+      "institution": "Nightdive Studios",
+      "sources": [
+        "PC Gamer"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Expansion updated for upcoming remaster"
+      ],
+      "importance_score": 37,
+      "score_breakdown": {
+        "significance": 7,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 37
+      },
+      "last_seen": "2026-12-04T19:49:06.129170+06:00"
+    },
+    "evt_f6660d88aea8a4": {
+      "event_id": "evt_f6660d88aea8a4",
+      "event_key": "home alone house added to disney dreamlight valley store",
+      "event_subject": "Home Alone house item",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "home alone house added to disney dreamlight valley store",
+        "subject": "Home Alone house item",
+        "event_type": "other",
+        "action": "announce",
+        "status": "upcoming",
+        "modality": "unknown",
+        "game": "Disney Dreamlight Valley",
+        "franchise": "Disney",
+        "institution": "Disney",
+        "target": "players",
+        "platforms": [],
+        "topic": "game cosmetics"
+      },
+      "modality": "unknown",
+      "topic": "game cosmetics",
+      "institution": "Disney",
+      "sources": [
+        "IGN"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "house will be purchasable soon"
+      ],
+      "importance_score": 36,
+      "score_breakdown": {
+        "significance": 6,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 36
+      },
+      "last_seen": "2026-12-04T19:49:06.129175+06:00"
+    },
+    "evt_ba3e8bf12c7891": {
+      "event_id": "evt_ba3e8bf12c7891",
+      "event_key": "gta 6 lucia leak outfit location guide",
+      "event_subject": "Lucia leak outfit",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "gta 6 lucia leak outfit location guide",
+        "subject": "Lucia leak outfit",
+        "event_type": "other",
+        "action": "explain",
+        "status": "available",
+        "modality": "unknown",
+        "game": "Grand Theft Auto VI",
+        "franchise": "Grand Theft Auto",
+        "institution": "Rockstar Games",
+        "target": "players",
+        "platforms": [],
+        "topic": "game cosmetics"
+      },
+      "modality": "unknown",
+      "topic": "game cosmetics",
+      "institution": "Rockstar Games",
+      "sources": [
+        "Insider Gaming"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "outfit can be bought at specific store"
+      ],
+      "importance_score": 39,
+      "score_breakdown": {
+        "significance": 5,
+        "coverage": 2,
+        "originality": 12,
+        "freshness": 10,
+        "source_trust": 10,
+        "total": 39
+      },
+      "last_seen": "2026-12-04T19:49:06.129179+06:00"
+    },
+    "evt_371755d8ef793d": {
+      "event_id": "evt_371755d8ef793d",
+      "event_key": "nintendo eshopsale cyberdeals europe promotion",
+      "event_subject": "Nintendo eShop Cyber Deals sale (Europe)",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "nintendo eshopsale cyberdeals europe promotion",
+        "subject": "Nintendo eShop Cyber Deals sale (Europe)",
+        "event_type": "other",
+        "action": "sale_ending",
+        "status": "ongoing",
+        "modality": "unknown",
+        "game": "Various Nintendo titles",
+        "franchise": "Various Nintendo titles",
+        "institution": "Nintendo",
+        "target": "European eShop shoppers",
+        "platforms": [
+          "Switch"
+        ],
+        "topic": "discounts"
+      },
+      "modality": "unknown",
+      "topic": "discounts",
+      "institution": "Nintendo",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Sale ends on 6 December 2026"
+      ],
+      "importance_score": 35,
+      "score_breakdown": {
+        "significance": 5,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 35
+      },
+      "last_seen": "2026-12-04T19:49:06.129184+06:00"
+    },
+    "evt_94a81083b986ab": {
+      "event_id": "evt_94a81083b986ab",
+      "event_key": "hellogames nomanssky lightnofire update status",
+      "event_subject": "No Man’s Sky boss assures Light No Fire is still coming",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "hellogames nomanssky lightnofire update status",
+        "subject": "No Man’s Sky boss assures Light No Fire is still coming",
+        "event_type": "other",
+        "action": "provide_status",
+        "status": "unconfirmed",
+        "modality": "unknown",
+        "game": "No Man’s Sky",
+        "franchise": "No Man’s Sky",
+        "institution": "Hello Games",
+        "target": "fans",
+        "platforms": [
+          "PC",
+          "Console"
+        ],
+        "topic": "future_content"
+      },
+      "modality": "unknown",
+      "topic": "future_content",
+      "institution": "Hello Games",
+      "sources": [
+        "Eurogamer"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Project is still in development but no new material yet"
+      ],
+      "importance_score": 35,
+      "score_breakdown": {
+        "significance": 5,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 35
+      },
+      "last_seen": "2026-12-04T19:49:06.129189+06:00"
+    },
+    "evt_90910ecfbc603c": {
+      "event_id": "evt_90910ecfbc603c",
+      "event_key": "final fantasy xiv evercold benchmark preview for patch 8 0",
+      "event_subject": "FFXIV Evercold benchmark",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "final fantasy xiv evercold benchmark preview for patch 8 0",
+        "subject": "FFXIV Evercold benchmark",
+        "event_type": "other",
+        "action": "preview",
+        "status": "upcoming",
+        "modality": "unknown",
+        "game": "Final Fantasy XIV",
+        "franchise": "Final Fantasy",
+        "institution": "Square Enix",
+        "target": "players",
+        "platforms": [
+          "PC",
+          "Consoles"
+        ],
+        "topic": "game performance"
+      },
+      "modality": "unknown",
+      "topic": "game performance",
+      "institution": "Square Enix",
+      "sources": [
+        "GamesRadar+"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "benchmark will showcase new 8.0 character creation features"
+      ],
+      "importance_score": 31,
+      "score_breakdown": {
+        "significance": 5,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 31
+      },
+      "last_seen": "2026-12-04T19:49:06.129194+06:00"
+    },
+    "evt_2e2ac955e0d4e4": {
+      "event_id": "evt_2e2ac955e0d4e4",
+      "event_key": "squareenix octopathtraveler0 content update superboss addition",
+      "event_subject": "Octopath Traveler 0 receives major content update with new superboss",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "squareenix octopathtraveler0 content update superboss addition",
+        "subject": "Octopath Traveler 0 receives major content update with new superboss",
+        "event_type": "other",
+        "action": "add_superboss",
+        "status": "released",
+        "modality": "unknown",
+        "game": "Octopath Traveler 0",
+        "franchise": "Octopath Traveler",
+        "institution": "Square Enix",
+        "target": "players",
+        "platforms": [
+          "Switch",
+          "PC"
+        ],
+        "topic": "post_launch_content"
+      },
+      "modality": "unknown",
+      "topic": "post_launch_content",
+      "institution": "Square Enix",
+      "sources": [
+        "GamesRadar+"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "New superboss added a year after launch"
+      ],
+      "importance_score": 31,
+      "score_breakdown": {
+        "significance": 5,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 31
+      },
+      "last_seen": "2026-12-04T19:49:06.129198+06:00"
+    },
+    "evt_ea4f86771ce89b": {
+      "event_id": "evt_ea4f86771ce89b",
+      "event_key": "mihoyo genshinimpact 7 3 redeem codes livestream",
+      "event_subject": "All Genshin Impact 7.3 livestream redeem codes",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "mihoyo genshinimpact 7 3 redeem codes livestream",
+        "subject": "All Genshin Impact 7.3 livestream redeem codes",
+        "event_type": "other",
+        "action": "publish_codes",
+        "status": "published",
+        "modality": "unknown",
+        "game": "Genshin Impact",
+        "franchise": "Genshin Impact",
+        "institution": "miHoYo",
+        "target": "players",
+        "platforms": [
+          "PC",
+          "Mobile",
+          "PS5",
+          "Xbox Series X|S"
+        ],
+        "topic": "code_redeem"
+      },
+      "modality": "unknown",
+      "topic": "code_redeem",
+      "institution": "miHoYo",
+      "sources": [
+        "Insider Gaming",
+        "PC Gamer"
+      ],
+      "source_count": 2,
+      "independent_source_count": 2,
+      "claims": [
+        "Three new codes granting 300 Primogems each",
+        "Full list of Primogem codes from the livestream"
+      ],
+      "importance_score": 45,
+      "score_breakdown": {
+        "significance": 4,
+        "coverage": 6,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 10,
+        "total": 45
+      },
+      "last_seen": "2026-12-04T19:49:06.129204+06:00"
+    },
+    "evt_85cd3a0dbe4d28": {
+      "event_id": "evt_85cd3a0dbe4d28",
+      "event_key": "rockstargames gta6 chatfieldstorage guide",
+      "event_subject": "How to find Chatfield Storage & Logistics illegal operation in GTA 6",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "rockstargames gta6 chatfieldstorage guide",
+        "subject": "How to find Chatfield Storage & Logistics illegal operation in GTA 6",
+        "event_type": "other",
+        "action": "provide_location",
+        "status": "published",
+        "modality": "unknown",
+        "game": "Grand Theft Auto VI",
+        "franchise": "Grand Theft Auto",
+        "institution": "Rockstar Games",
+        "target": "players",
+        "platforms": [
+          "PS5",
+          "Xbox Series X|S",
+          "PC"
+        ],
+        "topic": "game_guide"
+      },
+      "modality": "unknown",
+      "topic": "game_guide",
+      "institution": "Rockstar Games",
+      "sources": [
+        "Insider Gaming"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "All key valuables can be obtained",
+        "All key valuables listed"
+      ],
+      "importance_score": 39,
+      "score_breakdown": {
+        "significance": 4,
+        "coverage": 2,
+        "originality": 13,
+        "freshness": 10,
+        "source_trust": 10,
+        "total": 39
+      },
+      "last_seen": "2026-12-04T19:49:06.129209+06:00"
+    },
+    "evt_fd507aa665654d": {
+      "event_id": "evt_fd507aa665654d",
+      "event_key": "hoyoverse petitplanet platform availability",
+      "event_subject": "Petit Planet platform availability",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "hoyoverse petitplanet platform availability",
+        "subject": "Petit Planet platform availability",
+        "event_type": "other",
+        "action": "announce_support",
+        "status": "confirmed",
+        "modality": "unknown",
+        "game": "Petit Planet",
+        "franchise": "Petit Planet",
+        "institution": "HoYoverse",
+        "target": "players",
+        "platforms": [
+          "PS5",
+          "Xbox Series X|S",
+          "Switch"
+        ],
+        "topic": "platforms"
+      },
+      "modality": "unknown",
+      "topic": "platforms",
+      "institution": "HoYoverse",
+      "sources": [
+        "Insider Gaming"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Playable on PlayStation, Xbox and Switch"
+      ],
+      "importance_score": 38,
+      "score_breakdown": {
+        "significance": 4,
+        "coverage": 2,
+        "originality": 12,
+        "freshness": 10,
+        "source_trust": 10,
+        "total": 38
+      },
+      "last_seen": "2026-12-04T19:49:06.129213+06:00"
+    },
+    "evt_8cdfcd0e148f1b": {
+      "event_id": "evt_8cdfcd0e148f1b",
+      "event_key": "avengers doomsday required viewing guidance by russo brothers",
+      "event_subject": "Avengers: Doomsday",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "avengers doomsday required viewing guidance by russo brothers",
+        "subject": "Avengers: Doomsday",
+        "event_type": "other",
+        "action": "statement",
+        "status": "confirmed",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "Marvel Cinematic Universe",
+        "institution": "Marvel Studios",
+        "target": "viewers",
+        "platforms": [],
+        "topic": "movie guidance"
+      },
+      "modality": "unknown",
+      "topic": "movie guidance",
+      "institution": "Marvel Studios",
+      "sources": [
+        "IGN"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "only two prior MCU movies/TV shows are needed to understand the film"
+      ],
+      "importance_score": 34,
+      "score_breakdown": {
+        "significance": 4,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 34
+      },
+      "last_seen": "2026-12-04T19:49:06.129218+06:00"
+    },
+    "evt_84ec05c82fb48c": {
+      "event_id": "evt_84ec05c82fb48c",
+      "event_key": "lucasfilm starwars skywalkertrilogy casting call",
+      "event_subject": "Lucasfilm begins casting for new Star Wars Skywalker trilogy",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "lucasfilm starwars skywalkertrilogy casting call",
+        "subject": "Lucasfilm begins casting for new Star Wars Skywalker trilogy",
+        "event_type": "other",
+        "action": "open_auditions",
+        "status": "announced",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "Star Wars",
+        "institution": "Lucasfilm",
+        "target": "actors",
+        "platforms": [],
+        "topic": "film_production"
+      },
+      "modality": "unknown",
+      "topic": "film_production",
+      "institution": "Lucasfilm",
+      "sources": [
+        "Polygon"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Jon Watts and Simon Kinberg seeking leads for upcoming trilogy"
+      ],
+      "importance_score": 34,
+      "score_breakdown": {
+        "significance": 4,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 34
+      },
+      "last_seen": "2026-12-04T19:49:06.129223+06:00"
+    },
+    "evt_e403e93ea745ff": {
+      "event_id": "evt_e403e93ea745ff",
+      "event_key": "robert downey jr discusses doomsday thematic link to doctor doom",
+      "event_subject": "Robert Downey Jr. interview",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "robert downey jr discusses doomsday thematic link to doctor doom",
+        "subject": "Robert Downey Jr. interview",
+        "event_type": "other",
+        "action": "comment",
+        "status": "stated",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "Marvel",
+        "institution": "GamesRadar+",
+        "target": "public",
+        "platforms": [],
+        "topic": "film theme"
+      },
+      "modality": "unknown",
+      "topic": "film theme",
+      "institution": "GamesRadar+",
+      "sources": [
+        "GamesRadar+"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "both Stark and Doom are one decision away from villainy"
+      ],
+      "importance_score": 30,
+      "score_breakdown": {
+        "significance": 4,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 30
+      },
+      "last_seen": "2026-12-04T19:49:06.129228+06:00"
+    },
+    "evt_bcf5e9754c6d3b": {
+      "event_id": "evt_bcf5e9754c6d3b",
+      "event_key": "rockstargames gta6 realism design developer comment",
+      "event_subject": "Rockstar boss on realism limits in GTA 6",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "rockstargames gta6 realism design developer comment",
+        "subject": "Rockstar boss on realism limits in GTA 6",
+        "event_type": "other",
+        "action": "explain_design_choice",
+        "status": "published",
+        "modality": "unknown",
+        "game": "Grand Theft Auto VI",
+        "franchise": "Grand Theft Auto",
+        "institution": "Rockstar Games",
+        "target": "players",
+        "platforms": [
+          "PS5",
+          "Xbox Series X|S",
+          "PC"
+        ],
+        "topic": "design_philosophy"
+      },
+      "modality": "unknown",
+      "topic": "design_philosophy",
+      "institution": "Rockstar Games",
+      "sources": [
+        "GamesRadar+"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Realism trimmed to avoid boring gameplay"
+      ],
+      "importance_score": 30,
+      "score_breakdown": {
+        "significance": 4,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 30
+      },
+      "last_seen": "2026-12-04T19:49:06.129233+06:00"
+    },
+    "evt_f7f721367f292e": {
+      "event_id": "evt_f7f721367f292e",
+      "event_key": "hoyoverse petitplanet redeem codes december2026",
+      "event_subject": "All Petit Planet codes & redemption guide (December 2026)",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "hoyoverse petitplanet redeem codes december2026",
+        "subject": "All Petit Planet codes & redemption guide (December 2026)",
+        "event_type": "other",
+        "action": "publish_codes",
+        "status": "published",
+        "modality": "unknown",
+        "game": "Petit Planet",
+        "franchise": "Petit Planet",
+        "institution": "HoYoverse",
+        "target": "players",
+        "platforms": [
+          "PS5",
+          "Xbox Series X|S",
+          "Switch"
+        ],
+        "topic": "code_redeem"
+      },
+      "modality": "unknown",
+      "topic": "code_redeem",
+      "institution": "HoYoverse",
+      "sources": [
+        "Insider Gaming"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Complete list of active reward codes"
+      ],
+      "importance_score": 37,
+      "score_breakdown": {
+        "significance": 3,
+        "coverage": 2,
+        "originality": 12,
+        "freshness": 10,
+        "source_trust": 10,
+        "total": 37
+      },
+      "last_seen": "2026-12-04T19:49:06.129239+06:00"
+    },
+    "evt_0d1da414828e86": {
+      "event_id": "evt_0d1da414828e86",
+      "event_key": "rockstargames gta6 giantcrab walkthrough",
+      "event_subject": "GTA 6 Giant Crab mission walkthrough and secret animal guide",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "rockstargames gta6 giantcrab walkthrough",
+        "subject": "GTA 6 Giant Crab mission walkthrough and secret animal guide",
+        "event_type": "other",
+        "action": "provide_walkthrough",
+        "status": "published",
+        "modality": "unknown",
+        "game": "Grand Theft Auto VI",
+        "franchise": "Grand Theft Auto",
+        "institution": "Rockstar Games",
+        "target": "players",
+        "platforms": [
+          "PS5",
+          "Xbox Series X|S",
+          "PC"
+        ],
+        "topic": "mission_guide"
+      },
+      "modality": "unknown",
+      "topic": "mission_guide",
+      "institution": "Rockstar Games",
+      "sources": [
+        "VGC"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Complete code and puzzle solutions for the mutant crab mission"
+      ],
+      "importance_score": 37,
+      "score_breakdown": {
+        "significance": 3,
+        "coverage": 2,
+        "originality": 12,
+        "freshness": 10,
+        "source_trust": 10,
+        "total": 37
+      },
+      "last_seen": "2026-12-04T19:49:06.129244+06:00"
+    },
+    "evt_1b6562d6b88dcc": {
+      "event_id": "evt_1b6562d6b88dcc",
+      "event_key": "rockstargames gta6 jasoncar guide",
+      "event_subject": "How to retrieve Jason’s car in GTA 6 (hidden garage)",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "rockstargames gta6 jasoncar guide",
+        "subject": "How to retrieve Jason’s car in GTA 6 (hidden garage)",
+        "event_type": "other",
+        "action": "provide_location",
+        "status": "published",
+        "modality": "unknown",
+        "game": "Grand Theft Auto VI",
+        "franchise": "Grand Theft Auto",
+        "institution": "Rockstar Games",
+        "target": "players",
+        "platforms": [
+          "PS5",
+          "Xbox Series X|S",
+          "PC"
+        ],
+        "topic": "game_guide"
+      },
+      "modality": "unknown",
+      "topic": "game_guide",
+      "institution": "Rockstar Games",
+      "sources": [
+        "Insider Gaming"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Location and steps to recover the vehicle"
+      ],
+      "importance_score": 37,
+      "score_breakdown": {
+        "significance": 3,
+        "coverage": 2,
+        "originality": 12,
+        "freshness": 10,
+        "source_trust": 10,
+        "total": 37
+      },
+      "last_seen": "2026-12-04T19:49:06.129248+06:00"
+    },
+    "evt_61082bad1010a1": {
+      "event_id": "evt_61082bad1010a1",
+      "event_key": "game of thrones spinoff release date leak report",
+      "event_subject": "A Knight of the Seven Kingdoms release date",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "game of thrones spinoff release date leak report",
+        "subject": "A Knight of the Seven Kingdoms release date",
+        "event_type": "other",
+        "action": "report",
+        "status": "unconfirmed",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "Game of Thrones",
+        "institution": "HBO",
+        "target": "viewers",
+        "platforms": [],
+        "topic": "TV series"
+      },
+      "modality": "unknown",
+      "topic": "TV series",
+      "institution": "HBO",
+      "sources": [
+        "Polygon"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "director allegedly leaked date by mistake"
+      ],
+      "importance_score": 33,
+      "score_breakdown": {
+        "significance": 3,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 33
+      },
+      "last_seen": "2026-12-04T19:49:06.129252+06:00"
+    },
+    "evt_66e1cc17f20bee": {
+      "event_id": "evt_66e1cc17f20bee",
+      "event_key": "rockstargames gta6 chapter3 ending explanation player guide",
+      "event_subject": "How to obtain the various Chapter 3 final mission endings in GTA 6",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "rockstargames gta6 chapter3 ending explanation player guide",
+        "subject": "How to obtain the various Chapter 3 final mission endings in GTA 6",
+        "event_type": "other",
+        "action": "explain_endings",
+        "status": "published",
+        "modality": "unknown",
+        "game": "Grand Theft Auto VI",
+        "franchise": "Grand Theft Auto",
+        "institution": "Rockstar Games",
+        "target": "players",
+        "platforms": [
+          "PS5",
+          "Xbox Series X|S",
+          "PC"
+        ],
+        "topic": "mission_endings"
+      },
+      "modality": "unknown",
+      "topic": "mission_endings",
+      "institution": "Rockstar Games",
+      "sources": [
+        "IGN"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Clarifies mechanics for each ending"
+      ],
+      "importance_score": 33,
+      "score_breakdown": {
+        "significance": 3,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 33
+      },
+      "last_seen": "2026-12-04T19:49:06.129256+06:00"
+    },
+    "evt_ca1135f06caa14": {
+      "event_id": "evt_ca1135f06caa14",
+      "event_key": "violent night 2 director interview confirming sequel development",
+      "event_subject": "Violent Night 2",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "violent night 2 director interview confirming sequel development",
+        "subject": "Violent Night 2",
+        "event_type": "other",
+        "action": "interview",
+        "status": "confirmed",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "Violent Night",
+        "institution": "Warner Bros.",
+        "target": "public",
+        "platforms": [],
+        "topic": "movie sequel"
+      },
+      "modality": "unknown",
+      "topic": "movie sequel",
+      "institution": "Warner Bros.",
+      "sources": [
+        "Polygon"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "the sequel is in development and inspired by Arnold Schwarzenegger action cult classics"
+      ],
+      "importance_score": 33,
+      "score_breakdown": {
+        "significance": 3,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 33
+      },
+      "last_seen": "2026-12-04T19:49:06.129260+06:00"
+    },
+    "evt_3d970983863795": {
+      "event_id": "evt_3d970983863795",
+      "event_key": "tony stark easter egg in avengers doomsday song",
+      "event_subject": "Avengers: Doomsday song Easter egg",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "tony stark easter egg in avengers doomsday song",
+        "subject": "Avengers: Doomsday song Easter egg",
+        "event_type": "other",
+        "action": "reveal",
+        "status": "confirmed",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "Marvel",
+        "institution": "Marvel Studios",
+        "target": "fans",
+        "platforms": [],
+        "topic": "easter egg"
+      },
+      "modality": "unknown",
+      "topic": "easter egg",
+      "institution": "Marvel Studios",
+      "sources": [
+        "GamesRadar+"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "song contains hidden Tony Stark reference"
+      ],
+      "importance_score": 29,
+      "score_breakdown": {
+        "significance": 3,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 29
+      },
+      "last_seen": "2026-12-04T19:49:06.129264+06:00"
+    },
+    "evt_49ee2f140b8ac0": {
+      "event_id": "evt_49ee2f140b8ac0",
+      "event_key": "rockstargames gta6 nilemonitor guide",
+      "event_subject": "How to find a Nile monitor in GTA 6",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "rockstargames gta6 nilemonitor guide",
+        "subject": "How to find a Nile monitor in GTA 6",
+        "event_type": "other",
+        "action": "provide_location",
+        "status": "published",
+        "modality": "unknown",
+        "game": "Grand Theft Auto VI",
+        "franchise": "Grand Theft Auto",
+        "institution": "Rockstar Games",
+        "target": "players",
+        "platforms": [
+          "PS5",
+          "Xbox Series X|S",
+          "PC"
+        ],
+        "topic": "game_guide"
+      },
+      "modality": "unknown",
+      "topic": "game_guide",
+      "institution": "Rockstar Games",
+      "sources": [
+        "GamesRadar+"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Locations for the Nile monitor animal"
+      ],
+      "importance_score": 29,
+      "score_breakdown": {
+        "significance": 3,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 29
+      },
+      "last_seen": "2026-12-04T19:49:06.129269+06:00"
+    },
+    "evt_81132e563feeb8": {
+      "event_id": "evt_81132e563feeb8",
+      "event_key": "shueisha jojosbizarreadventure steelballrun break announcement",
+      "event_subject": "JoJo’s Bizarre Adventure takes another six‑month break",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "shueisha jojosbizarreadventure steelballrun break announcement",
+        "subject": "JoJo’s Bizarre Adventure takes another six‑month break",
+        "event_type": "other",
+        "action": "announce_break",
+        "status": "confirmed",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "JoJo’s Bizarre Adventure",
+        "institution": "Shueisha",
+        "target": "readers",
+        "platforms": [],
+        "topic": "publication_schedule"
+      },
+      "modality": "unknown",
+      "topic": "publication_schedule",
+      "institution": "Shueisha",
+      "sources": [
+        "GamesRadar+"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Steel Ball Run returns next year after hiatus"
+      ],
+      "importance_score": 29,
+      "score_breakdown": {
+        "significance": 3,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 29
+      },
+      "last_seen": "2026-12-04T19:49:06.129274+06:00"
+    },
+    "evt_8d9f80d58839d1": {
+      "event_id": "evt_8d9f80d58839d1",
+      "event_key": "rockstargames gta6 bravadobanshee location guide",
+      "event_subject": "Where to get a GTA 6 Bravado Banshee for Randy",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "rockstargames gta6 bravadobanshee location guide",
+        "subject": "Where to get a GTA 6 Bravado Banshee for Randy",
+        "event_type": "other",
+        "action": "provide_location",
+        "status": "published",
+        "modality": "unknown",
+        "game": "Grand Theft Auto VI",
+        "franchise": "Grand Theft Auto",
+        "institution": "Rockstar Games",
+        "target": "players",
+        "platforms": [
+          "PS5",
+          "Xbox Series X|S",
+          "PC"
+        ],
+        "topic": "vehicle_location"
+      },
+      "modality": "unknown",
+      "topic": "vehicle_location",
+      "institution": "Rockstar Games",
+      "sources": [
+        "GamesRadar+"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Recommended location for the Banshee vehicle"
+      ],
+      "importance_score": 29,
+      "score_breakdown": {
+        "significance": 3,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 29
+      },
+      "last_seen": "2026-12-04T19:49:06.129280+06:00"
+    },
+    "evt_b8426ead3ffbb4": {
+      "event_id": "evt_b8426ead3ffbb4",
+      "event_key": "contexto daily puzzle hints for dec 4 2026",
+      "event_subject": "Contexto puzzle hints",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "contexto daily puzzle hints for dec 4 2026",
+        "subject": "Contexto puzzle hints",
+        "event_type": "other",
+        "action": "publish",
+        "status": "available",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Insider Gaming",
+        "target": "puzzle solvers",
+        "platforms": [],
+        "topic": "puzzle"
+      },
+      "modality": "unknown",
+      "topic": "puzzle",
+      "institution": "Insider Gaming",
+      "sources": [
+        "Insider Gaming"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "provides hints and answer for today's Contexto puzzle"
+      ],
+      "importance_score": 36,
+      "score_breakdown": {
+        "significance": 2,
+        "coverage": 2,
+        "originality": 12,
+        "freshness": 10,
+        "source_trust": 10,
+        "total": 36
+      },
+      "last_seen": "2026-12-04T19:49:06.129285+06:00"
+    },
+    "evt_0cd8a467366649": {
+      "event_id": "evt_0cd8a467366649",
+      "event_key": "marvel avengersdoomsday event infamous gate crasher",
+      "event_subject": "Infamous red‑carpet gate crasher rushes Chris Hemsworth at Avengers: Doomsday event",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "marvel avengersdoomsday event infamous gate crasher",
+        "subject": "Infamous red‑carpet gate crasher rushes Chris Hemsworth at Avengers: Doomsday event",
+        "event_type": "other",
+        "action": "gate_crash",
+        "status": "reported",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "Marvel Cinematic Universe",
+        "institution": "Marvel Studios",
+        "target": "event_attendees",
+        "platforms": [],
+        "topic": "celebrity_incident"
+      },
+      "modality": "unknown",
+      "topic": "celebrity_incident",
+      "institution": "Marvel Studios",
+      "sources": [
+        "IGN"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Individual leapt over security barrier during event"
+      ],
+      "importance_score": 32,
+      "score_breakdown": {
+        "significance": 2,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 32
+      },
+      "last_seen": "2026-12-04T19:49:06.129290+06:00"
+    },
+    "evt_376239814ec46d": {
+      "event_id": "evt_376239814ec46d",
+      "event_key": "avatarseries legendofkorra interview retrospective",
+      "event_subject": "Star of ‘Legend of Korra’ reflects on series legacy",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "avatarseries legendofkorra interview retrospective",
+        "subject": "Star of ‘Legend of Korra’ reflects on series legacy",
+        "event_type": "other",
+        "action": "reflect",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "Avatar: The Last Airbender",
+        "institution": "Netflix",
+        "target": "fans",
+        "platforms": [],
+        "topic": "media_retrospective"
+      },
+      "modality": "unknown",
+      "topic": "media_retrospective",
+      "institution": "Netflix",
+      "sources": [
+        "Polygon"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Janet Varney discusses the series and fan backlash"
+      ],
+      "importance_score": 32,
+      "score_breakdown": {
+        "significance": 2,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 32
+      },
+      "last_seen": "2026-12-04T19:49:06.129294+06:00"
+    },
+    "evt_d34de0a5ab2bf6": {
+      "event_id": "evt_d34de0a5ab2bf6",
+      "event_key": "anthropic google microsoft ai cryptography warning impact cryptocurrency market",
+      "event_subject": "Joint AI cryptography warning triggers Bitcoin crash",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "anthropic google microsoft ai cryptography warning impact cryptocurrency market",
+        "subject": "Joint AI cryptography warning triggers Bitcoin crash",
+        "event_type": "other",
+        "action": "issue_warning",
+        "status": "reported",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Anthropic, Google, Microsoft",
+        "target": "cryptocurrency markets",
+        "platforms": [],
+        "topic": "crypto_security"
+      },
+      "modality": "unknown",
+      "topic": "crypto_security",
+      "institution": "Anthropic, Google, Microsoft",
+      "sources": [
+        "Kotaku"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Stronger cryptographic protections required due to AI advances"
+      ],
+      "importance_score": 28,
+      "score_breakdown": {
+        "significance": 2,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 28
+      },
+      "last_seen": "2026-12-04T19:49:06.129298+06:00"
+    },
+    "evt_78439a080cd772": {
+      "event_id": "evt_78439a080cd772",
+      "event_key": "marvelcinematicuniverse thunderbolts movie analysis setup for avengersdoomsday",
+      "event_subject": "Thunderbolts as setup for Avengers: Doomsday",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "marvelcinematicuniverse thunderbolts movie analysis setup for avengersdoomsday",
+        "subject": "Thunderbolts as setup for Avengers: Doomsday",
+        "event_type": "other",
+        "action": "explain_connection",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "Marvel Cinematic Universe",
+        "institution": "Marvel Studios",
+        "target": "audience",
+        "platforms": [],
+        "topic": "movie_analysis"
+      },
+      "modality": "unknown",
+      "topic": "movie_analysis",
+      "institution": "Marvel Studios",
+      "sources": [
+        "GamesRadar+"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Film shows MCU fragmentation leading to Doomsday"
+      ],
+      "importance_score": 28,
+      "score_breakdown": {
+        "significance": 2,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 28
+      },
+      "last_seen": "2026-12-04T19:49:06.129303+06:00"
     }
   },
   "posted_event_ids": [
-    "evt_cf007230b5c3ff",
-    "evt_c51732ec350b45",
-    "evt_16e93bd304ab81",
-    "evt_89f44c6d1349ec",
-    "evt_a2af51498f9c98",
-    "evt_91c5846111b03d",
     "evt_4599ae680ed50f",
     "evt_d7e4b3ff9d1dd3",
     "evt_2a19e4e383b336",
@@ -257735,19 +260946,15 @@
     "evt_b9c3afd47f379c",
     "evt_367308125b37e1",
     "evt_2bddb8b190af5f",
-    "evt_eb7573c28b4b38"
+    "evt_eb7573c28b4b38",
+    "evt_df292fa2702cde",
+    "evt_a4a22eb4cf963c",
+    "evt_62cf8abe789692",
+    "evt_f9a5a496475ed9",
+    "evt_10343c0043cf69",
+    "evt_768aea3c0f1488"
   ],
   "recent_titles": [
-    "xbox adds official support for defold game engine",
-    "disney plus to stream new stop motion series pok mon tales in 2027",
-    "epic games ceo tim sweeney promises massive re tooling for fall guys",
-    "funcom restructures after dune awakening console launch announces layoffs",
-    "activision announces new call of duty sub series for 2027",
-    "google ai agents defeat minecraft ender dragon after 27 hours",
-    "nintendo admits underestimating demand for zelda 40th anniversary switch 2",
-    "assassin s creed destiny cancelled amid tencent studio restructuring",
-    "nvidia insists rtx 5090 still alive amid marketplace vanish",
-    "xbox drops security seals on new physical game releases",
     "digital sun games delays revamp playtest over ai cloning fears",
     "the witcher 3 remastered receives version 5 01 patch with visual and gameplay fixes",
     "phantom blade zero launches oct 29 on ps5 and pc",
@@ -258147,11 +261354,17 @@
     "larian teases divinity s world shaping multiplayer chaos",
     "palworld version 1 1 side by side update arrives december 15",
     "world of warcraft patch 12 1 7 triggers ui and reputation chaos",
-    "devolver direct unveils atmospheric ice skating adventure north shore"
+    "devolver direct unveils atmospheric ice skating adventure north shore",
+    "xbox unveils massive lineup of 2027 game pass titles at pc gaming show",
+    "unity unveils ai vibecoding tools to build games without opening engine",
+    "microsoft confirms pcs won t boot after latest windows update",
+    "escape from tarkov launches end of wipe event ahead of untar control",
+    "guilty gear strive unveils nexus controls to simplify fighting gameplay",
+    "fortnite infinite launches december 5 with new portal codes"
   ],
   "category_coverage": {
-    "Game Updates": "2026-12-04T07:50:21.866495+06:00",
-    "Major Releases": "2026-12-01T23:29:25.547341+06:00",
+    "Game Updates": "2026-12-04T19:53:29.504406+06:00",
+    "Major Releases": "2026-12-04T19:53:34.847778+06:00",
     "Steam": "2026-11-10T23:08:27.321312+06:00",
     "Xbox": "2026-10-20T21:50:12.177319+06:00",
     "Nintendo": "2026-09-09T21:29:41.864902+06:00",
