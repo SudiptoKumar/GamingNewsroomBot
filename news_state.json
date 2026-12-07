@@ -2,677 +2,143 @@
   "version": "Gaming News Bot",
   "feeds": {
     "https://feeds.ign.com/ign/all": {
-      "etag": "W/\"270ae-4w97srjbq3DMHQb8W/3RN2eHKs8\"",
+      "etag": "W/\"28c8f-m2vKVLpVJAeOy84OggBYUyy3D/8\"",
       "last_modified": null,
-      "last_checked": "2026-12-06T23:39:52.810256+06:00",
+      "last_checked": "2026-12-07T15:27:03.961987+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gamespot.com/feeds/mashup/": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-06T23:39:52.977989+06:00",
+      "last_checked": "2026-12-07T15:27:04.191529+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "\"6b159ce5-96f\"",
-      "last_modified": "Sun, 06 Dec 2026 17:35:33 GMT",
-      "last_checked": "2026-12-06T23:39:53.252340+06:00",
+      "etag": "\"6b167b8d-7bd\"",
+      "last_modified": "Mon, 07 Dec 2026 09:25:33 GMT",
+      "last_checked": "2026-12-07T15:27:04.461224+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.eurogamer.net/?format=rss": {
       "etag": null,
-      "last_modified": "Sun, 06 Dec 2026 12:14:50 GMT",
-      "last_checked": "2026-12-06T23:39:53.810573+06:00",
+      "last_modified": "Mon, 07 Dec 2026 09:21:20 GMT",
+      "last_checked": "2026-12-07T15:27:04.648331+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gematsu.com/feed": {
-      "etag": "W/\"8c8a6d992b9eb94f3169ccb30733f825\"",
-      "last_modified": "Sun, 06 Dec 2026 17:16:18 GMT",
-      "last_checked": "2026-12-06T23:39:54.046915+06:00",
+      "etag": "W/\"60f5bbe033eaf2be62d16305f2a24949\"",
+      "last_modified": "Mon, 07 Dec 2026 06:28:07 GMT",
+      "last_checked": "2026-12-07T15:27:04.900327+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.pcgamer.com/feeds.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-06T23:39:54.100434+06:00",
+      "last_checked": "2026-12-07T15:27:05.005576+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.polygon.com/rss/index.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-06T23:39:54.441699+06:00",
+      "last_checked": "2026-12-07T15:27:05.384231+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://kotaku.com/rss": {
-      "etag": "W/\"f84c33760bc67d9e67c26711cbff0fd5\"",
-      "last_modified": "Sun, 06 Dec 2026 16:30:16 GMT",
-      "last_checked": "2026-12-06T23:39:54.640897+06:00",
+      "etag": "W/\"eefb12775fc2707716e6ca3daee08a3a\"",
+      "last_modified": "Mon, 07 Dec 2026 04:48:20 GMT",
+      "last_checked": "2026-12-07T15:27:05.579444+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gamesradar.com/feeds.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-06T23:39:54.717528+06:00",
+      "last_checked": "2026-12-07T15:27:05.703758+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "http://feeds.feedburner.com/RockPaperShotgun": {
       "etag": null,
-      "last_modified": "Sun, 6 Dec 2026 12:50:54 GMT",
-      "last_checked": "2026-12-06T23:39:55.042105+06:00",
+      "last_modified": "Sun, 6 Dec 2026 23:29:23 GMT",
+      "last_checked": "2026-12-07T15:27:06.157582+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gamedeveloper.com/rss.xml": {
       "etag": null,
-      "last_modified": "Sun, 06 Dec 2026 17:39:55 GMT",
-      "last_checked": "2026-12-06T23:39:55.473559+06:00",
+      "last_modified": "Mon, 07 Dec 2026 09:27:06 GMT",
+      "last_checked": "2026-12-07T15:27:06.920557+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"aa32fe8e828808c70eb32bec8ebb2ab4\"",
-      "last_modified": "Sun, 06 Dec 2026 15:41:33 GMT",
-      "last_checked": "2026-12-06T23:39:55.569592+06:00",
+      "etag": "W/\"e13d21443864c54456f36a8d2ded14a9\"",
+      "last_modified": "Sun, 06 Dec 2026 22:35:53 GMT",
+      "last_checked": "2026-12-07T15:27:07.021563+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.nintendolife.com/feeds/latest": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-06T23:39:55.819663+06:00",
+      "last_checked": "2026-12-07T15:27:07.395942+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.pushsquare.com/feeds/latest": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-06T23:39:56.067518+06:00",
+      "last_checked": "2026-12-07T15:27:07.675642+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.purexbox.com/feeds/latest": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-06T23:39:56.404958+06:00",
+      "last_checked": "2026-12-07T15:27:07.926511+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.shacknews.com/feed": {
-      "last_checked": "2026-12-06T23:39:56.533756+06:00",
-      "fail_count": 212,
+      "last_checked": "2026-12-07T15:27:08.092500+06:00",
+      "fail_count": 213,
       "alerted": true
     },
     "https://www.siliconera.com/feed/": {
-      "etag": "W/\"1b3aeff9d83f601e9abffadefbfb7305\"",
-      "last_modified": "Sun, 06 Dec 2026 14:00:11 GMT",
-      "last_checked": "2026-12-06T23:39:56.608411+06:00",
+      "etag": "W/\"150e9d111fdf592257c9d1c3d1ff00ef\"",
+      "last_modified": "Sun, 06 Dec 2026 20:00:08 GMT",
+      "last_checked": "2026-12-07T15:27:08.199224+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.vg247.com/feed": {
       "etag": null,
       "last_modified": "Tue, 02 Jun 2026 08:41:21 GMT",
-      "last_checked": "2026-12-06T23:39:56.769986+06:00",
+      "last_checked": "2026-12-07T15:27:08.377193+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://techraptor.net/gaming/rss.xml": {
-      "last_checked": "2026-12-06T23:39:56.932078+06:00",
-      "fail_count": 212,
+      "last_checked": "2026-12-07T15:27:08.510275+06:00",
+      "fail_count": 213,
       "alerted": true
     },
     "https://www.escapistmagazine.com/v2/feed/": {
-      "etag": "W/\"73d8cc5bc2d1091d1da5f59b262476f1\"",
-      "last_modified": "Sun, 06 Dec 2026 07:32:36 GMT",
-      "last_checked": "2026-12-06T23:39:57.537635+06:00",
+      "etag": "W/\"f709ab95218f9361d4d639cdb08a404f\"",
+      "last_modified": "Mon, 07 Dec 2026 06:13:11 GMT",
+      "last_checked": "2026-12-07T15:27:09.172366+06:00",
       "fail_count": 0,
       "alerted": false
     }
   },
   "queue": {
-    "ign.com/articles/this-skyrim-mod-manages-to-make-killing-npcs-uncomfortably-awkward": {
-      "title": "This Skyrim Mod Manages to Make Killing NPCs Uncomfortably Awkward",
-      "url": "https://www.ign.com/articles/this-skyrim-mod-manages-to-make-killing-npcs-uncomfortably-awkward",
-      "canonical": "ign.com/articles/this-skyrim-mod-manages-to-make-killing-npcs-uncomfortably-awkward",
-      "published_dt": "2026-12-03T03:21:16+06:00",
-      "published_date": "2026-12-03T03:21:16+06:00",
-      "source": "IGN",
-      "region": "Gaming",
-      "excerpt": "A new Skyrim mod transforms routine NPC murders into deeply awkward encounters, adding realistic reactions and lingering consequences that change how you play.",
-      "image": "http://assets2.ignimgs.com/2012/05/24/0104010506jpgjpg-8cdb40.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-03T04:24:16.723133+06:00",
-      "last_seen": "2026-12-03T04:24:16.723138+06:00"
-    },
-    "ign.com/articles/gta-6s-music-licensing-costs-have-reportedly-leaked-rockstar-estimated-to-have-spent-as-much-as-16-million-on-songs": {
-      "title": "GTA 6's Music Licensing Costs Have Reportedly Leaked, Rockstar Estimated to Have Spent as Much as $16 Million on Songs",
-      "url": "https://www.ign.com/articles/gta-6s-music-licensing-costs-have-reportedly-leaked-rockstar-estimated-to-have-spent-as-much-as-16-million-on-songs",
-      "canonical": "ign.com/articles/gta-6s-music-licensing-costs-have-reportedly-leaked-rockstar-estimated-to-have-spent-as-much-as-16-million-on-songs",
-      "published_dt": "2026-12-03T03:16:08+06:00",
-      "published_date": "2026-12-03T03:16:08+06:00",
-      "source": "IGN",
-      "region": "Gaming",
-      "excerpt": "Rockstar Games spent an eye-watering amount of money licensing music for GTA 6, according to leaked details.",
-      "image": "https://assets-prd.ignimgs.com/2026/12/02/gta-6-jason-bags-1796244934007.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-03T04:24:16.723266+06:00",
-      "last_seen": "2026-12-03T04:24:16.723268+06:00"
-    },
-    "ign.com/articles/fateextra-record-we-played-the-remakes-alice-in-wonderland-inspired-round-3": {
-      "title": "Fate/Extra Record: We Played the Remake’s Alice in Wonderland-Inspired Round 3",
-      "url": "https://www.ign.com/articles/fateextra-record-we-played-the-remakes-alice-in-wonderland-inspired-round-3",
-      "canonical": "ign.com/articles/fateextra-record-we-played-the-remakes-alice-in-wonderland-inspired-round-3",
-      "published_dt": "2026-12-03T01:29:16+06:00",
-      "published_date": "2026-12-03T01:29:16+06:00",
-      "source": "IGN",
-      "region": "Gaming",
-      "excerpt": "Through roughly two hours of hands-on play, it was clear that the signature character charm and mystery-filled scenario of the Fate series have been faithfully translated into modern graphics and a modern combat system in Fate/Extra Record. It shows great promise as a remake that can be enjoyed even by Fate fans who haven't played the original or players unfamiliar with deck-building battles.",
-      "image": "https://assets-prd.ignimgs.com/2026/12/02/ss-d560f539876bba23efce9bfbcb66a874186e436a-1920x1080-1796239572022.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-03T04:24:16.723352+06:00",
-      "last_seen": "2026-12-03T04:24:16.723354+06:00"
-    },
-    "eurogamer.net/gta-6-best-selling-physical-game-zelda": {
-      "title": "Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom",
-      "url": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
-      "canonical": "eurogamer.net/gta-6-best-selling-physical-game-zelda",
-      "published_dt": "2026-12-03T02:26:20+06:00",
-      "published_date": "2026-12-03T02:26:20+06:00",
-      "source": "Eurogamer",
-      "region": "Gaming",
-      "excerpt": "The enormously popular and unfortunately disc-less GTA 6 continues to set records, this time by becoming the best-selling physical game of the year in the US. Read more",
-      "image": "https://assetsio.gnwcdn.com/gta-6-jason_9MumaLo.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-03T04:24:17.535465+06:00",
-      "last_seen": "2026-12-03T04:24:17.535470+06:00"
-    },
-    "pcgamer.com/hardware/the-ultimate-pc-gamer-gift-guide-gift-ideas-to-help-you-win-this-holiday-season": {
-      "title": "The PC Gamer Holiday Gift Guide: Ideas to help you win this holiday season",
-      "url": "https://www.pcgamer.com/hardware/the-ultimate-pc-gamer-gift-guide-gift-ideas-to-help-you-win-this-holiday-season/",
-      "canonical": "pcgamer.com/hardware/the-ultimate-pc-gamer-gift-guide-gift-ideas-to-help-you-win-this-holiday-season",
-      "published_dt": "2026-12-03T03:50:56+06:00",
-      "published_date": "2026-12-03T03:50:56+06:00",
-      "source": "PC Gamer",
-      "region": "Gaming",
-      "excerpt": "Whether they're for you or someone you love, these gifts are going to be a hit with gamers.",
-      "image": "https://cdn.mos.cms.futurecdn.net/y27emgMMv5yPZk5xxaxNcd-1920-80.png",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-03T04:24:18.200268+06:00",
-      "last_seen": "2026-12-03T04:24:18.200274+06:00"
-    },
-    "pcgamer.com/games/action/rockstar-co-founder-dan-housers-new-gta-like-game-is-in-full-scale-development": {
-      "title": "Rockstar co-founder Dan Houser's new GTA-like game is in 'full-scale development'",
-      "url": "https://www.pcgamer.com/games/action/rockstar-co-founder-dan-housers-new-gta-like-game-is-in-full-scale-development/",
-      "canonical": "pcgamer.com/games/action/rockstar-co-founder-dan-housers-new-gta-like-game-is-in-full-scale-development",
-      "published_dt": "2026-12-03T03:13:12+06:00",
-      "published_date": "2026-12-03T03:13:12+06:00",
-      "source": "PC Gamer",
-      "region": "Gaming",
-      "excerpt": "The former Rockstar head writer is developing his own satirical open world adventure.",
-      "image": "https://cdn.mos.cms.futurecdn.net/TGnMkngHyqVbn7UkeTz2tf-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-03T04:24:18.200362+06:00",
-      "last_seen": "2026-12-03T04:24:18.200363+06:00"
-    },
-    "pcgamer.com/games/fps/bungie-finally-adds-safe-pockets-to-marathons-extraction-mode-but-only-if-you-play-rook": {
-      "title": "Bungie finally adds safe pockets to Marathon's extraction mode, but only if you play Rook",
-      "url": "https://www.pcgamer.com/games/fps/bungie-finally-adds-safe-pockets-to-marathons-extraction-mode-but-only-if-you-play-rook/",
-      "canonical": "pcgamer.com/games/fps/bungie-finally-adds-safe-pockets-to-marathons-extraction-mode-but-only-if-you-play-rook",
-      "published_dt": "2026-12-03T02:30:15+06:00",
-      "published_date": "2026-12-03T02:30:15+06:00",
-      "source": "PC Gamer",
-      "region": "Gaming",
-      "excerpt": "Extraction will \"still be the fastest way to get rich\" in Marathon after Symbiosis update.",
-      "image": "https://cdn.mos.cms.futurecdn.net/pP7o5Hxg8SXqCBNXL74x2c-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-03T04:24:18.200438+06:00",
-      "last_seen": "2026-12-03T04:24:18.200440+06:00"
-    },
-    "pcgamer.com/games/new-cozy-games-december-2026": {
-      "title": "The cozy game launches in December are sparse but there are several DLCs for games I already love",
-      "url": "https://www.pcgamer.com/games/new-cozy-games-december-2026/",
-      "canonical": "pcgamer.com/games/new-cozy-games-december-2026",
-      "published_dt": "2026-12-03T02:19:40+06:00",
-      "published_date": "2026-12-03T02:19:40+06:00",
-      "source": "PC Gamer",
-      "region": "Gaming",
-      "excerpt": "Honestly, I could stand to spend this month catching up on my backlog anyhow.",
-      "image": "https://cdn.mos.cms.futurecdn.net/pCgiyR3Kyn8QbUBnHuWRj6-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-03T04:24:18.200512+06:00",
-      "last_seen": "2026-12-03T04:24:18.200514+06:00"
-    },
-    "polygon.com/subnautica-2-tar-graphene-location-how-to-get": {
-      "title": "Where to find tar graphene in Subnautica 2",
-      "url": "https://www.polygon.com/subnautica-2-tar-graphene-location-how-to-get/",
-      "canonical": "polygon.com/subnautica-2-tar-graphene-location-how-to-get",
-      "published_dt": "2026-12-03T03:18:55+06:00",
-      "published_date": "2026-12-03T03:18:55+06:00",
-      "source": "Polygon",
-      "region": "Gaming",
-      "excerpt": "Subnautica 2's tar graphene is an essential crafting material for Tar Trek progression. Here's where to find tar graphene in Subnautica 2",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/subnautica-2-tar-graphene.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-03T04:24:18.530992+06:00",
-      "last_seen": "2026-12-03T04:24:18.530995+06:00"
-    },
-    "polygon.com/avengers-doomsday-leak-spider-man-brand-new-day-post-credits": {
-      "title": "New Spider-Man: Brand New Day Post-Credits Scene Leaks With Big Doomsday Reveal",
-      "url": "https://www.polygon.com/avengers-doomsday-leak-spider-man-brand-new-day-post-credits/",
-      "canonical": "polygon.com/avengers-doomsday-leak-spider-man-brand-new-day-post-credits",
-      "published_dt": "2026-12-03T02:47:19+06:00",
-      "published_date": "2026-12-03T02:47:19+06:00",
-      "source": "Polygon",
-      "region": "Gaming",
-      "excerpt": "Spider-Man: Brand New Day's new post-credits scene leaks online and confirms two more Avengers for Doomsday.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/spider-man-brand-new-day.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-03T04:24:18.531103+06:00",
-      "last_seen": "2026-12-03T04:24:18.531105+06:00"
-    },
-    "polygon.com/benedict-cumberbatch-wife-and-dog-trailer-guy-ritchie": {
-      "title": "Guy Ritchie Turns Marvel Star Into a Ruthless Killer in New Crime Thriller",
-      "url": "https://www.polygon.com/benedict-cumberbatch-wife-and-dog-trailer-guy-ritchie/",
-      "canonical": "polygon.com/benedict-cumberbatch-wife-and-dog-trailer-guy-ritchie",
-      "published_dt": "2026-12-03T02:14:54+06:00",
-      "published_date": "2026-12-03T02:14:54+06:00",
-      "source": "Polygon",
-      "region": "Gaming",
-      "excerpt": "Guy Ritchie’s Wife & Dog trailer introduces a violent family power struggle starring Benedict Cumberbatch.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-1143.png",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-03T04:24:18.531194+06:00",
-      "last_seen": "2026-12-03T04:24:18.531196+06:00"
-    },
-    "kotaku.com/rockstar-employees-overwhelmingly-voted-down-union-due-to-internal-discord-anti-union-sentiment-and-worries-about-gta-6-bonuses-2001002728": {
-      "title": "Rockstar Employees Overwhelmingly Voted Down Union Due To Internal Discord, Anti-Union Sentiment, And Worries About GTA 6 Bonuses",
-      "url": "https://kotaku.com/rockstar-employees-overwhelmingly-voted-down-union-due-to-internal-discord-anti-union-sentiment-and-worries-about-gta-6-bonuses-2001002728",
-      "canonical": "kotaku.com/rockstar-employees-overwhelmingly-voted-down-union-due-to-internal-discord-anti-union-sentiment-and-worries-about-gta-6-bonuses-2001002728",
-      "published_dt": "2026-12-03T03:45:33+06:00",
-      "published_date": "2026-12-03T03:45:33+06:00",
-      "source": "Kotaku",
-      "region": "Gaming",
-      "excerpt": "'Many saw this as a choice between union recognition and individual bonuses'",
-      "image": "https://kotaku.com/app/uploads/2026/11/GTA-6-city-1280x720.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-03T04:24:18.815963+06:00",
-      "last_seen": "2026-12-03T04:24:18.815966+06:00"
-    },
-    "kotaku.com/the-new-one-piece-anime-has-cast-steven-universe-as-luffy-informing-me-theres-a-new-one-pieceanime-2001002720": {
-      "title": "The New One Piece Anime Has Cast Steven Universe As Luffy, Informing Me There’s A New One Piece Anime",
-      "url": "https://kotaku.com/the-new-one-piece-anime-has-cast-steven-universe-as-luffy-informing-me-theres-a-new-one-pieceanime-2001002720",
-      "canonical": "kotaku.com/the-new-one-piece-anime-has-cast-steven-universe-as-luffy-informing-me-theres-a-new-one-pieceanime-2001002720",
-      "published_dt": "2026-12-03T03:37:57+06:00",
-      "published_date": "2026-12-03T03:37:57+06:00",
-      "source": "Kotaku",
-      "region": "Gaming",
-      "excerpt": "The new one promises to be a little more condensed than the original One Piece",
-      "image": "https://kotaku.com/app/uploads/2022/11/84f43ae9e2137c26b8e73f83221da4ae-1280x720.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-03T04:24:18.816115+06:00",
-      "last_seen": "2026-12-03T04:24:18.816116+06:00"
-    },
-    "kotaku.com/stop-playing-now-and-change-these-gta-6-settings-before-you-do-anything-else-2001002685": {
-      "title": "Stop Playing Now And Change These GTA 6 Settings Before You Do Anything Else",
-      "url": "https://kotaku.com/stop-playing-now-and-change-these-gta-6-settings-before-you-do-anything-else-2001002685",
-      "canonical": "kotaku.com/stop-playing-now-and-change-these-gta-6-settings-before-you-do-anything-else-2001002685",
-      "published_dt": "2026-12-03T01:30:38+06:00",
-      "published_date": "2026-12-03T01:30:38+06:00",
-      "source": "Kotaku",
-      "region": "Gaming",
-      "excerpt": "No, you can't turn off vignetting",
-      "image": "https://kotaku.com/app/uploads/2026/11/Grand-Theft-Auto-VI_20261026150619-1280x720.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-03T04:24:18.816194+06:00",
-      "last_seen": "2026-12-03T04:24:18.816195+06:00"
-    },
-    "gamesradar.com/games/grand-theft-auto/gta-6-actor-under-rockstar-nda-records-the-moment-he-finally-gets-to-tell-his-son-hes-in-the-game-ive-been-waiting-5-years-to-tell-him": {
-      "title": "GTA 6 actor under Rockstar NDA records the moment he finally gets to tell his son he's in the game",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-actor-under-rockstar-nda-records-the-moment-he-finally-gets-to-tell-his-son-hes-in-the-game-ive-been-waiting-5-years-to-tell-him/",
-      "canonical": "gamesradar.com/games/grand-theft-auto/gta-6-actor-under-rockstar-nda-records-the-moment-he-finally-gets-to-tell-his-son-hes-in-the-game-ive-been-waiting-5-years-to-tell-him",
-      "published_dt": "2026-12-03T04:21:34+06:00",
-      "published_date": "2026-12-03T04:21:34+06:00",
-      "source": "GamesRadar+",
-      "region": "Gaming",
-      "excerpt": "Wholesome stuff, indeed",
-      "image": "https://cdn.mos.cms.futurecdn.net/M3xWpFYcKz96vCwV2cJur-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-03T04:24:19.104607+06:00",
-      "last_seen": "2026-12-03T04:24:19.104612+06:00"
-    },
-    "gamesradar.com/games/an-unlikely-steam-top-seller-forced-me-to-investigate-potato-games-and-all-i-found-was-gen-ai-hell": {
-      "title": "An unlikely Steam top seller forced me to investigate potato games, and all I found was gen AI hell",
-      "url": "https://www.gamesradar.com/games/an-unlikely-steam-top-seller-forced-me-to-investigate-potato-games-and-all-i-found-was-gen-ai-hell/",
-      "canonical": "gamesradar.com/games/an-unlikely-steam-top-seller-forced-me-to-investigate-potato-games-and-all-i-found-was-gen-ai-hell",
-      "published_dt": "2026-12-03T03:56:05+06:00",
-      "published_date": "2026-12-03T03:56:05+06:00",
-      "source": "GamesRadar+",
-      "region": "Gaming",
-      "excerpt": "How Steam games came to blows over potatoes",
-      "image": "https://cdn.mos.cms.futurecdn.net/Ex7T6KeNbNPYe3TuyFWeD4-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-03T04:24:19.104698+06:00",
-      "last_seen": "2026-12-03T04:24:19.104699+06:00"
-    },
-    "gamesradar.com/games/grand-theft-auto/rockstar-devs-reportedly-feared-their-gta-6-bonuses-would-be-at-risk-if-union-vote-succeeded-many-saw-this-as-a-choice-between-union-recognition-and-individual-bonuses": {
-      "title": "Rockstar devs reportedly feared their GTA 6 bonuses would be at risk if union vote succeeded",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-reportedly-feared-their-gta-6-bonuses-would-be-at-risk-if-union-vote-succeeded-many-saw-this-as-a-choice-between-union-recognition-and-individual-bonuses/",
-      "canonical": "gamesradar.com/games/grand-theft-auto/rockstar-devs-reportedly-feared-their-gta-6-bonuses-would-be-at-risk-if-union-vote-succeeded-many-saw-this-as-a-choice-between-union-recognition-and-individual-bonuses",
-      "published_dt": "2026-12-03T03:53:55+06:00",
-      "published_date": "2026-12-03T03:53:55+06:00",
-      "source": "GamesRadar+",
-      "region": "Gaming",
-      "excerpt": "Several factors built to the landslide vote against union recognition",
-      "image": "https://cdn.mos.cms.futurecdn.net/c65cfk95Vcc6eGXEWCtAK7-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-03T04:24:19.104779+06:00",
-      "last_seen": "2026-12-03T04:24:19.104780+06:00"
-    },
-    "gamesradar.com/entertainment/marvel-movies/robert-downey-jr-says-marvels-black-panther-is-one-of-his-favorite-movies-of-all-time-chadwick-boseman-is-our-james-dean": {
-      "title": "Robert Downey Jr. says Ryan Coogler’s Black Panther is one of his favorite movies of all time",
-      "url": "https://www.gamesradar.com/entertainment/marvel-movies/robert-downey-jr-says-marvels-black-panther-is-one-of-his-favorite-movies-of-all-time-chadwick-boseman-is-our-james-dean/",
-      "canonical": "gamesradar.com/entertainment/marvel-movies/robert-downey-jr-says-marvels-black-panther-is-one-of-his-favorite-movies-of-all-time-chadwick-boseman-is-our-james-dean",
-      "published_dt": "2026-12-03T03:28:25+06:00",
-      "published_date": "2026-12-03T03:28:25+06:00",
-      "source": "GamesRadar+",
-      "region": "Gaming",
-      "excerpt": "Robert Downey Jr. lists Black Panther as one of his Letterboxd Four Favorites",
-      "image": "https://cdn.mos.cms.futurecdn.net/9HEqv9pcccpwSYcxcrHgPe-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-03T04:24:19.104855+06:00",
-      "last_seen": "2026-12-03T04:24:19.104856+06:00"
-    },
-    "gamesradar.com/games/kirby/nintendo-responds-to-kirby-game-key-card-backlash-we-determine-the-most-suitable-format-for-each-game-based-on-its-content": {
-      "title": "Nintendo responds to Kirby game-key card backlash",
-      "url": "https://www.gamesradar.com/games/kirby/nintendo-responds-to-kirby-game-key-card-backlash-we-determine-the-most-suitable-format-for-each-game-based-on-its-content/",
-      "canonical": "gamesradar.com/games/kirby/nintendo-responds-to-kirby-game-key-card-backlash-we-determine-the-most-suitable-format-for-each-game-based-on-its-content",
-      "published_dt": "2026-12-03T03:15:30+06:00",
-      "published_date": "2026-12-03T03:15:30+06:00",
-      "source": "GamesRadar+",
-      "region": "Gaming",
-      "excerpt": "Kirby and the World Beyond is just the second first-party Nintendo game to be released on game-key card",
-      "image": "https://cdn.mos.cms.futurecdn.net/ghHzNJWJVhmnfRGGW4g5bK-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-03T04:24:19.104924+06:00",
-      "last_seen": "2026-12-03T04:24:19.104925+06:00"
-    },
-    "gamesradar.com/entertainment/marvel-movies/avengers-doomsday-will-include-mobius-owen-wilson-confirms-after-appearing-in-avengers-endgame-encore": {
-      "title": "Marvel fans are convinced that Steve Rogers will become unworthy of Mjolnir in Avengers: Doomsday",
-      "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-will-include-mobius-owen-wilson-confirms-after-appearing-in-avengers-endgame-encore/",
-      "canonical": "gamesradar.com/entertainment/marvel-movies/avengers-doomsday-will-include-mobius-owen-wilson-confirms-after-appearing-in-avengers-endgame-encore",
-      "published_dt": "2026-12-03T03:15:11+06:00",
-      "published_date": "2026-12-03T03:15:11+06:00",
-      "source": "GamesRadar+",
-      "region": "Gaming",
-      "excerpt": "The TVA is more or less the overarching main protagonist in Avengers: Doomsday",
-      "image": "https://cdn.mos.cms.futurecdn.net/uz52ufYhnsdJcVyRTAQ8TJ-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-03T04:24:19.104992+06:00",
-      "last_seen": "2026-12-03T04:24:19.104993+06:00"
-    },
-    "gamesradar.com/games/diablo/blizzard-kicks-off-diablo-4-season-16-by-disabling-a-popular-leveling-exploit": {
-      "title": "Blizzard kicks off Diablo 4 season 16 by disabling a popular leveling exploit",
-      "url": "https://www.gamesradar.com/games/diablo/blizzard-kicks-off-diablo-4-season-16-by-disabling-a-popular-leveling-exploit/",
-      "canonical": "gamesradar.com/games/diablo/blizzard-kicks-off-diablo-4-season-16-by-disabling-a-popular-leveling-exploit",
-      "published_dt": "2026-12-03T01:26:12+06:00",
-      "published_date": "2026-12-03T01:26:12+06:00",
-      "source": "GamesRadar+",
-      "region": "Gaming",
-      "excerpt": "Everything in the Sack of Ill Trinkets has been \"blocklisted from being acquired temporarily\"",
-      "image": "https://cdn.mos.cms.futurecdn.net/6bfJtepVffubvqEcvoUsSH-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-03T04:24:19.105072+06:00",
-      "last_seen": "2026-12-03T04:24:19.105073+06:00",
-      "posted_at": "2026-12-03T04:32:46.549450+06:00"
-    },
-    "insider-gaming.com/arthur-morgans-hat-gta-6": {
-      "title": "How to Find Arthur Morgan’s Hat in GTA 6",
-      "url": "https://insider-gaming.com/arthur-morgans-hat-gta-6/",
-      "canonical": "insider-gaming.com/arthur-morgans-hat-gta-6",
-      "published_dt": "2026-12-03T04:16:42+06:00",
-      "published_date": "2026-12-03T04:16:42+06:00",
-      "source": "Insider Gaming",
-      "region": "Gaming",
-      "excerpt": "If you're missing the Old West as you explore Leonida in GTA 6, here's where you can buy Arthur Morgan's cowboy hat from RDR2. The post How to Find Arthur Morgan’s Hat in GTA 6 appeared first on Insider Gaming .",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-03T04:24:20.532576+06:00",
-      "last_seen": "2026-12-03T04:24:20.532579+06:00"
-    },
-    "insider-gaming.com/riot-games-opens-second-arena-in-brazil-for-vct-and-cblol": {
-      "title": "Riot Games Opens Second Arena in Brazil for VCT and CBLOL",
-      "url": "https://insider-gaming.com/riot-games-opens-second-arena-in-brazil-for-vct-and-cblol/",
-      "canonical": "insider-gaming.com/riot-games-opens-second-arena-in-brazil-for-vct-and-cblol",
-      "published_dt": "2026-12-03T03:48:40+06:00",
-      "published_date": "2026-12-03T03:48:40+06:00",
-      "source": "Insider Gaming",
-      "region": "Gaming",
-      "excerpt": "Starting in 2027, São Paulo, Brazil will have two Riot Game Arenas side by side to host Valorant's VCT Americas and League of Legends' CBLOL The post Riot Games Opens Second Arena in Brazil for VCT and CBLOL appeared first on Insider Gaming .",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-03T04:24:20.532751+06:00",
-      "last_seen": "2026-12-03T04:24:20.532753+06:00",
-      "posted_at": "2026-12-03T04:32:35.752364+06:00"
-    },
-    "insider-gaming.com/gta-6-music-reportedly-cost-between-11-and-16-million": {
-      "title": "GTA 6 Music Reportedly Cost Between $11 and $16 Million",
-      "url": "https://insider-gaming.com/gta-6-music-reportedly-cost-between-11-and-16-million/",
-      "canonical": "insider-gaming.com/gta-6-music-reportedly-cost-between-11-and-16-million",
-      "published_dt": "2026-12-03T03:10:49+06:00",
-      "published_date": "2026-12-03T03:10:49+06:00",
-      "source": "Insider Gaming",
-      "region": "Gaming",
-      "excerpt": "Music makes a huge difference in the ambiance of a game. While cruising and looting Vice City in GTA 6, it only makes sense that the top hits would be blasting from the radio. An exclusive report from The Ankler estimates licensing costs for over 800 songs were between $11 million and $16 million. That […] The post GTA 6 Music Reportedly Cost Between $11 and $16 Million appeared first on Insider Gaming .",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-03T04:24:20.532911+06:00",
-      "last_seen": "2026-12-03T04:24:20.532912+06:00"
-    },
-    "insider-gaming.com/xbox-makes-changes-to-simplify-game-development": {
-      "title": "XBOX Makes Changes to Simplify Game Development",
-      "url": "https://insider-gaming.com/xbox-makes-changes-to-simplify-game-development/",
-      "canonical": "insider-gaming.com/xbox-makes-changes-to-simplify-game-development",
-      "published_dt": "2026-12-03T01:38:51+06:00",
-      "published_date": "2026-12-03T01:38:51+06:00",
-      "source": "Insider Gaming",
-      "region": "Gaming",
-      "excerpt": "In a post on X from CEO Asha Sharma, XBOX shares changes made at the company to make games for its systems easier to develop. The post XBOX Makes Changes to Simplify Game Development appeared first on Insider Gaming .",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-03T04:24:20.533070+06:00",
-      "last_seen": "2026-12-03T04:24:20.533071+06:00",
-      "posted_at": "2026-12-03T04:32:30.803898+06:00"
-    },
-    "siliconera.com/next-street-fighter-6-figurizm%ce%b1-figure-is-jamie": {
-      "title": "Next Street Fighter 6 FIGURIZMα Figure Is Jamie",
-      "url": "https://www.siliconera.com/next-street-fighter-6-figurizm%ce%b1-figure-is-jamie/",
-      "canonical": "siliconera.com/next-street-fighter-6-figurizm%ce%b1-figure-is-jamie",
-      "published_dt": "2026-12-03T04:00:00+06:00",
-      "published_date": "2026-12-03T04:00:00+06:00",
-      "source": "Siliconera",
-      "region": "Gaming",
-      "excerpt": "The next Street Fighter 6 FIGURIZMα figure to join Ryu and Luke will be Jamie, though we won't see him until next year.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-03T04:24:22.306316+06:00",
-      "last_seen": "2026-12-03T04:24:22.306320+06:00"
-    },
-    "siliconera.com/godzilla-minus-zero-minus-color-hits-us-movie-theaters-in-december": {
-      "title": "Godzilla Minus Zero Minus Color Hits US Movie Theaters in December",
-      "url": "https://www.siliconera.com/godzilla-minus-zero-minus-color-hits-us-movie-theaters-in-december/",
-      "canonical": "siliconera.com/godzilla-minus-zero-minus-color-hits-us-movie-theaters-in-december",
-      "published_dt": "2026-12-03T03:00:00+06:00",
-      "published_date": "2026-12-03T03:00:00+06:00",
-      "source": "Siliconera",
-      "region": "Gaming",
-      "excerpt": "Like Godzilla Minus One, the Minus Zero movie will get a Minus Color version that will show up in theaters later this month.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-03T04:24:22.306404+06:00",
-      "last_seen": "2026-12-03T04:24:22.306406+06:00"
-    },
-    "siliconera.com/7-3-genshin-impact-special-program-shows-tsaritsa-on-friday": {
-      "title": "7.3 Genshin Impact Special Program Shows Tsaritsa on Friday",
-      "url": "https://www.siliconera.com/7-3-genshin-impact-special-program-shows-tsaritsa-on-friday/",
-      "canonical": "siliconera.com/7-3-genshin-impact-special-program-shows-tsaritsa-on-friday",
-      "published_dt": "2026-12-03T02:00:00+06:00",
-      "published_date": "2026-12-03T02:00:00+06:00",
-      "source": "Siliconera",
-      "region": "Gaming",
-      "excerpt": "The 7.3 Genshin Impact Special Program will air this week and go over the new Archon Quests and playable Tsaritsa.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-03T04:24:22.306475+06:00",
-      "last_seen": "2026-12-03T04:24:22.306476+06:00",
-      "posted_at": "2026-12-03T04:32:41.545111+06:00"
-    },
-    "techraptor.net/gaming/news/secret-mode-picks-up-publishing-duties-for-state-of-decay-3": {
-      "title": "Secret Mode Picks Up Publishing Duties for State of Decay 3 | TechRaptor",
-      "url": "https://techraptor.net/gaming/news/secret-mode-picks-up-publishing-duties-for-state-of-decay-3",
-      "canonical": "techraptor.net/gaming/news/secret-mode-picks-up-publishing-duties-for-state-of-decay-3",
-      "published_dt": "2026-12-03T01:43:56+06:00",
-      "published_date": "2026-12-03T01:43:56+06:00",
-      "source": "TechRaptor",
-      "region": "Gaming",
-      "excerpt": "N o n e",
-      "image": "",
-      "discovery": "exa",
-      "source_pool": "primary",
-      "status": "posted",
-      "first_seen": "2026-12-03T04:24:31.954450+06:00",
-      "last_seen": "2026-12-03T04:24:31.954454+06:00",
-      "posted_at": "2026-12-03T04:32:52.194964+06:00"
-    },
-    "latam.ign.com/marvels-iron-man/115559/marvels-iron-man-ea-teaser-fecha-estreno-trailer-oficial": {
-      "title": "Marvel's Iron Man de EA lanza primer adelanto y confirma tráiler oficial para el 3 de diciembre",
-      "url": "https://latam.ign.com/marvels-iron-man/115559/marvels-iron-man-ea-teaser-fecha-estreno-trailer-oficial",
-      "canonical": "latam.ign.com/marvels-iron-man/115559/marvels-iron-man-ea-teaser-fecha-estreno-trailer-oficial",
-      "published_dt": "2026-12-03T01:40:53+06:00",
-      "published_date": "2026-12-03T01:40:53+06:00",
-      "source": "latam.ign.com",
-      "region": "Gaming",
-      "excerpt": "N o n e",
-      "image": "https://sm.ign.com/t/ign_latam/screenshot/default/hyi5hqkbeaear0_rgq7.1200.jpg",
-      "discovery": "exa",
-      "source_pool": "primary",
-      "status": "pending",
-      "first_seen": "2026-12-03T04:24:31.954513+06:00",
-      "last_seen": "2026-12-03T04:24:31.954514+06:00"
-    },
-    "nordic.ign.com/news/116316/upcoming-cozy-pet-sim-stars-a-real-dog-and-was-inspired-by-persona-5": {
-      "title": "Upcoming Cozy Pet Sim Stars a Real Dog, and Was Inspired by Persona 5",
-      "url": "https://nordic.ign.com/news/116316/upcoming-cozy-pet-sim-stars-a-real-dog-and-was-inspired-by-persona-5",
-      "canonical": "nordic.ign.com/news/116316/upcoming-cozy-pet-sim-stars-a-real-dog-and-was-inspired-by-persona-5",
-      "published_dt": "2026-12-03T03:29:27+06:00",
-      "published_date": "2026-12-03T03:29:27+06:00",
-      "source": "nordic.ign.com",
-      "region": "Gaming",
-      "excerpt": "N o n e",
-      "image": "https://sm.ign.com/t/ign_nordic/news/u/upcoming-c/upcoming-cozy-pet-sim-stars-a-real-dog-and-was-inspired-by-p_sbqr.1200.jpg",
-      "discovery": "exa",
-      "source_pool": "primary",
-      "status": "pending",
-      "first_seen": "2026-12-03T04:24:31.954597+06:00",
-      "last_seen": "2026-12-03T04:24:31.954598+06:00"
-    },
-    "adria.ign.com/sl/world-of-warcraft-26/9376/world-of-warcraft-danes-dobiva-roguelite-nacin-igre": {
-      "title": "World of Warcraft danes dobiva roguelite način igre",
-      "url": "https://adria.ign.com/sl/world-of-warcraft-26/9376/world-of-warcraft-danes-dobiva-roguelite-nacin-igre",
-      "canonical": "adria.ign.com/sl/world-of-warcraft-26/9376/world-of-warcraft-danes-dobiva-roguelite-nacin-igre",
-      "published_dt": "2026-12-03T01:30:44+06:00",
-      "published_date": "2026-12-03T01:30:44+06:00",
-      "source": "adria.ign.com",
-      "region": "Gaming",
-      "excerpt": "N o n e",
-      "image": "",
-      "discovery": "exa",
-      "source_pool": "primary",
-      "status": "posted",
-      "first_seen": "2026-12-03T04:24:33.113632+06:00",
-      "last_seen": "2026-12-03T04:24:33.113636+06:00",
-      "posted_at": "2026-12-03T04:32:56.810194+06:00"
-    },
-    "br.ign.com/grand-theft-auto-vi/158156/mas-noticias-para-os-fas-de-red-dead-redemption-ex-desenvolvedor-da-rockstar-nao-acredita-que-rdr-3": {
-      "title": "Más notícias para os fãs de Red Dead Redemption: ex-desenvolvedor da Rockstar não acredita que RDR 3 será lançado depois de GTA 6",
-      "url": "https://br.ign.com/grand-theft-auto-vi/158156/mas-noticias-para-os-fas-de-red-dead-redemption-ex-desenvolvedor-da-rockstar-nao-acredita-que-rdr-3",
-      "canonical": "br.ign.com/grand-theft-auto-vi/158156/mas-noticias-para-os-fas-de-red-dead-redemption-ex-desenvolvedor-da-rockstar-nao-acredita-que-rdr-3",
-      "published_dt": "2026-12-03T03:00:26+06:00",
-      "published_date": "2026-12-03T03:00:26+06:00",
-      "source": "br.ign.com",
-      "region": "Gaming",
-      "excerpt": "N o n e",
-      "image": "https://sm.ign.com/t/ign_br/screenshot/default/imagem_vngk.1200.jpg",
-      "discovery": "exa",
-      "source_pool": "primary",
-      "status": "pending",
-      "first_seen": "2026-12-03T04:24:34.642307+06:00",
-      "last_seen": "2026-12-03T04:24:34.642311+06:00"
-    },
     "ign.com/articles/star-wars-episode-10-casting-reportedly-underway-several-young-actors-are-already-in-the-mix": {
       "title": "Star Wars: Episode 10 Casting Reportedly Underway, Several Young Actors Are Already in the Mix",
       "url": "https://www.ign.com/articles/star-wars-episode-10-casting-reportedly-underway-several-young-actors-are-already-in-the-mix",
@@ -3751,551 +3217,236 @@
       "first_seen": "2026-12-06T23:40:07.137890+06:00",
       "last_seen": "2026-12-06T23:40:07.137894+06:00",
       "posted_at": "2026-12-06T23:59:51.177553+06:00"
+    },
+    "eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder": {
+      "title": "GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder",
+      "canonical": "eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder",
+      "published_dt": "2026-12-07T15:21:20+06:00",
+      "published_date": "2026-12-07T15:21:20+06:00",
+      "source": "Eurogamer",
+      "region": "Gaming",
+      "excerpt": "Of all the different weather scenarios possible in Grand Theft Auto 6 , snow is not among them. That is, in part, because it doesn't snow in Florida, the real-world American state the game's Leonida is based on. But that doesn't mean GTA 6's engine isn't capable of creating snow, as some modders have found. Read more",
+      "image": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-10.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-07T15:27:04.714449+06:00",
+      "last_seen": "2026-12-07T15:27:04.714455+06:00"
+    },
+    "polygon.com/tv-shows-binge-watch-netflix-december-7-11": {
+      "title": "3 Elite Series to Binge Watch on Netflix This Week (December 7 - 11)",
+      "url": "https://www.polygon.com/tv-shows-binge-watch-netflix-december-7-11/",
+      "canonical": "polygon.com/tv-shows-binge-watch-netflix-december-7-11",
+      "published_dt": "2026-12-07T15:00:18+06:00",
+      "published_date": "2026-12-07T15:00:18+06:00",
+      "source": "Polygon",
+      "region": "Gaming",
+      "excerpt": "A cursed wedding, a Brooklyn mystery gone wrong and a time-travel thriller: three binge-worthy Netflix series to add to your queue this week.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/something_very_bad_is_going_to_happen_n_00_00_34_09r.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-07T15:27:05.391001+06:00",
+      "last_seen": "2026-12-07T15:27:05.391005+06:00"
+    },
+    "gamesradar.com/entertainment/marvel-movies/epic-spider-man-beyond-the-spider-verse-trailer-teases-a-miles-morales-and-prowler-team-up-and-the-most-emotional-film-of-the-trilogy": {
+      "title": "Epic Spider-Man: Beyond the Spider-Verse trailer teases a Miles Morales and Prowler team-up and the most emotional film of the trilogy",
+      "url": "https://www.gamesradar.com/entertainment/marvel-movies/epic-spider-man-beyond-the-spider-verse-trailer-teases-a-miles-morales-and-prowler-team-up-and-the-most-emotional-film-of-the-trilogy/",
+      "canonical": "gamesradar.com/entertainment/marvel-movies/epic-spider-man-beyond-the-spider-verse-trailer-teases-a-miles-morales-and-prowler-team-up-and-the-most-emotional-film-of-the-trilogy",
+      "published_dt": "2026-12-07T14:44:32+06:00",
+      "published_date": "2026-12-07T14:44:32+06:00",
+      "source": "GamesRadar+",
+      "region": "Gaming",
+      "excerpt": "The new Spider-Verse trailer goes above and Beyond our expectations",
+      "image": "https://cdn.mos.cms.futurecdn.net/ZYjBqohyBbHQsvpsjhRDne-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-07T15:27:05.866589+06:00",
+      "last_seen": "2026-12-07T15:27:05.866594+06:00"
+    },
+    "pl.ign.com/nintendo-switch-2/78570/fire-emblem-fortunes-weave-otrzyma-nowe-rozszerzenie-juz-w-przyszlym-tygodniu": {
+      "title": "Fire Emblem: Fortune's Weave otrzyma nowe rozszerzenie już w przyszłym tygodniu",
+      "url": "https://pl.ign.com/nintendo-switch-2/78570/fire-emblem-fortunes-weave-otrzyma-nowe-rozszerzenie-juz-w-przyszlym-tygodniu",
+      "canonical": "pl.ign.com/nintendo-switch-2/78570/fire-emblem-fortunes-weave-otrzyma-nowe-rozszerzenie-juz-w-przyszlym-tygodniu",
+      "published_dt": "2026-12-07T14:41:47+06:00",
+      "published_date": "2026-12-07T14:41:47+06:00",
+      "source": "pl.ign.com",
+      "region": "Gaming",
+      "excerpt": "N o n e",
+      "image": "https://sm.ign.com/t/ign_pl/screenshot/default/fire-emblem-fw-dlc-12-06-26-768x432_5bge.1200.jpg",
+      "discovery": "exa",
+      "source_pool": "primary",
+      "status": "posted",
+      "first_seen": "2026-12-07T15:27:14.472848+06:00",
+      "last_seen": "2026-12-07T15:27:14.472853+06:00",
+      "posted_at": "2026-12-07T15:33:29.927948+06:00"
+    },
+    "it.ign.com/marvels-wolverine/229595/marvels-wolverine-si-aggiorna-arrivano-la-modalita-permadeath-un-nuovo-costume-e-quattro-sfide": {
+      "title": "Marvel's Wolverine si aggiorna: arrivano la modalità permadeath, un nuovo costume e quattro sfide",
+      "url": "https://it.ign.com/marvels-wolverine/229595/marvels-wolverine-si-aggiorna-arrivano-la-modalita-permadeath-un-nuovo-costume-e-quattro-sfide",
+      "canonical": "it.ign.com/marvels-wolverine/229595/marvels-wolverine-si-aggiorna-arrivano-la-modalita-permadeath-un-nuovo-costume-e-quattro-sfide",
+      "published_dt": "2026-12-07T15:01:27+06:00",
+      "published_date": "2026-12-07T15:01:27+06:00",
+      "source": "it.ign.com",
+      "region": "Gaming",
+      "excerpt": "N o n e",
+      "image": "https://sm.ign.com/t/ign_it/screenshot/default/marvels-wolverine-sentinel_txpa.1200.jpg",
+      "discovery": "exa",
+      "source_pool": "primary",
+      "status": "pending",
+      "first_seen": "2026-12-07T15:27:14.472897+06:00",
+      "last_seen": "2026-12-07T15:27:14.472899+06:00"
+    },
+    "it.ign.com/the-game-awards-2026/229594/resident-evil-veronica-tornera-a-mostrarsi-ai-the-game-awards-2026": {
+      "title": "Resident Evil Veronica tornerà a mostrarsi ai The Game Awards 2026",
+      "url": "https://it.ign.com/the-game-awards-2026/229594/resident-evil-veronica-tornera-a-mostrarsi-ai-the-game-awards-2026",
+      "canonical": "it.ign.com/the-game-awards-2026/229594/resident-evil-veronica-tornera-a-mostrarsi-ai-the-game-awards-2026",
+      "published_dt": "2026-12-07T14:31:24+06:00",
+      "published_date": "2026-12-07T14:31:24+06:00",
+      "source": "it.ign.com",
+      "region": "Gaming",
+      "excerpt": "N o n e",
+      "image": "https://sm.ign.com/t/ign_it/screenshot/default/resident-evil-veronica-screenshot-8_da1s.1200.jpg",
+      "discovery": "exa",
+      "source_pool": "primary",
+      "status": "posted",
+      "first_seen": "2026-12-07T15:27:14.472946+06:00",
+      "last_seen": "2026-12-07T15:27:14.472948+06:00",
+      "posted_at": "2026-12-07T15:33:34.920390+06:00"
+    },
+    "fr.ign.com/halo-campaign-evolved/94533/marcus-lehto-co-createur-de-halo-se-dit-ouvert-a-lidee-daider-methodical-games-sur-le-prochain-volet": {
+      "title": "Marcus Lehto, co-créateur de Halo, se dit ouvert à l'idée d'aider Methodical Games sur le prochain volet de la franchise",
+      "url": "https://fr.ign.com/halo-campaign-evolved/94533/marcus-lehto-co-createur-de-halo-se-dit-ouvert-a-lidee-daider-methodical-games-sur-le-prochain-volet",
+      "canonical": "fr.ign.com/halo-campaign-evolved/94533/marcus-lehto-co-createur-de-halo-se-dit-ouvert-a-lidee-daider-methodical-games-sur-le-prochain-volet",
+      "published_dt": "2026-12-07T14:13:30+06:00",
+      "published_date": "2026-12-07T14:13:30+06:00",
+      "source": "fr.ign.com",
+      "region": "Gaming",
+      "excerpt": "N o n e",
+      "image": "https://sm.ign.com/t/ign_fr/news/h/halo-co-cr/halo-co-creator-marcus-lehto-says-hes-open-to-helping-method_2hug.1200.jpg",
+      "discovery": "exa",
+      "source_pool": "primary",
+      "status": "pending",
+      "first_seen": "2026-12-07T15:27:14.472983+06:00",
+      "last_seen": "2026-12-07T15:27:14.472985+06:00"
+    },
+    "es.ign.com/world-of-warcraft-forever/236259/wow-forever-desvela-una-nueva-raid-pirata-con-trailer-incluido": {
+      "title": "WoW Forever desvela una nueva raid pirata, con tráiler incluido",
+      "url": "https://es.ign.com/world-of-warcraft-forever/236259/wow-forever-desvela-una-nueva-raid-pirata-con-trailer-incluido",
+      "canonical": "es.ign.com/world-of-warcraft-forever/236259/wow-forever-desvela-una-nueva-raid-pirata-con-trailer-incluido",
+      "published_dt": "2026-12-07T15:01:23+06:00",
+      "published_date": "2026-12-07T15:01:23+06:00",
+      "source": "es.ign.com",
+      "region": "Gaming",
+      "excerpt": "N o n e",
+      "image": "",
+      "discovery": "exa",
+      "source_pool": "primary",
+      "status": "pending",
+      "first_seen": "2026-12-07T15:27:14.473015+06:00",
+      "last_seen": "2026-12-07T15:27:14.473016+06:00"
+    },
+    "it.ign.com/shrek-2-remastered/229364/shrek-2-remastered-il-ritorno-dellorco-dopo-ventanni": {
+      "title": "Shrek 2 Remastered: il ritorno dell'orco dopo vent'anni",
+      "url": "https://it.ign.com/shrek-2-remastered/229364/shrek-2-remastered-il-ritorno-dellorco-dopo-ventanni",
+      "canonical": "it.ign.com/shrek-2-remastered/229364/shrek-2-remastered-il-ritorno-dellorco-dopo-ventanni",
+      "published_dt": "2026-12-07T14:01:35+06:00",
+      "published_date": "2026-12-07T14:01:35+06:00",
+      "source": "it.ign.com",
+      "region": "Gaming",
+      "excerpt": "N o n e",
+      "image": "https://sm.ign.com/t/ign_it/screenshot/default/1_917v.1200.jpg",
+      "discovery": "exa",
+      "source_pool": "primary",
+      "status": "posted",
+      "first_seen": "2026-12-07T15:27:14.473046+06:00",
+      "last_seen": "2026-12-07T15:27:14.473047+06:00",
+      "posted_at": "2026-12-07T15:33:24.855833+06:00"
+    },
+    "fr.ign.com/the-elder-scrolls-vi-sentinel/94532/bethesda-invite-un-fan-malade-a-jouer-en-avant-premiere-a-the-elder-scrolls-6-sentinel-par-crainte-q": {
+      "title": "Bethesda invite un fan malade à jouer en avant-première à The Elder Scrolls 6: Sentinel, par crainte qu'il ne vive pas assez longtemps pour voir la sortie du jeu",
+      "url": "https://fr.ign.com/the-elder-scrolls-vi-sentinel/94532/bethesda-invite-un-fan-malade-a-jouer-en-avant-premiere-a-the-elder-scrolls-6-sentinel-par-crainte-q",
+      "canonical": "fr.ign.com/the-elder-scrolls-vi-sentinel/94532/bethesda-invite-un-fan-malade-a-jouer-en-avant-premiere-a-the-elder-scrolls-6-sentinel-par-crainte-q",
+      "published_dt": "2026-12-07T14:00:22+06:00",
+      "published_date": "2026-12-07T14:00:22+06:00",
+      "source": "fr.ign.com",
+      "region": "Gaming",
+      "excerpt": "N o n e",
+      "image": "https://sm.ign.com/t/ign_fr/news/b/bethesda-i/bethesda-invites-sick-fan-to-play-the-elder-scrolls-6-sentin_gtmr.1200.jpg",
+      "discovery": "exa",
+      "source_pool": "primary",
+      "status": "pending",
+      "first_seen": "2026-12-07T15:27:14.473080+06:00",
+      "last_seen": "2026-12-07T15:27:14.473081+06:00"
+    },
+    "br.ign.com/grand-theft-auto-vi/158209/gta-6-causa-tanto-superaquecimento-que-uma-assistencia-tecnica-nao-aceita-mais-clientes-ate-2027": {
+      "title": "GTA 6 causa tanto superaquecimento que uma assistência técnica não aceita mais clientes até 2027",
+      "url": "https://br.ign.com/grand-theft-auto-vi/158209/gta-6-causa-tanto-superaquecimento-que-uma-assistencia-tecnica-nao-aceita-mais-clientes-ate-2027",
+      "canonical": "br.ign.com/grand-theft-auto-vi/158209/gta-6-causa-tanto-superaquecimento-que-uma-assistencia-tecnica-nao-aceita-mais-clientes-ate-2027",
+      "published_dt": "2026-12-07T15:01:24+06:00",
+      "published_date": "2026-12-07T15:01:24+06:00",
+      "source": "br.ign.com",
+      "region": "Gaming",
+      "excerpt": "N o n e",
+      "image": "https://sm.ign.com/t/ign_br/screenshot/default/imagem_aw38.1200.jpg",
+      "discovery": "exa",
+      "source_pool": "primary",
+      "status": "pending",
+      "first_seen": "2026-12-07T15:27:14.473110+06:00",
+      "last_seen": "2026-12-07T15:27:14.473112+06:00"
+    },
+    "es.ign.com/the-boys/236240/vought-rising-desvela-fecha-de-estreno-y-lanza-el-primer-trailer": {
+      "title": "Vought Rising desvela fecha de estreno y lanza el primer tráiler",
+      "url": "https://es.ign.com/the-boys/236240/vought-rising-desvela-fecha-de-estreno-y-lanza-el-primer-trailer",
+      "canonical": "es.ign.com/the-boys/236240/vought-rising-desvela-fecha-de-estreno-y-lanza-el-primer-trailer",
+      "published_dt": "2026-12-07T13:31:18+06:00",
+      "published_date": "2026-12-07T13:31:18+06:00",
+      "source": "es.ign.com",
+      "region": "Gaming",
+      "excerpt": "N o n e",
+      "image": "https://sm.ign.com/t/ign_es/news/v/vought-ris/vought-rising-reveals-early-2027-release-date-with-trailer-t_kqz7.1200.jpg",
+      "discovery": "exa",
+      "source_pool": "primary",
+      "status": "pending",
+      "first_seen": "2026-12-07T15:27:16.979191+06:00",
+      "last_seen": "2026-12-07T15:27:16.979195+06:00"
+    },
+    "es.ign.com/man-of-tomorrow/236237/david-corenswet-habla-por-fin-de-su-futuro-como-superman-en-el-universo-cinematografico-de-dc": {
+      "title": "David Corenswet habla por fin de su futuro como Superman en el Universo Cinematográfico de DC",
+      "url": "https://es.ign.com/man-of-tomorrow/236237/david-corenswet-habla-por-fin-de-su-futuro-como-superman-en-el-universo-cinematografico-de-dc",
+      "canonical": "es.ign.com/man-of-tomorrow/236237/david-corenswet-habla-por-fin-de-su-futuro-como-superman-en-el-universo-cinematografico-de-dc",
+      "published_dt": "2026-12-07T14:20:37+06:00",
+      "published_date": "2026-12-07T14:20:37+06:00",
+      "source": "es.ign.com",
+      "region": "Gaming",
+      "excerpt": "N o n e",
+      "image": "https://sm.ign.com/t/ign_es/news/d/david-core/david-corenswet-breaks-silence-amid-uncertainty-surrounding_pjzt.1200.jpg",
+      "discovery": "exa",
+      "source_pool": "primary",
+      "status": "pending",
+      "first_seen": "2026-12-07T15:27:16.979353+06:00",
+      "last_seen": "2026-12-07T15:27:16.979355+06:00"
+    },
+    "es.ign.com/avengers-the-kang-dynasty/236262/aperecen-por-sorpresa-nuevos-videos-ineditos-de-vengadores-doomsday": {
+      "title": "Aperecen por sorpresa nuevos vídeos inéditos de Vengadores: Doomsday",
+      "url": "https://es.ign.com/avengers-the-kang-dynasty/236262/aperecen-por-sorpresa-nuevos-videos-ineditos-de-vengadores-doomsday",
+      "canonical": "es.ign.com/avengers-the-kang-dynasty/236262/aperecen-por-sorpresa-nuevos-videos-ineditos-de-vengadores-doomsday",
+      "published_dt": "2026-12-07T13:01:18+06:00",
+      "published_date": "2026-12-07T13:01:18+06:00",
+      "source": "es.ign.com",
+      "region": "Gaming",
+      "excerpt": "N o n e",
+      "image": "https://sm.ign.com/t/ign_es/news/m/more-previ/more-previously-unseen-clips-of-avengers-doomsday-are-hittin_zhve.1200.jpg",
+      "discovery": "exa",
+      "source_pool": "primary",
+      "status": "pending",
+      "first_seen": "2026-12-07T15:27:23.116784+06:00",
+      "last_seen": "2026-12-07T15:27:23.116789+06:00"
     }
   },
   "events": {
-    "evt_a256b7fb163cb8": {
-      "event_id": "evt_a256b7fb163cb8",
-      "event_key": "wow forever release explanation 2026",
-      "event_subject": "Blizzard reveals what made it finally pull the trigger on WoW Forever",
-      "event_type": "other",
-      "event_frame": {
-        "event_key": "wow forever release explanation 2026",
-        "subject": "Blizzard reveals what made it finally pull the trigger on WoW Forever",
-        "event_type": "other",
-        "action": "reveal",
-        "status": "completed",
-        "modality": "unknown",
-        "game": "World of Warcraft Forever",
-        "franchise": "Warcraft",
-        "institution": "Blizzard Entertainment",
-        "target": "",
-        "platforms": [],
-        "topic": "game release"
-      },
-      "sources": [
-        "es.ign.com",
-        "IGN"
-      ],
-      "event_sources": [
-        "es.ign.com",
-        "IGN"
-      ],
-      "claims": [
-        "reason for launch timing",
-        "factors that led to launch"
-      ],
-      "importance_score": 70,
-      "coverage_score": 6,
-      "originality_score": 10,
-      "significance_score": 35,
-      "freshness_score": 10,
-      "source_trust_score": 9,
-      "headline": "Blizzard Credits Season of Discovery for Launching WoW Forever",
-      "summary": "World of Warcraft Forever debuted this week after Blizzard cited community enthusiasm for Season of Discovery as the catalyst for finally releasing the Classic+ mode.",
-      "published_at": "2026-11-07T00:47:50+06:00",
-      "selected_at": "2026-11-06T21:40:29.308259+00:00",
-      "status": "published",
-      "message_id": 953,
-      "published_versions": [
-        {
-          "published_at": "2026-11-06T21:40:29.308259+00:00",
-          "headline": "Blizzard Credits Season of Discovery for Launching WoW Forever",
-          "claims": [
-            "reason for launch timing",
-            "factors that led to launch"
-          ]
-        }
-      ]
-    },
-    "evt_e21662efafa2cf": {
-      "event_id": "evt_e21662efafa2cf",
-      "event_key": "nvidia market cap loss 2026",
-      "event_subject": "Donuts Beat AI: Nvidia has lost $1 trillion+ in the past month, while Krispy Kreme surges",
-      "event_type": "other",
-      "event_frame": {
-        "event_key": "nvidia market cap loss 2026",
-        "subject": "Donuts Beat AI: Nvidia has lost $1 trillion+ in the past month, while Krispy Kreme surges",
-        "event_type": "other",
-        "action": "report",
-        "status": "ongoing",
-        "modality": "unknown",
-        "game": "",
-        "franchise": "",
-        "institution": "Nvidia",
-        "target": "",
-        "platforms": [],
-        "topic": "finance"
-      },
-      "sources": [
-        "GameSpot"
-      ],
-      "event_sources": [
-        "GameSpot"
-      ],
-      "claims": [
-        "Nvidia market cap fell over $1 trillion"
-      ],
-      "importance_score": 68,
-      "coverage_score": 2,
-      "originality_score": 10,
-      "significance_score": 38,
-      "freshness_score": 10,
-      "source_trust_score": 8,
-      "headline": "Nvidia Loses Over $1 Trillion as Krispy Kreme Stock Surges",
-      "summary": "Nvidia’s market cap fell by more than $1 trillion after the US midterms, while Krispy Kreme’s shares rose about 3% on strong earnings and new Pokemon donuts.",
-      "published_at": "2026-11-07T00:50:58+06:00",
-      "selected_at": "2026-11-06T21:40:34.148626+00:00",
-      "status": "published",
-      "message_id": 954,
-      "published_versions": [
-        {
-          "published_at": "2026-11-06T21:40:34.148626+00:00",
-          "headline": "Nvidia Loses Over $1 Trillion as Krispy Kreme Stock Surges",
-          "claims": [
-            "Nvidia market cap fell over $1 trillion"
-          ]
-        }
-      ]
-    },
-    "evt_9ee2a5a2062e12": {
-      "event_id": "evt_9ee2a5a2062e12",
-      "event_key": "socialdb creator listing scandal 2026",
-      "event_subject": "SocialDB listed creators without permission, invented sponsorship rates",
-      "event_type": "other",
-      "event_frame": {
-        "event_key": "socialdb creator listing scandal 2026",
-        "subject": "SocialDB listed creators without permission, invented sponsorship rates",
-        "event_type": "other",
-        "action": "expose",
-        "status": "ongoing",
-        "modality": "unknown",
-        "game": "",
-        "franchise": "",
-        "institution": "SocialDB",
-        "target": "content creators",
-        "platforms": [],
-        "topic": "industry ethics"
-      },
-      "sources": [
-        "Insider Gaming"
-      ],
-      "event_sources": [
-        "Insider Gaming"
-      ],
-      "claims": [
-        "platform listed creators and set rates without consent"
-      ],
-      "importance_score": 52,
-      "coverage_score": 2,
-      "originality_score": 12,
-      "significance_score": 18,
-      "freshness_score": 10,
-      "source_trust_score": 10,
-      "headline": "SocialDB Lists Creators Without Consent, Invents Sponsorship Rates",
-      "summary": "SocialDB publicly listed influencers and public figures with fabricated sponsorship rates, prompting backlash over privacy, consent, and opaque fee structures.",
-      "published_at": "2026-11-07T00:55:02+06:00",
-      "selected_at": "2026-11-06T21:40:39.296697+00:00",
-      "status": "published",
-      "message_id": 955,
-      "published_versions": [
-        {
-          "published_at": "2026-11-06T21:40:39.296697+00:00",
-          "headline": "SocialDB Lists Creators Without Consent, Invents Sponsorship Rates",
-          "claims": [
-            "platform listed creators and set rates without consent"
-          ]
-        }
-      ]
-    },
-    "evt_dcc9fb845737c8": {
-      "event_id": "evt_dcc9fb845737c8",
-      "event_key": "gta6 screenshots car reveal",
-      "event_subject": "12 new GTA 6 screenshots reveal detailed cars",
-      "event_type": "other",
-      "event_frame": {
-        "event_key": "gta6 screenshots car reveal",
-        "subject": "12 new GTA 6 screenshots reveal detailed cars",
-        "event_type": "other",
-        "action": "reveal",
-        "status": "published",
-        "modality": "unknown",
-        "game": "Grand Theft Auto VI",
-        "franchise": "GTA",
-        "institution": "",
-        "target": "players",
-        "platforms": [],
-        "topic": "visuals"
-      },
-      "sources": [
-        "Insider Gaming"
-      ],
-      "event_sources": [
-        "Insider Gaming"
-      ],
-      "claims": [],
-      "importance_score": 46,
-      "coverage_score": 2,
-      "originality_score": 12,
-      "significance_score": 12,
-      "freshness_score": 10,
-      "source_trust_score": 10,
-      "headline": "GTA 6 Screens Reveal Insanely Detailed Cars Ahead of November Release",
-      "summary": "New screenshots show Rockstar Games recreating six vehicles with unprecedented detail, highlighting the central role of car culture in the upcoming open‑world title.",
-      "published_at": "2026-11-07T02:37:17+06:00",
-      "selected_at": "2026-11-06T21:40:44.655833+00:00",
-      "status": "published",
-      "message_id": 956,
-      "published_versions": [
-        {
-          "published_at": "2026-11-06T21:40:44.655833+00:00",
-          "headline": "GTA 6 Screens Reveal Insanely Detailed Cars Ahead of November Release",
-          "claims": []
-        }
-      ]
-    },
-    "evt_97858647ce9188": {
-      "event_id": "evt_97858647ce9188",
-      "event_key": "sagaftra game pitch hiring process 2026",
-      "event_subject": "SAG‑AFTRA introduces new process for hiring union actors in game pitches",
-      "event_type": "other",
-      "event_frame": {
-        "event_key": "sagaftra game pitch hiring process 2026",
-        "subject": "SAG‑AFTRA introduces new process for hiring union actors in game pitches",
-        "event_type": "other",
-        "action": "introduce",
-        "status": "implemented",
-        "modality": "unknown",
-        "game": "",
-        "franchise": "",
-        "institution": "SAG‑AFTRA",
-        "target": "game developers",
-        "platforms": [],
-        "topic": "labor"
-      },
-      "sources": [
-        "Game Developer"
-      ],
-      "event_sources": [
-        "Game Developer"
-      ],
-      "claims": [
-        "union actors can be hired for vertical slices, demos, etc."
-      ],
-      "importance_score": 45,
-      "coverage_score": 2,
-      "originality_score": 12,
-      "significance_score": 11,
-      "freshness_score": 10,
-      "source_trust_score": 10,
-      "headline": "SAG‑AFTRA Unveils New Hiring Process for Union Actors in Game Pitches",
-      "summary": "SAG‑AFTRA launches the Pre‑Funding Pitch Interactive Media Agreement, letting developers hire union talent for vertical slices and demos to boost funding chances.",
-      "published_at": "2026-11-07T01:17:10+06:00",
-      "selected_at": "2026-11-06T21:40:49.470027+00:00",
-      "status": "published",
-      "message_id": 957,
-      "published_versions": [
-        {
-          "published_at": "2026-11-06T21:40:49.470027+00:00",
-          "headline": "SAG‑AFTRA Unveils New Hiring Process for Union Actors in Game Pitches",
-          "claims": [
-            "union actors can be hired for vertical slices, demos, etc."
-          ]
-        }
-      ]
-    },
-    "evt_e5876d1c1a135d": {
-      "event_id": "evt_e5876d1c1a135d",
-      "event_key": "team heretics lec academy closure esports team",
-      "event_subject": "Team Heretics closes its LEC academy LoL team ahead of LES 2027 season",
-      "event_type": "other",
-      "event_frame": {
-        "event_key": "team heretics lec academy closure esports team",
-        "subject": "Team Heretics closes its LEC academy LoL team ahead of LES 2027 season",
-        "event_type": "other",
-        "action": "announce",
-        "status": "announced",
-        "modality": "unknown",
-        "game": "League of Legends",
-        "franchise": "LoL",
-        "institution": "Team Heretics",
-        "target": "esports organization",
-        "platforms": [],
-        "topic": "academy shutdown"
-      },
-      "sources": [
-        "Insider Gaming"
-      ],
-      "event_sources": [
-        "Insider Gaming"
-      ],
-      "claims": [],
-      "importance_score": 43,
-      "coverage_score": 2,
-      "originality_score": 12,
-      "significance_score": 9,
-      "freshness_score": 10,
-      "source_trust_score": 10,
-      "headline": "Team Heretics Shuts Down Los Heretics Academy Ahead of LES 2027",
-      "summary": "European esports org Team Heretics announced the closure of its Tier‑2 League of Legends academy, citing budget constraints and refocusing funds on its main LEC squad.",
-      "published_at": "2026-11-07T01:32:18+06:00",
-      "selected_at": "2026-11-06T21:40:54.674001+00:00",
-      "status": "published",
-      "message_id": 958,
-      "published_versions": [
-        {
-          "published_at": "2026-11-06T21:40:54.674001+00:00",
-          "headline": "Team Heretics Shuts Down Los Heretics Academy Ahead of LES 2027",
-          "claims": []
-        }
-      ]
-    },
-    "evt_0928c834f361e9": {
-      "event_id": "evt_0928c834f361e9",
-      "event_key": "dark outlaw games new project inspired by doom and cod zombies 2026",
-      "event_subject": "Dark Outlaw Games desenvolvia inspirado em DOOM e Call of Duty: Zombies",
-      "event_type": "other",
-      "event_frame": {
-        "event_key": "dark outlaw games new project inspired by doom and cod zombies 2026",
-        "subject": "Dark Outlaw Games desenvolvia inspirado em DOOM e Call of Duty: Zombies",
-        "event_type": "other",
-        "action": "announce",
-        "status": "in development",
-        "modality": "unknown",
-        "game": "",
-        "franchise": "",
-        "institution": "Dark Outlaw Games",
-        "target": "",
-        "platforms": [],
-        "topic": "development"
-      },
-      "sources": [
-        "Insider Gaming"
-      ],
-      "event_sources": [
-        "Insider Gaming"
-      ],
-      "claims": [
-        "new game inspired by DOOM and COD Zombies"
-      ],
-      "importance_score": 42,
-      "coverage_score": 2,
-      "originality_score": 12,
-      "significance_score": 8,
-      "freshness_score": 10,
-      "source_trust_score": 10,
-      "headline": "PlayStation‑Owned Dark Outlaw Games Cancels DOOM‑Inspired Project",
-      "summary": "Dark Outlaw Games halted its DOOM‑style shooter, codenamed Ignite, after PlayStation reshuffled its development priorities earlier this year.",
-      "published_at": "2026-11-07T00:24:16+06:00",
-      "selected_at": "2026-11-06T21:40:59.618290+00:00",
-      "status": "published",
-      "message_id": 959,
-      "published_versions": [
-        {
-          "published_at": "2026-11-06T21:40:59.618290+00:00",
-          "headline": "PlayStation‑Owned Dark Outlaw Games Cancels DOOM‑Inspired Project",
-          "claims": [
-            "new game inspired by DOOM and COD Zombies"
-          ]
-        }
-      ]
-    },
-    "evt_74507c0a41f3cc": {
-      "event_id": "evt_74507c0a41f3cc",
-      "event_key": "xbox pc app update performance improvement",
-      "event_subject": "Updated Xbox PC app promises 60% faster loading and easier access",
-      "event_type": "other",
-      "event_frame": {
-        "event_key": "xbox pc app update performance improvement",
-        "subject": "Updated Xbox PC app promises 60% faster loading and easier access",
-        "event_type": "other",
-        "action": "release",
-        "status": "published",
-        "modality": "unknown",
-        "game": "",
-        "franchise": "Xbox",
-        "institution": "Microsoft",
-        "target": "PC gamers",
-        "platforms": [],
-        "topic": "performance"
-      },
-      "sources": [
-        "Eurogamer"
-      ],
-      "event_sources": [
-        "Eurogamer"
-      ],
-      "claims": [],
-      "importance_score": 40,
-      "coverage_score": 2,
-      "originality_score": 10,
-      "significance_score": 10,
-      "freshness_score": 10,
-      "source_trust_score": 8,
-      "headline": "Xbox PC App Update Cuts Load Times Up to 65%, Promises Faster Access",
-      "summary": "Microsoft’s revamped Xbox PC app now boots 60% faster, opens pages up to 50% quicker and in‑app windows up to 65% faster for Insider testers.",
-      "published_at": "2026-11-07T01:58:20+06:00",
-      "selected_at": "2026-11-06T21:41:06.443007+00:00",
-      "status": "published",
-      "message_id": 960,
-      "published_versions": [
-        {
-          "published_at": "2026-11-06T21:41:06.443007+00:00",
-          "headline": "Xbox PC App Update Cuts Load Times Up to 65%, Promises Faster Access",
-          "claims": []
-        }
-      ]
-    },
-    "evt_245c4a937da0e6": {
-      "event_id": "evt_245c4a937da0e6",
-      "event_key": "gears of war e day season 2 legacy content",
-      "event_subject": "Gears of War: E‑Day brings back legacy maps, modes and skins for Season 2",
-      "event_type": "other",
-      "event_frame": {
-        "event_key": "gears of war e day season 2 legacy content",
-        "subject": "Gears of War: E‑Day brings back legacy maps, modes and skins for Season 2",
-        "event_type": "other",
-        "action": "release",
-        "status": "published",
-        "modality": "unknown",
-        "game": "Gears of War",
-        "franchise": "Gears of War",
-        "institution": "The Coalition",
-        "target": "players",
-        "platforms": [],
-        "topic": "legacy content"
-      },
-      "sources": [
-        "Pure Xbox"
-      ],
-      "event_sources": [
-        "Pure Xbox"
-      ],
-      "claims": [],
-      "importance_score": 39,
-      "coverage_score": 2,
-      "originality_score": 10,
-      "significance_score": 9,
-      "freshness_score": 10,
-      "source_trust_score": 8,
-      "headline": "Gears of War E‑Day Launches Legacy Season with Classic Maps, Modes, Skins",
-      "summary": "The Coalition revives Guardian Versus, adds a new Horde mission, and offers a free General RAAM skin for Xbox’s E‑Day Season 2.",
-      "published_at": "2026-11-07T01:30:00+06:00",
-      "selected_at": "2026-11-06T21:41:11.696702+00:00",
-      "status": "published",
-      "message_id": 961,
-      "published_versions": [
-        {
-          "published_at": "2026-11-06T21:41:11.696702+00:00",
-          "headline": "Gears of War E‑Day Launches Legacy Season with Classic Maps, Modes, Skins",
-          "claims": []
-        }
-      ]
-    },
-    "evt_e3b2dc71b1327b": {
-      "event_id": "evt_e3b2dc71b1327b",
-      "event_key": "bioware ea acquisition petition 2026",
-      "event_subject": "Canadian politician petitions government to help BioWare buy out EA",
-      "event_type": "other",
-      "event_frame": {
-        "event_key": "bioware ea acquisition petition 2026",
-        "subject": "Canadian politician petitions government to help BioWare buy out EA",
-        "event_type": "other",
-        "action": "petition",
-        "status": "ongoing",
-        "modality": "unknown",
-        "game": "",
-        "franchise": "",
-        "institution": "Canadian government",
-        "target": "EA/BioWare",
-        "platforms": [],
-        "topic": "industry ownership"
-      },
-      "sources": [
-        "IGN",
-        "nordic.ign.com",
-        "sea.ign.com"
-      ],
-      "event_sources": [
-        "IGN",
-        "nordic.ign.com",
-        "sea.ign.com"
-      ],
-      "claims": [
-        "government intervention to facilitate BioWare acquisition of EA",
-        "government intervention to facilitate BioWare acquisition of EA",
-        "government intervention to facilitate BioWare acquisition of EA"
-      ],
-      "importance_score": 37,
-      "coverage_score": 2,
-      "originality_score": 10,
-      "significance_score": 6,
-      "freshness_score": 10,
-      "source_trust_score": 9,
-      "headline": "Canadian MP Pushes Government Funding to Rescue BioWare from EA",
-      "summary": "A petition backed by MP Don Davies seeks federal capital to enable BioWare’s staff to buy back the studio and retain its iconic franchises.",
-      "published_at": "2026-11-07T01:26:06+06:00",
-      "selected_at": "2026-11-06T21:41:16.777966+00:00",
-      "status": "published",
-      "message_id": 962,
-      "published_versions": [
-        {
-          "published_at": "2026-11-06T21:41:16.777966+00:00",
-          "headline": "Canadian MP Pushes Government Funding to Rescue BioWare from EA",
-          "claims": [
-            "government intervention to facilitate BioWare acquisition of EA",
-            "government intervention to facilitate BioWare acquisition of EA",
-            "government intervention to facilitate BioWare acquisition of EA"
-          ]
-        }
-      ]
-    },
-    "evt_8b7b0cad478997": {
-      "event_id": "evt_8b7b0cad478997",
-      "event_key": "ratchet clank ranger rumble shutdown mobile game",
-      "event_subject": "Ratchet & Clank: Ranger Rumble mobile game will shut down before worldwide launch",
-      "event_type": "other",
-      "event_frame": {
-        "event_key": "ratchet clank ranger rumble shutdown mobile game",
-        "subject": "Ratchet & Clank: Ranger Rumble mobile game will shut down before worldwide launch",
-        "event_type": "other",
-        "action": "cancel",
-        "status": "announced",
-        "modality": "unknown",
-        "game": "Ratchet & Clank: Ranger Rumble",
-        "franchise": "Ratchet & Clank",
-        "institution": "",
-        "target": "mobile players",
-        "platforms": [],
-        "topic": "service termination"
-      },
-      "sources": [
-        "Siliconera"
-      ],
-      "event_sources": [
-        "Siliconera"
-      ],
-      "claims": [],
-      "importance_score": 33,
-      "coverage_score": 2,
-      "originality_score": 8,
-      "significance_score": 7,
-      "freshness_score": 10,
-      "source_trust_score": 6,
-      "headline": "Ratchet & Clank: Ranger Rumble Mobile Game Shuts Down Before Global Launch",
-      "summary": "The Ratchet & Clank: Ranger Rumble mobile title will be removed from stores on November 21, 2026, with servers closing May 1, 2027.",
-      "published_at": "2026-11-07T02:00:00+06:00",
-      "selected_at": "2026-11-06T21:41:21.723570+00:00",
-      "status": "published",
-      "message_id": 963,
-      "published_versions": [
-        {
-          "published_at": "2026-11-06T21:41:21.723570+00:00",
-          "headline": "Ratchet & Clank: Ranger Rumble Mobile Game Shuts Down Before Global Launch",
-          "claims": []
-        }
-      ]
-    },
     "evt_9b17b9c927d0e8": {
       "event_id": "evt_9b17b9c927d0e8",
       "event_key": "square enix issue nier automata update bug file size",
@@ -15891,6 +15042,156 @@
           "headline": "Fortnite Infinite revamps Battle Royale with win‑streaks and new map",
           "claims": [
             "New rules and features for the Battle Royale mode"
+          ]
+        }
+      ]
+    },
+    "evt_dada3bd6530155": {
+      "event_id": "evt_dada3bd6530155",
+      "event_key": "dreamworks shrek2 remastered announcement",
+      "event_subject": "Shrek 2 Remastered announced after 20 years",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "dreamworks shrek2 remastered announcement",
+        "subject": "Shrek 2 Remastered announced after 20 years",
+        "event_type": "other",
+        "action": "announce",
+        "status": "upcoming",
+        "modality": "unknown",
+        "game": "Shrek 2 Remastered",
+        "franchise": "Shrek",
+        "institution": "DreamWorks Animation",
+        "target": "remastered version",
+        "platforms": [],
+        "topic": "game/film update"
+      },
+      "sources": [
+        "it.ign.com"
+      ],
+      "event_sources": [
+        "it.ign.com"
+      ],
+      "claims": [
+        "A remastered version of Shrek 2 will be released"
+      ],
+      "importance_score": 29,
+      "coverage_score": 2,
+      "originality_score": 5,
+      "significance_score": 9,
+      "freshness_score": 10,
+      "source_trust_score": 3,
+      "headline": "Shrek 2 Remastered announced for PC, launches November 10",
+      "summary": "After a two‑decade hiatus, Shrek 2 Remastered will hit PC on November 10, offering upgraded 4K graphics and new co‑op modes despite limited additions.",
+      "published_at": "2026-12-07T14:01:35+06:00",
+      "selected_at": "2026-12-07T09:33:24.855864+00:00",
+      "status": "published",
+      "message_id": 1207,
+      "published_versions": [
+        {
+          "published_at": "2026-12-07T09:33:24.855864+00:00",
+          "headline": "Shrek 2 Remastered announced for PC, launches November 10",
+          "claims": [
+            "A remastered version of Shrek 2 will be released"
+          ]
+        }
+      ]
+    },
+    "evt_fd265c5b8421bb": {
+      "event_id": "evt_fd265c5b8421bb",
+      "event_key": "nintendo fireemblem fortunesweave expansion announcement",
+      "event_subject": "Fire Emblem: Fortune’s Weave to receive new expansion next week",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "nintendo fireemblem fortunesweave expansion announcement",
+        "subject": "Fire Emblem: Fortune’s Weave to receive new expansion next week",
+        "event_type": "other",
+        "action": "announce",
+        "status": "upcoming",
+        "modality": "unknown",
+        "game": "Fire Emblem: Fortune’s Weave",
+        "franchise": "Fire Emblem",
+        "institution": "Nintendo",
+        "target": "expansion pack",
+        "platforms": [],
+        "topic": "game update"
+      },
+      "sources": [
+        "pl.ign.com"
+      ],
+      "event_sources": [
+        "pl.ign.com"
+      ],
+      "claims": [
+        "An expansion will launch within the next week"
+      ],
+      "importance_score": 27,
+      "coverage_score": 2,
+      "originality_score": 5,
+      "significance_score": 7,
+      "freshness_score": 10,
+      "source_trust_score": 3,
+      "headline": "Fire Emblem: Fortune's Weave Gets Expansion Pass Wave 2 Next Week",
+      "summary": "Nintendo announced the second expansion pass for Fire Emblem: Fortune's Weave, releasing on 16 December 2026 with new divine allies and costume sets.",
+      "published_at": "2026-12-07T14:41:47+06:00",
+      "selected_at": "2026-12-07T09:33:29.927979+00:00",
+      "status": "published",
+      "message_id": 1208,
+      "published_versions": [
+        {
+          "published_at": "2026-12-07T09:33:29.927979+00:00",
+          "headline": "Fire Emblem: Fortune's Weave Gets Expansion Pass Wave 2 Next Week",
+          "claims": [
+            "An expansion will launch within the next week"
+          ]
+        }
+      ]
+    },
+    "evt_3cb018a830960d": {
+      "event_id": "evt_3cb018a830960d",
+      "event_key": "capcom residentevilveronica gameawards2026 appearance",
+      "event_subject": "Resident Evil Veronica to appear at The Game Awards 2026",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "capcom residentevilveronica gameawards2026 appearance",
+        "subject": "Resident Evil Veronica to appear at The Game Awards 2026",
+        "event_type": "other",
+        "action": "appear",
+        "status": "upcoming",
+        "modality": "unknown",
+        "game": "Resident Evil Veronica",
+        "franchise": "Resident Evil",
+        "institution": "Capcom",
+        "target": "The Game Awards 2026",
+        "platforms": [],
+        "topic": "industry event"
+      },
+      "sources": [
+        "it.ign.com"
+      ],
+      "event_sources": [
+        "it.ign.com"
+      ],
+      "claims": [
+        "The title will be showcased at the awards ceremony"
+      ],
+      "importance_score": 26,
+      "coverage_score": 2,
+      "originality_score": 5,
+      "significance_score": 6,
+      "freshness_score": 10,
+      "source_trust_score": 3,
+      "headline": "Resident Evil Veronica Returns to Spotlight at The Game Awards 2026",
+      "summary": "Capcom confirms a new reveal for Resident Evil Veronica at The Game Awards 2026, promising fresh gameplay footage and possible DLC news.",
+      "published_at": "2026-12-07T14:31:24+06:00",
+      "selected_at": "2026-12-07T09:33:34.920419+00:00",
+      "status": "published",
+      "message_id": 1209,
+      "published_versions": [
+        {
+          "published_at": "2026-12-07T09:33:34.920419+00:00",
+          "headline": "Resident Evil Veronica Returns to Spotlight at The Game Awards 2026",
+          "claims": [
+            "The title will be showcased at the awards ceremony"
           ]
         }
       ]
@@ -263485,12 +262786,583 @@
         "total": 32
       },
       "last_seen": "2026-12-06T23:44:08.903678+06:00"
+    },
+    "evt_dada3bd6530155": {
+      "event_id": "evt_dada3bd6530155",
+      "event_key": "dreamworks shrek2 remastered announcement",
+      "event_subject": "Shrek 2 Remastered announced after 20 years",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "dreamworks shrek2 remastered announcement",
+        "subject": "Shrek 2 Remastered announced after 20 years",
+        "event_type": "other",
+        "action": "announce",
+        "status": "upcoming",
+        "modality": "unknown",
+        "game": "Shrek 2 Remastered",
+        "franchise": "Shrek",
+        "institution": "DreamWorks Animation",
+        "target": "remastered version",
+        "platforms": [],
+        "topic": "game/film update"
+      },
+      "modality": "unknown",
+      "topic": "game/film update",
+      "institution": "DreamWorks Animation",
+      "sources": [
+        "it.ign.com"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "A remastered version of Shrek 2 will be released"
+      ],
+      "importance_score": 29,
+      "score_breakdown": {
+        "significance": 9,
+        "coverage": 2,
+        "originality": 5,
+        "freshness": 10,
+        "source_trust": 3,
+        "total": 29
+      },
+      "last_seen": "2026-12-07T15:31:21.594204+06:00"
+    },
+    "evt_a559774bfcc606": {
+      "event_id": "evt_a559774bfcc606",
+      "event_key": "sony epicspiderman beyondspiderverse trailer release",
+      "event_subject": "Trailer for Epic Spider‑Man: Beyond the Spider‑Verse teases Miles Morales & Prowler team‑up",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "sony epicspiderman beyondspiderverse trailer release",
+        "subject": "Trailer for Epic Spider‑Man: Beyond the Spider‑Verse teases Miles Morales & Prowler team‑up",
+        "event_type": "other",
+        "action": "release",
+        "status": "released",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "Spider‑Man",
+        "institution": "Sony Pictures Animation",
+        "target": "film trailer",
+        "platforms": [],
+        "topic": "film promotion"
+      },
+      "modality": "unknown",
+      "topic": "film promotion",
+      "institution": "Sony Pictures Animation",
+      "sources": [
+        "GamesRadar+"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "The trailer shows a team‑up and emotional storyline"
+      ],
+      "importance_score": 34,
+      "score_breakdown": {
+        "significance": 8,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 34
+      },
+      "last_seen": "2026-12-07T15:31:21.594226+06:00"
+    },
+    "evt_c237280c9379a3": {
+      "event_id": "evt_c237280c9379a3",
+      "event_key": "marvel avengersdoomsday unreleased videos leak",
+      "event_subject": "Unreleased videos of Avengers: Doomsday appear online",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "marvel avengersdoomsday unreleased videos leak",
+        "subject": "Unreleased videos of Avengers: Doomsday appear online",
+        "event_type": "other",
+        "action": "leak",
+        "status": "reported",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "Avengers",
+        "institution": "Marvel Studios",
+        "target": "unseen video footage",
+        "platforms": [],
+        "topic": "leak"
+      },
+      "modality": "unknown",
+      "topic": "leak",
+      "institution": "Marvel Studios",
+      "sources": [
+        "es.ign.com"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "New footage of the Avengers: Doomsday project has surfaced"
+      ],
+      "importance_score": 28,
+      "score_breakdown": {
+        "significance": 8,
+        "coverage": 2,
+        "originality": 5,
+        "freshness": 10,
+        "source_trust": 3,
+        "total": 28
+      },
+      "last_seen": "2026-12-07T15:31:21.594232+06:00"
+    },
+    "evt_fd265c5b8421bb": {
+      "event_id": "evt_fd265c5b8421bb",
+      "event_key": "nintendo fireemblem fortunesweave expansion announcement",
+      "event_subject": "Fire Emblem: Fortune’s Weave to receive new expansion next week",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "nintendo fireemblem fortunesweave expansion announcement",
+        "subject": "Fire Emblem: Fortune’s Weave to receive new expansion next week",
+        "event_type": "other",
+        "action": "announce",
+        "status": "upcoming",
+        "modality": "unknown",
+        "game": "Fire Emblem: Fortune’s Weave",
+        "franchise": "Fire Emblem",
+        "institution": "Nintendo",
+        "target": "expansion pack",
+        "platforms": [],
+        "topic": "game update"
+      },
+      "modality": "unknown",
+      "topic": "game update",
+      "institution": "Nintendo",
+      "sources": [
+        "pl.ign.com"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "An expansion will launch within the next week"
+      ],
+      "importance_score": 27,
+      "score_breakdown": {
+        "significance": 7,
+        "coverage": 2,
+        "originality": 5,
+        "freshness": 10,
+        "source_trust": 3,
+        "total": 27
+      },
+      "last_seen": "2026-12-07T15:31:21.594237+06:00"
+    },
+    "evt_9e409e6c5991bb": {
+      "event_id": "evt_9e409e6c5991bb",
+      "event_key": "amazon voughtrising release date trailer",
+      "event_subject": "Vought Rising reveals release date and launches first trailer",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "amazon voughtrising release date trailer",
+        "subject": "Vought Rising reveals release date and launches first trailer",
+        "event_type": "other",
+        "action": "reveal",
+        "status": "announced",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "Vought Rising",
+        "institution": "Amazon Studios",
+        "target": "release date and trailer",
+        "platforms": [],
+        "topic": "film promotion"
+      },
+      "modality": "unknown",
+      "topic": "film promotion",
+      "institution": "Amazon Studios",
+      "sources": [
+        "es.ign.com"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "The first trailer and release date have been made public"
+      ],
+      "importance_score": 27,
+      "score_breakdown": {
+        "significance": 7,
+        "coverage": 2,
+        "originality": 5,
+        "freshness": 10,
+        "source_trust": 3,
+        "total": 27
+      },
+      "last_seen": "2026-12-07T15:31:21.594241+06:00"
+    },
+    "evt_3cb018a830960d": {
+      "event_id": "evt_3cb018a830960d",
+      "event_key": "capcom residentevilveronica gameawards2026 appearance",
+      "event_subject": "Resident Evil Veronica to appear at The Game Awards 2026",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "capcom residentevilveronica gameawards2026 appearance",
+        "subject": "Resident Evil Veronica to appear at The Game Awards 2026",
+        "event_type": "other",
+        "action": "appear",
+        "status": "upcoming",
+        "modality": "unknown",
+        "game": "Resident Evil Veronica",
+        "franchise": "Resident Evil",
+        "institution": "Capcom",
+        "target": "The Game Awards 2026",
+        "platforms": [],
+        "topic": "industry event"
+      },
+      "modality": "unknown",
+      "topic": "industry event",
+      "institution": "Capcom",
+      "sources": [
+        "it.ign.com"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "The title will be showcased at the awards ceremony"
+      ],
+      "importance_score": 26,
+      "score_breakdown": {
+        "significance": 6,
+        "coverage": 2,
+        "originality": 5,
+        "freshness": 10,
+        "source_trust": 3,
+        "total": 26
+      },
+      "last_seen": "2026-12-07T15:31:21.594245+06:00"
+    },
+    "evt_a4a461f1babc6b": {
+      "event_id": "evt_a4a461f1babc6b",
+      "event_key": "rockstar gta6 modders discover snow modding",
+      "event_subject": "Modders discover snow weather capability in GTA 6",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "rockstar gta6 modders discover snow modding",
+        "subject": "Modders discover snow weather capability in GTA 6",
+        "event_type": "other",
+        "action": "discover",
+        "status": "reported",
+        "modality": "unknown",
+        "game": "Grand Theft Auto VI",
+        "franchise": "Grand Theft Auto",
+        "institution": "Rockstar Games",
+        "target": "snow weather effect",
+        "platforms": [],
+        "topic": "technical capability"
+      },
+      "modality": "unknown",
+      "topic": "technical capability",
+      "institution": "Rockstar Games",
+      "sources": [
+        "Eurogamer"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "The game engine can render snow despite the setting"
+      ],
+      "importance_score": 35,
+      "score_breakdown": {
+        "significance": 5,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 35
+      },
+      "last_seen": "2026-12-07T15:31:21.594250+06:00"
+    },
+    "evt_d40ca759917c10": {
+      "event_id": "evt_d40ca759917c10",
+      "event_key": "marvel wolverine update permdeathex mode addition",
+      "event_subject": "Marvel's Wolverine receives permadeath mode, new costume and challenges",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "marvel wolverine update permdeathex mode addition",
+        "subject": "Marvel's Wolverine receives permadeath mode, new costume and challenges",
+        "event_type": "other",
+        "action": "add",
+        "status": "released",
+        "modality": "unknown",
+        "game": "Marvel's Wolverine",
+        "franchise": "Marvel",
+        "institution": "Marvel Games",
+        "target": "permadeath mode, costume, challenges",
+        "platforms": [],
+        "topic": "game update"
+      },
+      "modality": "unknown",
+      "topic": "game update",
+      "institution": "Marvel Games",
+      "sources": [
+        "it.ign.com"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "The update introduces permanent‑death gameplay and new cosmetics"
+      ],
+      "importance_score": 25,
+      "score_breakdown": {
+        "significance": 5,
+        "coverage": 2,
+        "originality": 5,
+        "freshness": 10,
+        "source_trust": 3,
+        "total": 25
+      },
+      "last_seen": "2026-12-07T15:31:21.594256+06:00"
+    },
+    "evt_a7489f7298f3e9": {
+      "event_id": "evt_a7489f7298f3e9",
+      "event_key": "microsoft halo marcuslehto methodicalgames collaboration statement",
+      "event_subject": "Halo co‑creator Marcus Lehto open to assisting Methodical Games on next Halo title",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "microsoft halo marcuslehto methodicalgames collaboration statement",
+        "subject": "Halo co‑creator Marcus Lehto open to assisting Methodical Games on next Halo title",
+        "event_type": "other",
+        "action": "express willingness",
+        "status": "reported",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "Halo",
+        "institution": "Microsoft",
+        "target": "next Halo installment",
+        "platforms": [],
+        "topic": "industry news"
+      },
+      "modality": "unknown",
+      "topic": "industry news",
+      "institution": "Microsoft",
+      "sources": [
+        "fr.ign.com"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Lehto may help Methodical Games with development"
+      ],
+      "importance_score": 24,
+      "score_breakdown": {
+        "significance": 4,
+        "coverage": 2,
+        "originality": 5,
+        "freshness": 10,
+        "source_trust": 3,
+        "total": 24
+      },
+      "last_seen": "2026-12-07T15:31:21.594260+06:00"
+    },
+    "evt_4aa320e7eaf652": {
+      "event_id": "evt_4aa320e7eaf652",
+      "event_key": "wow forever new pirate raid trailer",
+      "event_subject": "WoW Forever unveils a new pirate raid with trailer",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "wow forever new pirate raid trailer",
+        "subject": "WoW Forever unveils a new pirate raid with trailer",
+        "event_type": "other",
+        "action": "reveal",
+        "status": "announced",
+        "modality": "unknown",
+        "game": "World of Warcraft (private server)",
+        "franchise": "World of Warcraft",
+        "institution": "WoW Forever",
+        "target": "pirate raid",
+        "platforms": [],
+        "topic": "game content"
+      },
+      "modality": "unknown",
+      "topic": "game content",
+      "institution": "WoW Forever",
+      "sources": [
+        "es.ign.com"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "A new raid is being added to the private server"
+      ],
+      "importance_score": 24,
+      "score_breakdown": {
+        "significance": 4,
+        "coverage": 2,
+        "originality": 5,
+        "freshness": 10,
+        "source_trust": 3,
+        "total": 24
+      },
+      "last_seen": "2026-12-07T15:31:21.594265+06:00"
+    },
+    "evt_c5ea3fb3f3403f": {
+      "event_id": "evt_c5ea3fb3f3403f",
+      "event_key": "bethesda theelderscrolls6 sentinel fan invite preview",
+      "event_subject": "Bethesda invites a terminally‑ill fan to early play The Elder Scrolls VI: Sentinel",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "bethesda theelderscrolls6 sentinel fan invite preview",
+        "subject": "Bethesda invites a terminally‑ill fan to early play The Elder Scrolls VI: Sentinel",
+        "event_type": "other",
+        "action": "invite",
+        "status": "reported",
+        "modality": "unknown",
+        "game": "The Elder Scrolls VI: Sentinel",
+        "franchise": "The Elder Scrolls",
+        "institution": "Bethesda Softworks",
+        "target": "fan preview session",
+        "platforms": [],
+        "topic": "human interest"
+      },
+      "modality": "unknown",
+      "topic": "human interest",
+      "institution": "Bethesda Softworks",
+      "sources": [
+        "fr.ign.com"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "A fan will get early access before launch"
+      ],
+      "importance_score": 23,
+      "score_breakdown": {
+        "significance": 3,
+        "coverage": 2,
+        "originality": 5,
+        "freshness": 10,
+        "source_trust": 3,
+        "total": 23
+      },
+      "last_seen": "2026-12-07T15:31:21.594269+06:00"
+    },
+    "evt_fb429add7539b1": {
+      "event_id": "evt_fb429add7539b1",
+      "event_key": "rockstar gta6 overheating impact rumor",
+      "event_subject": "Rumor that GTA 6 causes overheating leading a repair shop to stop taking clients until 2027",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "rockstar gta6 overheating impact rumor",
+        "subject": "Rumor that GTA 6 causes overheating leading a repair shop to stop taking clients until 2027",
+        "event_type": "other",
+        "action": "report",
+        "status": "rumor",
+        "modality": "unknown",
+        "game": "Grand Theft Auto VI",
+        "franchise": "Grand Theft Auto",
+        "institution": "Rockstar Games",
+        "target": "hardware overheating",
+        "platforms": [],
+        "topic": "health/technical impact"
+      },
+      "modality": "unknown",
+      "topic": "health/technical impact",
+      "institution": "Rockstar Games",
+      "sources": [
+        "br.ign.com"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Playing GTA 6 allegedly causes severe overheating"
+      ],
+      "importance_score": 23,
+      "score_breakdown": {
+        "significance": 3,
+        "coverage": 2,
+        "originality": 5,
+        "freshness": 10,
+        "source_trust": 3,
+        "total": 23
+      },
+      "last_seen": "2026-12-07T15:31:21.594275+06:00"
+    },
+    "evt_f2fc750cc4fd46": {
+      "event_id": "evt_f2fc750cc4fd46",
+      "event_key": "netflix series weekly release",
+      "event_subject": "Three new Netflix series released for the week of Dec 7‑11",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "netflix series weekly release",
+        "subject": "Three new Netflix series released for the week of Dec 7‑11",
+        "event_type": "other",
+        "action": "release",
+        "status": "released",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Netflix",
+        "target": "series lineup",
+        "platforms": [],
+        "topic": "entertainment"
+      },
+      "modality": "unknown",
+      "topic": "entertainment",
+      "institution": "Netflix",
+      "sources": [
+        "Polygon"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Three series are now streaming on Netflix"
+      ],
+      "importance_score": 30,
+      "score_breakdown": {
+        "significance": 0,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 30
+      },
+      "last_seen": "2026-12-07T15:31:21.594279+06:00"
+    },
+    "evt_4560131ac48d18": {
+      "event_id": "evt_4560131ac48d18",
+      "event_key": "dcu davidcorenswet superman future interview",
+      "event_subject": "David Corenswet discusses his future as Superman in the DC Cinematic Universe",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "dcu davidcorenswet superman future interview",
+        "subject": "David Corenswet discusses his future as Superman in the DC Cinematic Universe",
+        "event_type": "other",
+        "action": "discuss",
+        "status": "reported",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "DC",
+        "institution": "Warner Bros.",
+        "target": "Superman role",
+        "platforms": [],
+        "topic": "casting"
+      },
+      "modality": "unknown",
+      "topic": "casting",
+      "institution": "Warner Bros.",
+      "sources": [
+        "es.ign.com"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "Corenswet shares details about upcoming Superman projects"
+      ],
+      "importance_score": 20,
+      "score_breakdown": {
+        "significance": 0,
+        "coverage": 2,
+        "originality": 5,
+        "freshness": 10,
+        "source_trust": 3,
+        "total": 20
+      },
+      "last_seen": "2026-12-07T15:31:21.594283+06:00"
     }
   },
   "posted_event_ids": [
-    "evt_a0b5393f5d4ebb",
-    "evt_05f64cbf128a17",
-    "evt_eaa110de38e2d1",
     "evt_fb354fd0898844",
     "evt_33d66b100be48f",
     "evt_8ed1391a3f1499",
@@ -263987,14 +263859,12 @@
     "evt_a5988075cb0828",
     "evt_d3c1ac654276ef",
     "evt_30d33854bc8234",
-    "evt_a7fdeda03eea5e"
+    "evt_a7fdeda03eea5e",
+    "evt_dada3bd6530155",
+    "evt_fd265c5b8421bb",
+    "evt_3cb018a830960d"
   ],
   "recent_titles": [
-    "xbox project helix targets 2028 release with 1 200 1 800 price tag",
-    "magic the gathering star trek introduces battlefront and seek out mechanics",
-    "helldivers 2 switches to easy anti cheat threatening existing mods",
-    "id xbox showcase unveils remasters new indies and surprise titles",
-    "ocarina of time remake swells to 27 gb on switch 2",
     "gta 5 and red dead redemption 2 removed from playstation plus catalog",
     "xbox adds eight indie gems to game pass at october showcase",
     "fallout 4 fever dreams surprise release revives wasteland adventure",
@@ -264394,10 +264264,13 @@
     "power rangers battle for the grid delisted servers shutting down end of december",
     "subnautica 2 s tar delta update introduces deadly leviathans and new frog mech",
     "nightdive leverages system shock 2 tech for thief remaster success",
-    "fortnite infinite revamps battle royale with win streaks and new map"
+    "fortnite infinite revamps battle royale with win streaks and new map",
+    "shrek 2 remastered announced for pc launches november 10",
+    "fire emblem fortune s weave gets expansion pass wave 2 next week",
+    "resident evil veronica returns to spotlight at the game awards 2026"
   ],
   "category_coverage": {
-    "Game Updates": "2026-12-06T23:59:51.177603+06:00",
+    "Game Updates": "2026-12-07T15:33:34.920439+06:00",
     "Major Releases": "2026-12-04T19:53:34.847778+06:00",
     "Steam": "2026-11-10T23:08:27.321312+06:00",
     "Xbox": "2026-10-20T21:50:12.177319+06:00",
