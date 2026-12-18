@@ -25,6 +25,7 @@ Short-window discovery, event grouping and representative coverage selection for
 | :---: |
 | <img src=".github/assets/screenshot-phone.png" alt="Gaming Newsroom phone screenshot" width="300" /> |
 
+
 </div>
 
 ## Core method
@@ -144,12 +145,11 @@ The fallback card never adds a `Gaming News` title or any other extra channel-na
 
 ## Tech stack
 
-| Layer | Technology |
-| --- | --- |
-| Runtime | GitHub Actions |
-| Language | Python |
-| Publishing | Telegram Bot API |
-| Editorial AI | Cerebras |
+- **Runtime** — GitHub Actions
+- **Language** — Python
+- **Publishing** — Telegram Bot API
+- **Editorial AI** — Cerebras
+
 
 ## Author
 
@@ -159,14 +159,13 @@ The fallback card never adds a `Gaming News` title or any other extra channel-na
 
 ## Features
 
-| Feature | What it does |
-| --- | --- |
-| Discovery | Finds fresh gaming newsroom stories from trusted sources |
-| Editorial ranking | Scores and selects only high-value items |
-| Verification | Checks facts and sources before publishing |
-| Image cards | Clean photo cards with source branding |
-| Scheduling | Runs automatically on GitHub Actions |
-| Deduplication | Never repeats the same story |
+- **Discovery** — Finds fresh gaming newsroom stories from trusted sources
+- **Editorial ranking** — Scores and selects only high-value items
+- **Verification** — Checks facts and sources before publishing
+- **Image cards** — Clean photo cards with source branding
+- **Scheduling** — Runs automatically on GitHub Actions
+- **Deduplication** — Never repeats the same story
+
 
 ## How it works
 
