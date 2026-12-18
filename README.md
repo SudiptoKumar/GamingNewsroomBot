@@ -1,6 +1,31 @@
-# Gaming News Bot
+<div align="center">
 
-A single-provider Telegram gaming news bot built around short-window discovery, event grouping, representative coverage selection, and editorial publishing.
+<img src=".github/assets/logo.jpg" alt="Gaming Newsroom logo" width="112" height="112" />
+
+# Gaming Newsroom
+
+**Automated gaming news for Telegram.**
+
+Short-window discovery, event grouping and representative coverage selection for gaming stories.
+
+[![Live](https://img.shields.io/badge/Live-@GamingNewsroom-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://t.me/GamingNewsroom)
+[![Telegram%20Newsroom](https://img.shields.io/badge/Telegram%20Newsroom-111111?style=for-the-badge)](#tech-stack)
+
+**[Open Gaming Newsroom](https://t.me/GamingNewsroom)**
+
+</div>
+
+## Screenshots
+
+<div align="center">
+
+<img src=".github/assets/screenshot-desktop.png" alt="Gaming Newsroom desktop screenshot" width="820" />
+
+| Phone |
+| :---: |
+| <img src=".github/assets/screenshot-phone.png" alt="Gaming Newsroom phone screenshot" width="300" /> |
+
+</div>
 
 ## Core method
 
@@ -111,3 +136,56 @@ When the article image is unavailable, the bot attempts to discover the publicat
 When no usable publisher logo can be found, the publication name is displayed prominently in bold at the center, with `@GamingNewsroom` below/right as the channel username.
 
 The fallback card never adds a `Gaming News` title or any other extra channel-name banner.
+
+## Privacy and safety
+
+- Bot tokens and API keys live in GitHub Actions secrets, never in the repository.
+- Only public channel posts are published; no reader data is collected.
+
+## Tech stack
+
+| Layer | Technology |
+| --- | --- |
+| Runtime | GitHub Actions |
+| Language | Python |
+| Publishing | Telegram Bot API |
+| Editorial AI | Cerebras |
+
+## Author
+
+**Sudipto Kumar (Karn)**
+
+[Portfolio](https://sudiptokumar.vercel.app) · [GitHub](https://github.com/SudiptoKumar) · [LinkedIn](https://www.linkedin.com/in/sudipto-kumar) · [Support](https://buymeacoffee.com/sudiptokumar)
+
+## Features
+
+| Feature | What it does |
+| --- | --- |
+| Discovery | Finds fresh gaming newsroom stories from trusted sources |
+| Editorial ranking | Scores and selects only high-value items |
+| Verification | Checks facts and sources before publishing |
+| Image cards | Clean photo cards with source branding |
+| Scheduling | Runs automatically on GitHub Actions |
+| Deduplication | Never repeats the same story |
+
+## How it works
+
+1. **Discover** — collect candidate stories from trusted sources.
+2. **Rank** — score relevance, freshness and materiality.
+3. **Verify** — check the facts against the source.
+4. **Publish** — post the selected stories to Telegram with image cards.
+
+## Setup
+
+Add the required secrets in GitHub Actions settings (bot token, channel and
+API keys named in the workflow file), then enable the workflow. Never commit
+secret values to the repository.
+
+## Project structure
+
+```text
+.github/workflows/   Scheduled publishing workflow
+*.py                 Discovery, ranking and publishing code
+README.md            This file
+```
+
