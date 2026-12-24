@@ -4,367 +4,141 @@
     "https://feeds.ign.com/ign/all": {
       "etag": "W/\"1ad8b-wKcMBy79lavp7jH9kuBNBGj9hwk\"",
       "last_modified": null,
-      "last_checked": "2026-12-24T13:02:31.682893+06:00",
-      "fail_count": 37,
+      "last_checked": "2026-12-24T21:26:24.020324+06:00",
+      "fail_count": 38,
       "alerted": true
     },
     "https://www.gamespot.com/feeds/mashup/": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-24T13:02:31.755362+06:00",
+      "last_checked": "2026-12-24T21:26:24.189519+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "\"6b2cc310-ad1\"",
-      "last_modified": "Thu, 24 Dec 2026 07:00:32 GMT",
-      "last_checked": "2026-12-24T13:02:32.143989+06:00",
+      "etag": "\"6b2d396c-a99\"",
+      "last_modified": "Thu, 24 Dec 2026 15:25:32 GMT",
+      "last_checked": "2026-12-24T21:26:24.586368+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.eurogamer.net/?format=rss": {
       "etag": null,
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT",
-      "last_checked": "2026-12-24T13:02:32.178821+06:00",
-      "fail_count": 4,
+      "last_checked": "2026-12-24T21:26:24.797685+06:00",
+      "fail_count": 5,
       "alerted": true
     },
     "https://www.gematsu.com/feed": {
-      "etag": "W/\"63709e656a581088da5f20ea0ee23adf\"",
-      "last_modified": "Thu, 24 Dec 2026 06:40:49 GMT",
-      "last_checked": "2026-12-24T13:02:32.404333+06:00",
+      "etag": "W/\"0813d3c08ab0647aa98218569d7c19ab\"",
+      "last_modified": "Thu, 24 Dec 2026 14:04:01 GMT",
+      "last_checked": "2026-12-24T21:26:25.018988+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.pcgamer.com/feeds.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-24T13:02:32.480398+06:00",
+      "last_checked": "2026-12-24T21:26:25.199592+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.polygon.com/rss/index.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-24T13:02:33.272708+06:00",
+      "last_checked": "2026-12-24T21:26:25.753589+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://kotaku.com/rss": {
-      "etag": "W/\"7e3360718fa3bb7096b224ddc693f92c\"",
-      "last_modified": "Thu, 24 Dec 2026 01:07:11 GMT",
-      "last_checked": "2026-12-24T13:02:33.494172+06:00",
+      "etag": "W/\"4ca43baa8bec00a75fb837b4da3cf99c\"",
+      "last_modified": "Thu, 24 Dec 2026 11:30:42 GMT",
+      "last_checked": "2026-12-24T21:26:25.975199+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gamesradar.com/feeds.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-24T13:02:33.553910+06:00",
+      "last_checked": "2026-12-24T21:26:26.148320+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "http://feeds.feedburner.com/RockPaperShotgun": {
       "etag": null,
-      "last_modified": "Wed, 23 Dec 2026 18:16:47 GMT",
-      "last_checked": "2026-12-24T13:02:33.820905+06:00",
+      "last_modified": "Thu, 24 Dec 2026 12:59:24 GMT",
+      "last_checked": "2026-12-24T21:26:26.535925+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gamedeveloper.com/rss.xml": {
       "etag": null,
-      "last_modified": "Thu, 24 Dec 2026 07:02:34 GMT",
-      "last_checked": "2026-12-24T13:02:34.404628+06:00",
+      "last_modified": "Thu, 24 Dec 2026 15:26:28 GMT",
+      "last_checked": "2026-12-24T21:26:28.128488+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"aaa3da361565bfabb0a9bad1028922f4\"",
-      "last_modified": "Wed, 23 Dec 2026 20:00:00 GMT",
-      "last_checked": "2026-12-24T13:02:34.473928+06:00",
+      "etag": "W/\"fa34f31fa03ac5426a0ecf28f06e13f4\"",
+      "last_modified": "Thu, 24 Dec 2026 15:10:31 GMT",
+      "last_checked": "2026-12-24T21:26:28.566555+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.nintendolife.com/feeds/latest": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-24T13:02:34.878277+06:00",
+      "last_checked": "2026-12-24T21:26:28.888454+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.pushsquare.com/feeds/latest": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-24T13:02:35.257758+06:00",
+      "last_checked": "2026-12-24T21:26:29.337809+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.purexbox.com/feeds/latest": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-24T13:02:35.613147+06:00",
+      "last_checked": "2026-12-24T21:26:29.667160+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.shacknews.com/feed": {
-      "last_checked": "2026-12-24T13:02:35.876532+06:00",
-      "fail_count": 251,
+      "last_checked": "2026-12-24T21:26:29.909943+06:00",
+      "fail_count": 252,
       "alerted": true
     },
     "https://www.siliconera.com/feed/": {
-      "etag": "W/\"4820c6cad5a4dd52124940e48682ab8d\"",
-      "last_modified": "Wed, 23 Dec 2026 23:00:33 GMT",
-      "last_checked": "2026-12-24T13:02:35.941519+06:00",
+      "etag": "W/\"bebb465bd95cf5cfd381547b486ced4f\"",
+      "last_modified": "Thu, 24 Dec 2026 15:00:27 GMT",
+      "last_checked": "2026-12-24T21:26:30.003483+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.vg247.com/feed": {
       "etag": null,
       "last_modified": "Tue, 02 Jun 2026 08:41:21 GMT",
-      "last_checked": "2026-12-24T13:02:36.010145+06:00",
+      "last_checked": "2026-12-24T21:26:30.202603+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://techraptor.net/gaming/rss.xml": {
-      "last_checked": "2026-12-24T13:02:36.186545+06:00",
-      "fail_count": 251,
+      "last_checked": "2026-12-24T21:26:30.329267+06:00",
+      "fail_count": 252,
       "alerted": true
     },
     "https://www.escapistmagazine.com/v2/feed/": {
-      "etag": "W/\"ca4db98329ccee045d260b1b5dc0f35c\"",
-      "last_modified": "Thu, 24 Dec 2026 06:13:04 GMT",
-      "last_checked": "2026-12-24T13:02:36.261139+06:00",
+      "etag": "W/\"7d379741aad01c429554b223e8289427\"",
+      "last_modified": "Thu, 24 Dec 2026 08:21:28 GMT",
+      "last_checked": "2026-12-24T21:26:30.561353+06:00",
       "fail_count": 0,
       "alerted": false
     }
   },
   "queue": {
-    "gamespot.com/articles/control-resonant-raises-the-bar-on-open-worlds-going-underground": {
-      "title": "Control Resonant Raises The Bar On Open Worlds Going Underground",
-      "url": "https://www.gamespot.com/articles/control-resonant-raises-the-bar-on-open-worlds-going-underground/",
-      "canonical": "gamespot.com/articles/control-resonant-raises-the-bar-on-open-worlds-going-underground",
-      "published_dt": "2026-12-20T17:00:00+06:00",
-      "published_date": "2026-12-20T17:00:00+06:00",
-      "source": "GameSpot",
-      "region": "Gaming",
-      "excerpt": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Spoilers for Control Resonant, Elden Ring, The Legend of Zelda: Tears of the Kingdom , and The Elder Scrolls V: Skyrim, of all things. There was one time that Elden Ring truly blew my mind. I was cruising around in the woods, fighting random soldiers and avoiding giant rune bears, when I happened across an elevator in the middle of the forest. It seemed to just appear there, reasonless, like that creepypasta story about the stairs to nowhere in American national parks. Baffled, I stepped in to see where it would lead. The elevator descended. And descended. And descended. It dropped for what seemed like an impossibly long time. Then, finally, the rock walls gave way to a vast, lush cavern stretching out into the distance. It had green fields speckled with trees and a shallow river coursing through it, with stone ruins fighting the eons to stay standing and a ceiling so high it took on the purple hue of a night sky dappled with twinkling stars. This was Siofra River, and discovering it, enormous and slumbering beneath the forests of Limgrave, was breathtaking. Discovering and exploring Siofra River is a top-tier gaming moment for me--but Control Resonant's Underpass surpassed it. The creators of open-world games seem to have a fascination with hidden subterranean locales designed for shock and awe. The Legend of Zelda: Tears of the Kingdom completely rewrote what players knew of its take on the kingdom of Hyrule--one they'd grown familiar with over dozens of hours in Breath of the Wild--with the revelation of the Depths, a network of enormous, pitch-black caves you discover by literally falling into them. The Depths span the entire kingdom, with an incredible amount of space to explore, and like Siofra, they hide the remnants and ruins of an ancient civilization. Even going as far back as The Elder Scrolls V: Skyrim, there are enormou",
-      "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Control-Resonant-4_d3a2c4.jpg?w=300",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-20T17:40:23.862935+06:00",
-      "last_seen": "2026-12-20T17:40:23.862943+06:00"
-    },
-    "pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight": {
-      "title": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'",
-      "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
-      "canonical": "pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight",
-      "published_dt": "2026-12-20T17:09:28+06:00",
-      "published_date": "2026-12-20T17:09:28+06:00",
-      "source": "PC Gamer",
-      "region": "Gaming",
-      "excerpt": "Stratagem bouncing and hellpod steering will be fixed in February next year.",
-      "image": "https://cdn.mos.cms.futurecdn.net/Ezff6eq7GdhApmB5Dax2Zi-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-20T17:40:24.814684+06:00",
-      "last_seen": "2026-12-20T17:40:24.814689+06:00",
-      "posted_at": "2026-12-20T17:46:55.116451+06:00"
-    },
-    "polygon.com/double-impact-jean-claude-van-damme-streaming-free-december-2026": {
-      "title": "35 Years Later, Jean-Claude Van Damme’s Wildest Double Act Is Free to Watch on Pluto TV",
-      "url": "https://www.polygon.com/double-impact-jean-claude-van-damme-streaming-free-december-2026/",
-      "canonical": "polygon.com/double-impact-jean-claude-van-damme-streaming-free-december-2026",
-      "published_dt": "2026-12-20T17:00:17+06:00",
-      "published_date": "2026-12-20T17:00:17+06:00",
-      "source": "Polygon",
-      "region": "Gaming",
-      "excerpt": "Streaming free on Pluto TV, Double Impact features one of Jean-Claude Van Damme's best acting performances and plenty of unintentional comedy.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24665892/GettyImages_954098300.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-20T17:40:24.989714+06:00",
-      "last_seen": "2026-12-20T17:40:24.989717+06:00"
-    },
-    "polygon.com/fantasy-books-defined-the-2000s": {
-      "title": "6 Elite Fantasy Books that Defined the 2000s",
-      "url": "https://www.polygon.com/fantasy-books-defined-the-2000s/",
-      "canonical": "polygon.com/fantasy-books-defined-the-2000s",
-      "published_dt": "2026-12-20T16:57:17+06:00",
-      "published_date": "2026-12-20T16:57:17+06:00",
-      "source": "Polygon",
-      "region": "Gaming",
-      "excerpt": "Harry Potter and the Deathly Hallows by J.K Rowling and The Name of the Wind by Brandon Sanderson are among the best fantasy books of the 2000s.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/181207_0082_213cfe16.jpeg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-20T17:40:24.989818+06:00",
-      "last_seen": "2026-12-20T17:40:24.989820+06:00"
-    },
-    "polygon.com/avengers-doomsday-fantastic-four-malice-explained": {
-      "title": "'Avengers: Doomsday' Hides a Dark Marvel Comics Clue About the Fantastic Four",
-      "url": "https://www.polygon.com/avengers-doomsday-fantastic-four-malice-explained/",
-      "canonical": "polygon.com/avengers-doomsday-fantastic-four-malice-explained",
-      "published_dt": "2026-12-20T16:00:16+06:00",
-      "published_date": "2026-12-20T16:00:16+06:00",
-      "source": "Polygon",
-      "region": "Gaming",
-      "excerpt": "The end of Avengers: Doomsday teases a sinister turn for the Fantastic Four in Secret Wars, and it's lifted from a dark comics storyline.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fantastic-four-doomsday.avif",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-20T17:40:24.989908+06:00",
-      "last_seen": "2026-12-20T17:40:24.989910+06:00"
-    },
-    "polygon.com/fires-of-december-brandon-sanderson-review": {
-      "title": "Review: Brandon Sanderson’s New Epic Fantasy Novel Ditches LOTR for ACOTAR",
-      "url": "https://www.polygon.com/fires-of-december-brandon-sanderson-review/",
-      "canonical": "polygon.com/fires-of-december-brandon-sanderson-review",
-      "published_dt": "2026-12-20T15:04:17+06:00",
-      "published_date": "2026-12-20T15:04:17+06:00",
-      "source": "Polygon",
-      "region": "Gaming",
-      "excerpt": "Brandon Sanderson’s The Fires of December is a sweet, second-chance romantasy that gets bogged down in Cosmere lore.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fires-of-december.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-20T17:40:24.990031+06:00",
-      "last_seen": "2026-12-20T17:40:24.990034+06:00"
-    },
-    "polygon.com/the-beekeeper-jason-statham-perfect-action-movie-free-on-tubi": {
-      "title": "Jason Statham's 10/10 Action Thriller Officially Scores New Streaming Home Ahead of Sequel",
-      "url": "https://www.polygon.com/the-beekeeper-jason-statham-perfect-action-movie-free-on-tubi/",
-      "canonical": "polygon.com/the-beekeeper-jason-statham-perfect-action-movie-free-on-tubi",
-      "published_dt": "2026-12-20T15:04:17+06:00",
-      "published_date": "2026-12-20T15:04:17+06:00",
-      "source": "Polygon",
-      "region": "Gaming",
-      "excerpt": "This is one of Staham's buzziest films (pun somewhat intended)",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/the-beekeeper-2.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-20T17:40:24.990119+06:00",
-      "last_seen": "2026-12-20T17:40:24.990121+06:00"
-    },
-    "gamesradar.com/entertainment/dc-movies/scarlett-johansson-says-robert-pattinson-batman-ii-team-up-was-long-overdue": {
-      "title": "Scarlett Johansson says Robert Pattinson Batman II team-up was long overdue",
-      "url": "https://www.gamesradar.com/entertainment/dc-movies/scarlett-johansson-says-robert-pattinson-batman-ii-team-up-was-long-overdue/",
-      "canonical": "gamesradar.com/entertainment/dc-movies/scarlett-johansson-says-robert-pattinson-batman-ii-team-up-was-long-overdue",
-      "published_dt": "2026-12-20T16:33:54+06:00",
-      "published_date": "2026-12-20T16:33:54+06:00",
-      "source": "GamesRadar+",
-      "region": "Gaming",
-      "excerpt": "\"I've been trying to find something to do with Rob for a long time\"",
-      "image": "https://cdn.mos.cms.futurecdn.net/ASVnqgqsJgTHjJDhP85tU5-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-20T17:40:25.437393+06:00",
-      "last_seen": "2026-12-20T17:40:25.437398+06:00"
-    },
-    "gamesradar.com/entertainment/sci-fi-movies/dune-3s-denis-villeneuve-doesnt-judge-directors-for-using-ai-theres-no-good-or-bad-or-anything": {
-      "title": "Dune 3's Denis Villeneuve doesn't judge directors for using AI: \"There's no good or bad or anything.\"",
-      "url": "https://www.gamesradar.com/entertainment/sci-fi-movies/dune-3s-denis-villeneuve-doesnt-judge-directors-for-using-ai-theres-no-good-or-bad-or-anything/",
-      "canonical": "gamesradar.com/entertainment/sci-fi-movies/dune-3s-denis-villeneuve-doesnt-judge-directors-for-using-ai-theres-no-good-or-bad-or-anything",
-      "published_dt": "2026-12-20T15:56:05+06:00",
-      "published_date": "2026-12-20T15:56:05+06:00",
-      "source": "GamesRadar+",
-      "region": "Gaming",
-      "excerpt": "The director assures, \"There's no AI\" in his newly released threequel",
-      "image": "https://cdn.mos.cms.futurecdn.net/7JzrBPBjFTf7uopdNW8PKU-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-20T17:40:25.437490+06:00",
-      "last_seen": "2026-12-20T17:40:25.437492+06:00"
-    },
-    "gamesradar.com/entertainment/marvel-movies/avengers-secret-wars-leak-confirms-role-of-a-quiet-places-noah-jupe-in-upcoming-sequel": {
-      "title": "Avengers: Secret Wars leak confirms role of A Quiet Place's Noah Jupe in upcoming sequel",
-      "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-secret-wars-leak-confirms-role-of-a-quiet-places-noah-jupe-in-upcoming-sequel/",
-      "canonical": "gamesradar.com/entertainment/marvel-movies/avengers-secret-wars-leak-confirms-role-of-a-quiet-places-noah-jupe-in-upcoming-sequel",
-      "published_dt": "2026-12-20T15:05:47+06:00",
-      "published_date": "2026-12-20T15:05:47+06:00",
-      "source": "GamesRadar+",
-      "region": "Gaming",
-      "excerpt": "Those universe-altering beings grow up so fast, don't they?",
-      "image": "https://cdn.mos.cms.futurecdn.net/dpPP2MtKg6vqA55NaAo544-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-20T17:40:25.437573+06:00",
-      "last_seen": "2026-12-20T17:40:25.437575+06:00"
-    },
-    "rockpapershotgun.com/the-sunday-papers-841": {
-      "title": "The Sunday Papers",
-      "url": "https://www.rockpapershotgun.com/the-sunday-papers-841",
-      "canonical": "rockpapershotgun.com/the-sunday-papers-841",
-      "published_dt": "2026-12-20T16:00:00+06:00",
-      "published_date": "2026-12-20T16:00:00+06:00",
-      "source": "Rock Paper Shotgun",
-      "region": "Gaming",
-      "excerpt": "Freed from the shackles of the working year, I bounce with a fiddle-de-dee and a toodle-ooo to the top of the nearest Xmas tree, wrapping myself in green tinsel, that I may gaze merrily at all the other poor saps who have to carry on labouring for a few more days. What is this feeling I am feeling? This fizzing in my veins and reddening of my cheeks? Is it seasonal goodwill and love for all humankind? No! It is rage and envy. Bitterness and spite, endless and unreasonable. Other writers! How I hate them. How I despise their eloquence and insight. How I loathe their principle and rigour. Let’s list a few, in the penultimate Sunday Papers of 2026. Read more",
-      "image": "https://assetsio.gnwcdn.com/the-sunday-papers-big.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-20T17:40:25.654387+06:00",
-      "last_seen": "2026-12-20T17:40:25.654392+06:00"
-    },
-    "nintendolife.com/features/poll-which-mega-man-5-box-art-is-the-best": {
-      "title": "Poll: Which Mega Man 5 Box Art Is The Best?",
-      "url": "https://www.nintendolife.com/features/poll-which-mega-man-5-box-art-is-the-best",
-      "canonical": "nintendolife.com/features/poll-which-mega-man-5-box-art-is-the-best",
-      "published_dt": "2026-12-20T16:00:00+06:00",
-      "published_date": "2026-12-20T16:00:00+06:00",
-      "source": "Nintendo Life",
-      "region": "Gaming",
-      "excerpt": "5 alive. Hello chums, and welcome back to another edition of Box Art Brawl ! Last week, we looked at the Wii title Red Steel 2 in a classic three-way brawl. It was a close one too: Europe just about managed to seize the win with its design, nabbing 49% of the vote. Japan came in second with 43%, and North America... well, folks didn't like that it was basically the European design zoomed in. It managed 8%. Read the full article on nintendolife.com",
-      "image": "https://images.nintendolife.com/2e5bd6cc89c78/large.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-20T17:40:29.059972+06:00",
-      "last_seen": "2026-12-20T17:40:29.059977+06:00"
-    },
-    "nintendolife.com/news/2026/12/pokemon-champions-producer-outlines-plans-for-future-game-updates": {
-      "title": "﻿Pokémon Champions﻿ Producer Outlines Plans For Future Game Updates",
-      "url": "https://www.nintendolife.com/news/2026/12/pokemon-champions-producer-outlines-plans-for-future-game-updates",
-      "canonical": "nintendolife.com/news/2026/12/pokemon-champions-producer-outlines-plans-for-future-game-updates",
-      "published_dt": "2026-12-20T15:05:00+06:00",
-      "published_date": "2026-12-20T15:05:00+06:00",
-      "source": "Nintendo Life",
-      "region": "Gaming",
-      "excerpt": "Version 1.3.0 launched earlier this month. The free-to-play competitive battle game Pokémon Champions got a major update earlier this month. It bumped the title up to Version 1.3.0 and added more Pokémon & Mega Evolutions for Regulation Set M-D. The game's producer Masaaki Hoshino recently spoke to Japanese outlet 4Gamer about what to expect beyond this. Pokémon enthusiast, content creator and social media user ' Light_88 ' has now shared a summary of Hoshino's comments. Read the full article on nintendolife.com",
-      "image": "https://images.nintendolife.com/dd7f353aa28b6/large.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-20T17:40:29.060281+06:00",
-      "last_seen": "2026-12-20T17:40:29.060284+06:00",
-      "posted_at": "2026-12-20T17:46:49.230658+06:00"
-    },
-    "nintendolife.com/guides/every-nintendo-switch-online-game-boy-advance-gba-game-ranked": {
-      "title": "Every Nintendo Switch Online Game Boy Advance (GBA) Game Ranked - Nintendo Life",
-      "url": "https://www.nintendolife.com/guides/every-nintendo-switch-online-game-boy-advance-gba-game-ranked",
-      "canonical": "nintendolife.com/guides/every-nintendo-switch-online-game-boy-advance-gba-game-ranked",
-      "published_dt": "2026-12-20T16:09:21+06:00",
-      "published_date": "2026-12-20T16:09:21+06:00",
-      "source": "Nintendo Life",
-      "region": "Gaming",
-      "excerpt": "Every Nintendo Switch Online Game Boy Advance (GBA) Game Ranked Nintendo Life",
-      "image": "",
-      "discovery": "google_news",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-20T17:40:33.177438+06:00",
-      "last_seen": "2026-12-20T17:40:33.177443+06:00"
-    },
     "eurogamer.net/megabonk-developer-vedinad-danidev-reveal": {
       "title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
       "url": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
@@ -3893,113 +3667,466 @@
       "first_seen": "2026-12-24T13:02:36.285774+06:00",
       "last_seen": "2026-12-24T13:02:36.285778+06:00",
       "posted_at": "2026-12-24T13:13:17.806354+06:00"
+    },
+    "videogameschronicle.com/features/the-simpsons-hit-run-remake": {
+      "title": "The Simpsons Hit & Run is finally coming back, but what kind of remake are we getting?",
+      "url": "https://www.videogameschronicle.com/features/the-simpsons-hit-run-remake/",
+      "canonical": "videogameschronicle.com/features/the-simpsons-hit-run-remake",
+      "published_dt": "2026-12-24T20:00:44+06:00",
+      "published_date": "2026-12-24T20:00:44+06:00",
+      "source": "VGC",
+      "region": "Gaming",
+      "excerpt": "2027 Preview: A lot has changed in 20+ years, but will Activision and Beenox bear this in mind?",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-24T21:26:24.592103+06:00",
+      "last_seen": "2026-12-24T21:26:24.592107+06:00"
+    },
+    "gematsu.com/2026/12/zeverland-launches-in-early-access-on-february-17-2027": {
+      "title": "Zeverland launches in Early Access on February 17, 2027",
+      "url": "https://www.gematsu.com/2026/12/zeverland-launches-in-early-access-on-february-17-2027",
+      "canonical": "gematsu.com/2026/12/zeverland-launches-in-early-access-on-february-17-2027",
+      "published_dt": "2026-12-24T19:35:56+06:00",
+      "published_date": "2026-12-24T19:35:56+06:00",
+      "source": "Gematsu",
+      "region": "Gaming",
+      "excerpt": "Zombie survival sandbox game Zeverland will launch in Early Access for PC via Steam on …",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-24T21:26:25.031343+06:00",
+      "last_seen": "2026-12-24T21:26:25.031347+06:00"
+    },
+    "gematsu.com/2026/12/raiden-i-ii-dx-collection-announced": {
+      "title": "Raiden I•II•DX Collection announced",
+      "url": "https://www.gematsu.com/2026/12/raiden-i-ii-dx-collection-announced",
+      "canonical": "gematsu.com/2026/12/raiden-i-ii-dx-collection-announced",
+      "published_dt": "2026-12-24T19:10:19+06:00",
+      "published_date": "2026-12-24T19:10:19+06:00",
+      "source": "Gematsu",
+      "region": "Gaming",
+      "excerpt": "MOSS has announced Raiden I•II•DX Collection, a tentatively titled collection featuring nine versions of the …",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-24T21:26:25.031439+06:00",
+      "last_seen": "2026-12-24T21:26:25.031441+06:00"
+    },
+    "gematsu.com/2026/12/famitsu-sales-12-14-26-12-20-26": {
+      "title": "Famitsu Sales: 12/14/26 – 12/20/26",
+      "url": "https://www.gematsu.com/2026/12/famitsu-sales-12-14-26-12-20-26",
+      "canonical": "gematsu.com/2026/12/famitsu-sales-12-14-26-12-20-26",
+      "published_dt": "2026-12-24T19:06:00+06:00",
+      "published_date": "2026-12-24T19:06:00+06:00",
+      "source": "Gematsu",
+      "region": "Gaming",
+      "excerpt": "Famitsu has published its estimated physical game software data for Japan for the week of …",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-24T21:26:25.031515+06:00",
+      "last_seen": "2026-12-24T21:26:25.031517+06:00"
+    },
+    "pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year": {
+      "title": "I foolishly thought Valve's full ecosystem might just complete PC gaming this year",
+      "url": "https://www.pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year/",
+      "canonical": "pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year",
+      "published_dt": "2026-12-24T20:00:00+06:00",
+      "published_date": "2026-12-24T20:00:00+06:00",
+      "source": "PC Gamer",
+      "region": "Gaming",
+      "excerpt": "With the software and hardware sewn up it looked like a done deal, but the only pieces of Valve tech you can buy today are the ones you really shouldn't.",
+      "image": "https://cdn.mos.cms.futurecdn.net/zobmKNssCkztUXoX4gbGyC-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-24T21:26:25.481608+06:00",
+      "last_seen": "2026-12-24T21:26:25.481613+06:00"
+    },
+    "polygon.com/avengers-doomsday-james-marsden-cyclops": {
+      "title": "26 Years Later, ‘Avengers: Doomsday’ Finally Does James Marsden’s Cyclops Justice",
+      "url": "https://www.polygon.com/avengers-doomsday-james-marsden-cyclops/",
+      "canonical": "polygon.com/avengers-doomsday-james-marsden-cyclops",
+      "published_dt": "2026-12-24T21:00:17+06:00",
+      "published_date": "2026-12-24T21:00:17+06:00",
+      "source": "Polygon",
+      "region": "Gaming",
+      "excerpt": "Avengers: Doomsday finally gives James Marsden the Cyclops he was always meant to play — a true leader, decades after the X-Men movies sidelined him",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/intro-1580306818.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-24T21:26:25.759104+06:00",
+      "last_seen": "2026-12-24T21:26:25.759106+06:00"
+    },
+    "polygon.com/forza-horizon-6-fh6-sotoyama-ski-resort-location-where-to-find": {
+      "title": "Where to find the Sotoyama Ski Resort in Forza Horizon 6",
+      "url": "https://www.polygon.com/forza-horizon-6-fh6-sotoyama-ski-resort-location-where-to-find/",
+      "canonical": "polygon.com/forza-horizon-6-fh6-sotoyama-ski-resort-location-where-to-find",
+      "published_dt": "2026-12-24T20:48:59+06:00",
+      "published_date": "2026-12-24T20:48:59+06:00",
+      "source": "Polygon",
+      "region": "Gaming",
+      "excerpt": "Here's where to find the Sotoyama Ski Resort in Forza Horizon 6 to earn credit in your Discovery journal and complete the #SkiHoliday photo challenge.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/sotoyama-ski-resort_fh6.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-24T21:26:25.759189+06:00",
+      "last_seen": "2026-12-24T21:26:25.759190+06:00"
+    },
+    "polygon.com/i-challenged-jumanjis-alex-wolff-to-chess": {
+      "title": "Jumanji 3 star Alex Wolff is taking one of the oldest games of all time very seriously",
+      "url": "https://www.polygon.com/i-challenged-jumanjis-alex-wolff-to-chess/",
+      "canonical": "polygon.com/i-challenged-jumanjis-alex-wolff-to-chess",
+      "published_dt": "2026-12-24T20:00:17+06:00",
+      "published_date": "2026-12-24T20:00:17+06:00",
+      "source": "Polygon",
+      "region": "Gaming",
+      "excerpt": "Jumanji Open World is all about video games, but the Naked Brothers Band star really wanted to play and talk chess. So we did.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/alex_wolff_chess.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2026-12-24T21:26:25.759318+06:00",
+      "last_seen": "2026-12-24T21:26:25.759319+06:00",
+      "posted_at": "2026-12-24T21:35:15.274140+06:00"
+    },
+    "polygon.com/duck-the-halls-mickey-mouse-christmas-special": {
+      "title": "Disney’s 23-Minute Mickey Mouse Christmas Special Is a Holiday Comedy Masterpiece",
+      "url": "https://www.polygon.com/duck-the-halls-mickey-mouse-christmas-special/",
+      "canonical": "polygon.com/duck-the-halls-mickey-mouse-christmas-special",
+      "published_dt": "2026-12-24T19:00:19+06:00",
+      "published_date": "2026-12-24T19:00:19+06:00",
+      "source": "Polygon",
+      "region": "Gaming",
+      "excerpt": "The 2016 holiday special Duck the Halls: A Mickey Mouse Christmas Special is a hilarious special to watch on Disney Plus",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/vs-disney-mickeyschristmascaroldisney-0-26.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-24T21:26:25.759384+06:00",
+      "last_seen": "2026-12-24T21:26:25.759386+06:00"
+    },
+    "polygon.com/charlie-brown-christmas-special-streaming-where-to-watch": {
+      "title": "Where to Watch the Charlie Brown Christmas Special on Streaming",
+      "url": "https://www.polygon.com/charlie-brown-christmas-special-streaming-where-to-watch/",
+      "canonical": "polygon.com/charlie-brown-christmas-special-streaming-where-to-watch",
+      "published_dt": "2026-12-24T18:30:18+06:00",
+      "published_date": "2026-12-24T18:30:18+06:00",
+      "source": "Polygon",
+      "region": "Gaming",
+      "excerpt": "A Charlie Brown Christmas and the new 12 Days of Snoopy specials are officially streaming on Apple TV.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-23-at-12-39-34-pm.jpeg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-24T21:26:25.759449+06:00",
+      "last_seen": "2026-12-24T21:26:25.759450+06:00"
+    },
+    "gamesradar.com/games/adventure/how-an-indie-sci-fi-game-about-ai-sentience-became-an-ultramodern-ghost-story-of-the-times": {
+      "title": "How an indie sci-fi game about AI sentience became an ultramodern \"ghost story of the times\"",
+      "url": "https://www.gamesradar.com/games/adventure/how-an-indie-sci-fi-game-about-ai-sentience-became-an-ultramodern-ghost-story-of-the-times/",
+      "canonical": "gamesradar.com/games/adventure/how-an-indie-sci-fi-game-about-ai-sentience-became-an-ultramodern-ghost-story-of-the-times",
+      "published_dt": "2026-12-24T21:00:00+06:00",
+      "published_date": "2026-12-24T21:00:00+06:00",
+      "source": "GamesRadar+",
+      "region": "Gaming",
+      "excerpt": "Slay the Princess publisher Black Tabby is teaming up with Sunset Visitor to deliver Prove You're Human – and all it took was a paper pitch",
+      "image": "https://cdn.mos.cms.futurecdn.net/zpd9WnwTnktSLsBa7y7qZJ-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-24T21:26:26.260090+06:00",
+      "last_seen": "2026-12-24T21:26:26.260094+06:00"
+    },
+    "gamesradar.com/entertainment/live-action-movies/video-game-movies-levelled-up-in-2026-and-the-future-looks-even-brighter": {
+      "title": "Video game movies leveled up in 2026, and the future looks even brighter",
+      "url": "https://www.gamesradar.com/entertainment/live-action-movies/video-game-movies-levelled-up-in-2026-and-the-future-looks-even-brighter/",
+      "canonical": "gamesradar.com/entertainment/live-action-movies/video-game-movies-levelled-up-in-2026-and-the-future-looks-even-brighter",
+      "published_dt": "2026-12-24T20:00:00+06:00",
+      "published_date": "2026-12-24T20:00:00+06:00",
+      "source": "GamesRadar+",
+      "region": "Gaming",
+      "excerpt": "Year in Review 2026 | It took a few years to catch up with TV, but video game adaptations are the next Hollywood land grab",
+      "image": "https://cdn.mos.cms.futurecdn.net/x9iURvHGmqzAjyN4ki2HT6-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-24T21:26:26.260173+06:00",
+      "last_seen": "2026-12-24T21:26:26.260174+06:00"
+    },
+    "gamesradar.com/games/rpg/fable-devs-know-some-players-just-want-to-break-s-because-its-inherently-funny-so-they-built-the-rpg-warts-and-all": {
+      "title": "Fable devs know some players \"just want to break s***\" so they built the RPG \"warts and all\"",
+      "url": "https://www.gamesradar.com/games/rpg/fable-devs-know-some-players-just-want-to-break-s-because-its-inherently-funny-so-they-built-the-rpg-warts-and-all/",
+      "canonical": "gamesradar.com/games/rpg/fable-devs-know-some-players-just-want-to-break-s-because-its-inherently-funny-so-they-built-the-rpg-warts-and-all",
+      "published_dt": "2026-12-24T19:00:00+06:00",
+      "published_date": "2026-12-24T19:00:00+06:00",
+      "source": "GamesRadar+",
+      "region": "Gaming",
+      "excerpt": "Choice is the spice of life, after all",
+      "image": "https://cdn.mos.cms.futurecdn.net/R2UMiWAN9Bi8eXjkMFBRM7-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-24T21:26:26.260240+06:00",
+      "last_seen": "2026-12-24T21:26:26.260241+06:00"
+    },
+    "gamesradar.com/entertainment/marvel-movies/confusing-us-all-joe-russo-says-victor-von-doom-ascended-to-god-emperor-doom-status-before-the-events-of-avengers-doomsday": {
+      "title": "Confusing us all, Joe Russo says Doom ascended to God Emperor Doom status before Avengers: Doomsday",
+      "url": "https://www.gamesradar.com/entertainment/marvel-movies/confusing-us-all-joe-russo-says-victor-von-doom-ascended-to-god-emperor-doom-status-before-the-events-of-avengers-doomsday/",
+      "canonical": "gamesradar.com/entertainment/marvel-movies/confusing-us-all-joe-russo-says-victor-von-doom-ascended-to-god-emperor-doom-status-before-the-events-of-avengers-doomsday",
+      "published_dt": "2026-12-24T18:49:05+06:00",
+      "published_date": "2026-12-24T18:49:05+06:00",
+      "source": "GamesRadar+",
+      "region": "Gaming",
+      "excerpt": "All hail Doom",
+      "image": "https://cdn.mos.cms.futurecdn.net/C9wvjJD3zi5cNhigC2xu8L-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-24T21:26:26.260307+06:00",
+      "last_seen": "2026-12-24T21:26:26.260308+06:00"
+    },
+    "insider-gaming.com/register-advanced-tracker-cars-gta-6": {
+      "title": "How To Register Advanced Tracker Cars in GTA 6—Keep Stolen Cars & Remove All Trackers",
+      "url": "https://insider-gaming.com/register-advanced-tracker-cars-gta-6/",
+      "canonical": "insider-gaming.com/register-advanced-tracker-cars-gta-6",
+      "published_dt": "2026-12-24T21:10:29+06:00",
+      "published_date": "2026-12-24T21:10:29+06:00",
+      "source": "Insider Gaming",
+      "region": "Gaming",
+      "excerpt": "If you want to keep and register the game's best cars, there are tips to do this and remove the Advanced Trackers. The post How To Register Advanced Tracker Cars in GTA 6—Keep Stolen Cars & Remove All Trackers appeared first on Insider Gaming .",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2026-12-24T21:26:28.573357+06:00",
+      "last_seen": "2026-12-24T21:26:28.573359+06:00",
+      "posted_at": "2026-12-24T21:34:41.884527+06:00"
+    },
+    "insider-gaming.com/gta-6-permanent-stat-boost": {
+      "title": "All GTA 6 Permanent Stat Boosts For Health, Focus & Stamina—Every Location",
+      "url": "https://insider-gaming.com/gta-6-permanent-stat-boost/",
+      "canonical": "insider-gaming.com/gta-6-permanent-stat-boost",
+      "published_dt": "2026-12-24T20:39:46+06:00",
+      "published_date": "2026-12-24T20:39:46+06:00",
+      "source": "Insider Gaming",
+      "region": "Gaming",
+      "excerpt": "You can permanently boost the stats of Jason and Lucia in GTA 6 with some secret missions and methods, let's show you them. The post All GTA 6 Permanent Stat Boosts For Health, Focus & Stamina—Every Location appeared first on Insider Gaming .",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-24T21:26:28.573520+06:00",
+      "last_seen": "2026-12-24T21:26:28.573522+06:00"
+    },
+    "insider-gaming.com/insider-gamings-best-action-adventure-game-of-the-year-2026": {
+      "title": "Insider Gaming’s Best Action-Adventure Game Of The Year 2026",
+      "url": "https://insider-gaming.com/insider-gamings-best-action-adventure-game-of-the-year-2026/",
+      "canonical": "insider-gaming.com/insider-gamings-best-action-adventure-game-of-the-year-2026",
+      "published_dt": "2026-12-24T20:00:00+06:00",
+      "published_date": "2026-12-24T20:00:00+06:00",
+      "source": "Insider Gaming",
+      "region": "Gaming",
+      "excerpt": "Some incredible action-adventure games released throughout 2026, but here's which one Insider Gaming thinks stands on top. The post Insider Gaming’s Best Action-Adventure Game Of The Year 2026 appeared first on Insider Gaming .",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-24T21:26:28.573675+06:00",
+      "last_seen": "2026-12-24T21:26:28.573677+06:00"
+    },
+    "nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches": {
+      "title": "Japanese Charts: Nintendo's Dominance Holds As The Year End Approaches",
+      "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches",
+      "canonical": "nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches",
+      "published_dt": "2026-12-24T21:00:00+06:00",
+      "published_date": "2026-12-24T21:00:00+06:00",
+      "source": "Nintendo Life",
+      "region": "Gaming",
+      "excerpt": "Rhythm Heaven Groove is back on top. Famitsu has published the latest boxed charts for Japan, and with Professor Layton and The New World of Steam sliding down the top ten, Rhythm Heaven Groove has returned to pole position. Not far behind, however, is Nintendo Switch Sports Resort which, much like the UK, will likely have long legs in the months ahead, gradually ticking up as more and more people adopt the Switch 2. Read the full article on nintendolife.com",
+      "image": "https://images.nintendolife.com/d0d5f411c62a2/large.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2026-12-24T21:26:28.900714+06:00",
+      "last_seen": "2026-12-24T21:26:28.900722+06:00",
+      "posted_at": "2026-12-24T21:34:58.550030+06:00"
+    },
+    "nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool": {
+      "title": "New Tomb Raider Gameplay Gets Mixed Response, But It Looks Cool",
+      "url": "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool",
+      "canonical": "nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool",
+      "published_dt": "2026-12-24T19:45:00+06:00",
+      "published_date": "2026-12-24T19:45:00+06:00",
+      "source": "Nintendo Life",
+      "region": "Gaming",
+      "excerpt": "Like the old days? A new gameplay video for Tomb Raider: Legacy of Atlantis has been getting mixed reception from viewers ahead of the game's expected release on 12th February 2027 . Hosted by Game Informer , the gameplay showcases the game's Greece location, starting off with some typical Tomb Raider exploration with a sprinkling of combat towards the end. Viewers have been quick to point out some iffy animation and heavy motion blur, while our pals over at Push Square have highlighted the \"braindead\" enemy AI. Read the full article on nintendolife.com",
+      "image": "https://images.nintendolife.com/e918631adbcdf/large.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2026-12-24T21:26:28.900983+06:00",
+      "last_seen": "2026-12-24T21:26:28.900984+06:00",
+      "posted_at": "2026-12-24T21:34:47.772388+06:00"
+    },
+    "nintendolife.com/features/making-music-in-ocarina-of-time-using-the-game-the-zelda-app-and-an-actual-instrument": {
+      "title": "Feature: Making Music In Ocarina Of Time Using The Game, The Zelda App & An Actual Instrument",
+      "url": "https://www.nintendolife.com/features/making-music-in-ocarina-of-time-using-the-game-the-zelda-app-and-an-actual-instrument",
+      "canonical": "nintendolife.com/features/making-music-in-ocarina-of-time-using-the-game-the-zelda-app-and-an-actual-instrument",
+      "published_dt": "2026-12-24T19:00:00+06:00",
+      "published_date": "2026-12-24T19:00:00+06:00",
+      "source": "Nintendo Life",
+      "region": "Gaming",
+      "excerpt": "Etude of Jam. Ever since Ocarina of Time returned, we've been tinkering with the titular instrument one way or another. The 1998 original was many people's introduction to the little clay instrument — gamers who hadn't played Link's Awakening , at least — and I've often wondered if I'd even recognise one had I not played Zelda. The in-game ocarina — a word of Italian origin meaning dumpy flute * — is a more versatile digital instrument than its five main notes suggest, with the ability to 'bend' notes meaning you can play much more than just the 13 songs in the game itself. Read the full article on nintendolife.com",
+      "image": "https://images.nintendolife.com/263dc12e0e7e9/large.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2026-12-24T21:26:28.901205+06:00",
+      "last_seen": "2026-12-24T21:26:28.901207+06:00",
+      "posted_at": "2026-12-24T21:35:20.881279+06:00"
+    },
+    "pushsquare.com/news/2026/12/ace-combats-excellent-soundtracks-celebrated-in-special-live-music-fest-video": {
+      "title": "Ace Combat's Excellent Soundtracks Celebrated in Special Live Music Fest Video",
+      "url": "https://www.pushsquare.com/news/2026/12/ace-combats-excellent-soundtracks-celebrated-in-special-live-music-fest-video",
+      "canonical": "pushsquare.com/news/2026/12/ace-combats-excellent-soundtracks-celebrated-in-special-live-music-fest-video",
+      "published_dt": "2026-12-24T21:00:00+06:00",
+      "published_date": "2026-12-24T21:00:00+06:00",
+      "source": "Push Square",
+      "region": "Gaming",
+      "excerpt": "Song of wings. Die-hard fans of Ace Combat will tell you the series has some of the best original soundtracks in video games, and speaking as a die-hard fan, it's hard to argue. The games have many great qualities, but a consistent high point across the fighter jet action series is the surprisingly diverse scores of each game. Read the full article on pushsquare.com",
+      "image": "https://images.pushsquare.com/3bd0e279f1dee/large.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2026-12-24T21:26:29.350042+06:00",
+      "last_seen": "2026-12-24T21:26:29.350047+06:00",
+      "posted_at": "2026-12-24T21:35:09.778017+06:00"
+    },
+    "pushsquare.com/guides/ps-plus-games": {
+      "title": "Guide: All PS Plus Games Available Now",
+      "url": "https://www.pushsquare.com/guides/ps-plus-games",
+      "canonical": "pushsquare.com/guides/ps-plus-games",
+      "published_dt": "2026-12-24T20:15:00+06:00",
+      "published_date": "2026-12-24T20:15:00+06:00",
+      "source": "Push Square",
+      "region": "Gaming",
+      "excerpt": "Every PS Plus game, updated in one place. On this page, we're tracking every PS Plus game available now, including the Monthly Games in PS Plus Essential , Game Catalog games in PS Plus Extra , and Classic Games in PS Plus Premium . Below you'll find all included PS5 and PS4 games, alongside upcoming additions and games leaving soon . Read the full article on pushsquare.com",
+      "image": "https://images.pushsquare.com/cb86ed97cba05/large.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2026-12-24T21:26:29.350439+06:00",
+      "last_seen": "2026-12-24T21:26:29.350441+06:00",
+      "posted_at": "2026-12-24T21:35:04.340032+06:00"
+    },
+    "pushsquare.com/news/2026/12/is-call-of-duty-declining-activision-coy-on-modern-warfare-4s-sales": {
+      "title": "Is Call of Duty Declining? Activision Coy on Modern Warfare 4's Sales",
+      "url": "https://www.pushsquare.com/news/2026/12/is-call-of-duty-declining-activision-coy-on-modern-warfare-4s-sales",
+      "canonical": "pushsquare.com/news/2026/12/is-call-of-duty-declining-activision-coy-on-modern-warfare-4s-sales",
+      "published_dt": "2026-12-24T19:30:00+06:00",
+      "published_date": "2026-12-24T19:30:00+06:00",
+      "source": "Push Square",
+      "region": "Gaming",
+      "excerpt": "Modern Bore-fare? Last year’s Call of Duty: Black Ops 7 was a bit of a disaster for Activision, but the franchise remains eternally popular, so plenty of hopes were pinned on this year’s Modern Warfare 4 . But despite positive reviews , the publisher has yet to comment about the latest game’s performance. That’s despite it being pulled from Xbox Game Pass after a disastrous experiment from Microsoft leadership, and bullish comments from executive Tyler Bahl. Read the full article on pushsquare.com",
+      "image": "https://images.pushsquare.com/a9625d8f8f3f5/large.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-24T21:26:29.350690+06:00",
+      "last_seen": "2026-12-24T21:26:29.350691+06:00"
+    },
+    "pushsquare.com/news/2026/12/i-recreated-it-gran-turismo-creator-under-fire-for-ai-slop-anniversary-post": {
+      "title": "'I Recreated It': Gran Turismo Creator Under Fire for AI Slop Anniversary Post",
+      "url": "https://www.pushsquare.com/news/2026/12/i-recreated-it-gran-turismo-creator-under-fire-for-ai-slop-anniversary-post",
+      "canonical": "pushsquare.com/news/2026/12/i-recreated-it-gran-turismo-creator-under-fire-for-ai-slop-anniversary-post",
+      "published_dt": "2026-12-24T19:00:00+06:00",
+      "published_date": "2026-12-24T19:00:00+06:00",
+      "source": "Push Square",
+      "region": "Gaming",
+      "excerpt": "Whoops. ’Tis the season of goodwill, but Gran Turismo creator Kaz Yamauchi is getting nothing but bah humbugs after posting an AI generated anniversary image. To be fair to the veteran, he replaced the picture promptly , explaining he “couldn’t find the illustrator’s original file, but I found it, so I recreated it and reposted it”. Read the full article on pushsquare.com",
+      "image": "https://images.pushsquare.com/efe80a4069a1e/large.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2026-12-24T21:26:29.350879+06:00",
+      "last_seen": "2026-12-24T21:26:29.350881+06:00",
+      "posted_at": "2026-12-24T21:34:53.252170+06:00"
+    },
+    "purexbox.com/features/talking-point-where-does-fh6-rank-in-your-list-of-the-best-forza-horizon-games-ever": {
+      "title": "Talking Point: Where Does FH6 Rank In Your List Of The Best Forza Horizon Games Ever?",
+      "url": "https://www.purexbox.com/features/talking-point-where-does-fh6-rank-in-your-list-of-the-best-forza-horizon-games-ever",
+      "canonical": "purexbox.com/features/talking-point-where-does-fh6-rank-in-your-list-of-the-best-forza-horizon-games-ever",
+      "published_dt": "2026-12-24T20:55:00+06:00",
+      "published_date": "2026-12-24T20:55:00+06:00",
+      "source": "Pure Xbox",
+      "region": "Gaming",
+      "excerpt": "Is it up there, or are you struggling to get on with it? There's been a really interesting and somewhat shifting vibe around Forza Horizon 6 this year. The game launched to great reviews, a very positive reception amongst many fans, and lots of people loved its take on the country of Japan. I've personally had more fun with Forza Horizon 6 than I have with any game in the series to date, although I'm not a hardcore player by any means. There are others who play this game on a weekly if not daily basis, and back in October, Playground Games actually issued a statement addressing players' concerns around post-launch content. Read the full article on purexbox.com",
+      "image": "https://images.purexbox.com/d2536c8731dc1/large.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-24T21:26:29.679088+06:00",
+      "last_seen": "2026-12-24T21:26:29.679094+06:00"
+    },
+    "purexbox.com/news/2026/12/activision-issues-official-statement-in-response-to-modern-warfare-4-sales-report": {
+      "title": "Activision Issues Official Statement In Response To Modern Warfare 4 Sales Report",
+      "url": "https://www.purexbox.com/news/2026/12/activision-issues-official-statement-in-response-to-modern-warfare-4-sales-report",
+      "canonical": "purexbox.com/news/2026/12/activision-issues-official-statement-in-response-to-modern-warfare-4-sales-report",
+      "published_dt": "2026-12-24T18:30:00+06:00",
+      "published_date": "2026-12-24T18:30:00+06:00",
+      "source": "Pure Xbox",
+      "region": "Gaming",
+      "excerpt": "\"Delivered meaningful year-over-year growth\". How well has Call of Duty: Modern Warfare 4 performed for Xbox and Activision so far? It's not something we've been hearing about much from official sources, but a statement has now been provided to IGN for one of their latest reports. In the statement, provided by an Activision spokesperson, it's mentioned that Modern Warfare 4 has delivered \"meaningful year-over-year growth\" for the series, although we don't get any specific sales figures. Read the full article on purexbox.com",
+      "image": "https://images.purexbox.com/73bd306457d25/large.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-24T21:26:29.679327+06:00",
+      "last_seen": "2026-12-24T21:26:29.679328+06:00"
+    },
+    "siliconera.com/silver-palace-munin-and-hugin-voice-actors-revealed": {
+      "title": "Silver Palace Munin and Hugin Voice Actors Revealed",
+      "url": "https://www.siliconera.com/silver-palace-munin-and-hugin-voice-actors-revealed/",
+      "canonical": "siliconera.com/silver-palace-munin-and-hugin-voice-actors-revealed",
+      "published_dt": "2026-12-24T21:00:00+06:00",
+      "published_date": "2026-12-24T21:00:00+06:00",
+      "source": "Siliconera",
+      "region": "Gaming",
+      "excerpt": "The English Silver Palace voice actors behind Munin and Hugin revealed themselves and that they share a birthday.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-24T21:26:30.027582+06:00",
+      "last_seen": "2026-12-24T21:26:30.027587+06:00"
+    },
+    "siliconera.com/wish-upon-a-llama-needs-some-updates": {
+      "title": "Wish Upon a Llama Needs Some Updates",
+      "url": "https://www.siliconera.com/wish-upon-a-llama-needs-some-updates/",
+      "canonical": "siliconera.com/wish-upon-a-llama-needs-some-updates",
+      "published_dt": "2026-12-24T20:00:00+06:00",
+      "published_date": "2026-12-24T20:00:00+06:00",
+      "source": "Siliconera",
+      "region": "Gaming",
+      "excerpt": "Wish Upon a Llama’s animal breeding elements have potential, but other parts need some tweaking.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2026-12-24T21:26:30.027662+06:00",
+      "last_seen": "2026-12-24T21:26:30.027663+06:00",
+      "posted_at": "2026-12-24T21:35:26.480420+06:00"
     }
   },
   "events": {
-    "evt_bb1b5670c90026": {
-      "event_id": "evt_bb1b5670c90026",
-      "event_key": "battlestate escape from tarkov unity6 update",
-      "event_subject": "Battlestate Games",
-      "event_type": "update",
-      "event_frame": {
-        "event_key": "battlestate escape from tarkov unity6 update",
-        "subject": "Battlestate Games",
-        "event_type": "update",
-        "action": "launching",
-        "status": "released",
-        "modality": "unknown",
-        "game": "Escape from Tarkov",
-        "franchise": "Escape from Tarkov",
-        "institution": "Battlestate Games",
-        "target": "players",
-        "platforms": [
-          "PC"
-        ],
-        "topic": "engine upgrade"
-      },
-      "sources": [
-        "Insider Gaming"
-      ],
-      "event_sources": [
-        "Insider Gaming"
-      ],
-      "claims": [
-        "Unity 6 overhaul released with version 1.3.5.0"
-      ],
-      "importance_score": 54,
-      "coverage_score": 2,
-      "originality_score": 12,
-      "significance_score": 20,
-      "freshness_score": 10,
-      "source_trust_score": 10,
-      "headline": "Escape from Tarkov Receives Long‑Awaited Unity 6 Engine Upgrade",
-      "summary": "The 1.3.5.0 patch brings Unity 6, performance boosts, graphics enhancements, and network fixes to Escape from Tarkov on PC.",
-      "published_at": "2026-11-24T15:58:53+06:00",
-      "selected_at": "2026-11-24T10:52:28.001379+00:00",
-      "status": "published",
-      "message_id": 1126,
-      "published_versions": [
-        {
-          "published_at": "2026-11-24T10:52:28.001379+00:00",
-          "headline": "Escape from Tarkov Receives Long‑Awaited Unity 6 Engine Upgrade",
-          "claims": [
-            "Unity 6 overhaul released with version 1.3.5.0"
-          ]
-        }
-      ]
-    },
-    "evt_0f3fd7c8016b9d": {
-      "event_id": "evt_0f3fd7c8016b9d",
-      "event_key": "microsoft xbox helix paid multiplayer consideration",
-      "event_subject": "Microsoft",
-      "event_type": "other",
-      "event_frame": {
-        "event_key": "microsoft xbox helix paid multiplayer consideration",
-        "subject": "Microsoft",
-        "event_type": "other",
-        "action": "considering",
-        "status": "rumor",
-        "modality": "unknown",
-        "game": "",
-        "franchise": "",
-        "institution": "Microsoft",
-        "target": "Xbox Helix owners",
-        "platforms": [
-          "Xbox Helix"
-        ],
-        "topic": "online services"
-      },
-      "sources": [
-        "Eurogamer"
-      ],
-      "event_sources": [
-        "Eurogamer"
-      ],
-      "claims": [
-        "possible removal of paid multiplayer requirement on next‑gen Xbox Helix"
-      ],
-      "importance_score": 45,
-      "coverage_score": 2,
-      "originality_score": 10,
-      "significance_score": 15,
-      "freshness_score": 10,
-      "source_trust_score": 8,
-      "headline": "Xbox Helix May Lose Free Multiplayer as Microsoft Reconsiders Paywall",
-      "summary": "Microsoft is reportedly abandoning plans for untethered online play on the upcoming Xbox Helix, reinstating a subscription model amid rising costs and leadership changes.",
-      "published_at": "2026-11-24T16:02:10+06:00",
-      "selected_at": "2026-11-24T10:52:33.594613+00:00",
-      "status": "published",
-      "message_id": 1127,
-      "published_versions": [
-        {
-          "published_at": "2026-11-24T10:52:33.594613+00:00",
-          "headline": "Xbox Helix May Lose Free Multiplayer as Microsoft Reconsiders Paywall",
-          "claims": [
-            "possible removal of paid multiplayer requirement on next‑gen Xbox Helix"
-          ]
-        }
-      ]
-    },
     "evt_087b98a5bdbfb9": {
       "event_id": "evt_087b98a5bdbfb9",
       "event_key": "gta 6 hidden story details in in game text messages",
@@ -14857,6 +14984,427 @@
           "claims": [
             "misleading parents and exposing children to predators"
           ]
+        }
+      ]
+    },
+    "evt_a6b4b8fe51b194": {
+      "event_id": "evt_a6b4b8fe51b194",
+      "event_key": "gta6 release",
+      "event_subject": "Grand Theft Auto VI",
+      "event_type": "release",
+      "event_frame": {
+        "event_key": "gta6 release",
+        "subject": "Grand Theft Auto VI",
+        "event_type": "release",
+        "action": "guide",
+        "status": "upcoming",
+        "modality": "unknown",
+        "game": "Grand Theft Auto VI",
+        "franchise": "Grand Theft Auto",
+        "institution": "Rockstar Games",
+        "target": "players",
+        "platforms": [
+          "PS5",
+          "Xbox Series X",
+          "PC"
+        ],
+        "topic": "advanced tracker cars"
+      },
+      "sources": [
+        "Insider Gaming"
+      ],
+      "event_sources": [
+        "Insider Gaming"
+      ],
+      "claims": [],
+      "importance_score": 77,
+      "coverage_score": 2,
+      "originality_score": 13,
+      "significance_score": 42,
+      "freshness_score": 10,
+      "source_trust_score": 10,
+      "headline": "How to Register Advanced Tracker Cars in GTA 6 Revealed",
+      "summary": "GTA 6 now lets players unlock and register high‑end cars with Advanced Trackers after completing Randy’s wishlist and the Photo/Shoot mission in Chapter 4.",
+      "published_at": "2026-12-24T21:10:29+06:00",
+      "selected_at": "2026-12-24T15:34:41.884560+00:00",
+      "status": "published",
+      "message_id": 1354,
+      "published_versions": [
+        {
+          "published_at": "2026-12-24T15:34:41.884560+00:00",
+          "headline": "How to Register Advanced Tracker Cars in GTA 6 Revealed",
+          "claims": []
+        }
+      ]
+    },
+    "evt_1e5692cbd6f02b": {
+      "event_id": "evt_1e5692cbd6f02b",
+      "event_key": "tomb raider legacy of atlantis gameplay preview",
+      "event_subject": "Tomb Raider: Legacy of Atlantis gameplay preview",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "tomb raider legacy of atlantis gameplay preview",
+        "subject": "Tomb Raider: Legacy of Atlantis gameplay preview",
+        "event_type": "other",
+        "action": "video release",
+        "status": "published",
+        "modality": "unknown",
+        "game": "Tomb Raider: Legacy of Atlantis",
+        "franchise": "Tomb Raider",
+        "institution": "Crystal Dynamics",
+        "target": "players",
+        "platforms": [],
+        "topic": "mixed reception"
+      },
+      "sources": [
+        "Nintendo Life"
+      ],
+      "event_sources": [
+        "Nintendo Life"
+      ],
+      "claims": [],
+      "importance_score": 42,
+      "coverage_score": 2,
+      "originality_score": 10,
+      "significance_score": 12,
+      "freshness_score": 10,
+      "source_trust_score": 8,
+      "headline": "Tomb Raider: Legacy of Atlantis Gameplay Sparks Mixed Reaction",
+      "summary": "A new preview of Tomb Raider: Legacy of Atlantis shows impressive visuals but draws criticism for animation glitches, motion blur, and weak enemy AI.",
+      "published_at": "2026-12-24T19:45:00+06:00",
+      "selected_at": "2026-12-24T15:34:47.772420+00:00",
+      "status": "published",
+      "message_id": 1355,
+      "published_versions": [
+        {
+          "published_at": "2026-12-24T15:34:47.772420+00:00",
+          "headline": "Tomb Raider: Legacy of Atlantis Gameplay Sparks Mixed Reaction",
+          "claims": []
+        }
+      ]
+    },
+    "evt_42210afa56f464": {
+      "event_id": "evt_42210afa56f464",
+      "event_key": "gran turismo ai image controversy",
+      "event_subject": "Gran Turismo AI‑generated anniversary image controversy",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "gran turismo ai image controversy",
+        "subject": "Gran Turismo AI‑generated anniversary image controversy",
+        "event_type": "other",
+        "action": "report",
+        "status": "published",
+        "modality": "unknown",
+        "game": "Gran Turismo",
+        "franchise": "Gran Turismo",
+        "institution": "Polyphony Digital",
+        "target": "players",
+        "platforms": [],
+        "topic": "AI art"
+      },
+      "sources": [
+        "Push Square"
+      ],
+      "event_sources": [
+        "Push Square"
+      ],
+      "claims": [],
+      "importance_score": 40,
+      "coverage_score": 2,
+      "originality_score": 10,
+      "significance_score": 10,
+      "freshness_score": 10,
+      "source_trust_score": 8,
+      "headline": "Gran Turismo Creator Kaz Yamauchi Faces Backlash Over AI‑Generated Anniversary Image",
+      "summary": "Kaz Yamauchi posted an AI‑altered Christmas card for Gran Turismo's 29th anniversary, prompting fan criticism and a swift replacement of the image.",
+      "published_at": "2026-12-24T19:00:00+06:00",
+      "selected_at": "2026-12-24T15:34:53.252198+00:00",
+      "status": "published",
+      "message_id": 1356,
+      "published_versions": [
+        {
+          "published_at": "2026-12-24T15:34:53.252198+00:00",
+          "headline": "Gran Turismo Creator Kaz Yamauchi Faces Backlash Over AI‑Generated Anniversary Image",
+          "claims": []
+        }
+      ]
+    },
+    "evt_038078176291ef": {
+      "event_id": "evt_038078176291ef",
+      "event_key": "japan charts nintendo q4 2026",
+      "event_subject": "Nintendo Japan sales charts Q4 2026",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "japan charts nintendo q4 2026",
+        "subject": "Nintendo Japan sales charts Q4 2026",
+        "event_type": "other",
+        "action": "report",
+        "status": "reported",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Nintendo",
+        "target": "industry",
+        "platforms": [],
+        "topic": "chart performance"
+      },
+      "sources": [
+        "Nintendo Life"
+      ],
+      "event_sources": [
+        "Nintendo Life"
+      ],
+      "claims": [],
+      "importance_score": 38,
+      "coverage_score": 2,
+      "originality_score": 10,
+      "significance_score": 8,
+      "freshness_score": 10,
+      "source_trust_score": 8,
+      "headline": "Nintendo Switch Leads Japanese Charts as Year‑End Approaches",
+      "summary": "Weekly Japanese sales charts show Rhythm Heaven Groove atop, Switch 2 outselling rivals, while Zelda: Ocarina of Time passes 750,000 copies.",
+      "published_at": "2026-12-24T21:00:00+06:00",
+      "selected_at": "2026-12-24T15:34:58.550060+00:00",
+      "status": "published",
+      "message_id": 1357,
+      "published_versions": [
+        {
+          "published_at": "2026-12-24T15:34:58.550060+00:00",
+          "headline": "Nintendo Switch Leads Japanese Charts as Year‑End Approaches",
+          "claims": []
+        }
+      ]
+    },
+    "evt_c5c89c84a87a8f": {
+      "event_id": "evt_c5c89c84a87a8f",
+      "event_key": "ps plus catalog update",
+      "event_subject": "PlayStation Plus game catalog",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "ps plus catalog update",
+        "subject": "PlayStation Plus game catalog",
+        "event_type": "other",
+        "action": "listing",
+        "status": "current",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Sony Interactive Entertainment",
+        "target": "subscribers",
+        "platforms": [
+          "PS5",
+          "PS4"
+        ],
+        "topic": "catalog list"
+      },
+      "sources": [
+        "Push Square"
+      ],
+      "event_sources": [
+        "Push Square"
+      ],
+      "claims": [],
+      "importance_score": 37,
+      "coverage_score": 2,
+      "originality_score": 10,
+      "significance_score": 7,
+      "freshness_score": 10,
+      "source_trust_score": 8,
+      "headline": "PlayStation Plus Catalog Updated with 16 New PS5 and PS4 Games",
+      "summary": "The latest PS Plus catalog now lists 16 fresh PS5 and PS4 titles, with upcoming additions and departure dates clearly detailed for all subscription tiers.",
+      "published_at": "2026-12-24T20:15:00+06:00",
+      "selected_at": "2026-12-24T15:35:04.340062+00:00",
+      "status": "published",
+      "message_id": 1358,
+      "published_versions": [
+        {
+          "published_at": "2026-12-24T15:35:04.340062+00:00",
+          "headline": "PlayStation Plus Catalog Updated with 16 New PS5 and PS4 Games",
+          "claims": []
+        }
+      ]
+    },
+    "evt_256a563ffc7639": {
+      "event_id": "evt_256a563ffc7639",
+      "event_key": "ace combat soundtrack festival",
+      "event_subject": "Ace Combat Soundtrack Live Festival",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "ace combat soundtrack festival",
+        "subject": "Ace Combat Soundtrack Live Festival",
+        "event_type": "other",
+        "action": "announcement",
+        "status": "confirmed",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "Ace Combat",
+        "institution": "Bandai Namco",
+        "target": "fans",
+        "platforms": [],
+        "topic": "music festival"
+      },
+      "sources": [
+        "Push Square"
+      ],
+      "event_sources": [
+        "Push Square"
+      ],
+      "claims": [],
+      "importance_score": 35,
+      "coverage_score": 2,
+      "originality_score": 10,
+      "significance_score": 5,
+      "freshness_score": 10,
+      "source_trust_score": 8,
+      "headline": "Bandai Namco Unveils Live Music Fest Celebrating Ace Combat’s Iconic Soundtracks",
+      "summary": "Bandai Namco released a YouTube live‑music video showcasing scores from the series, from the original PS1 Air Combat to Ace Combat 8: Wings of Theve.",
+      "published_at": "2026-12-24T21:00:00+06:00",
+      "selected_at": "2026-12-24T15:35:09.778047+00:00",
+      "status": "published",
+      "message_id": 1359,
+      "published_versions": [
+        {
+          "published_at": "2026-12-24T15:35:09.778047+00:00",
+          "headline": "Bandai Namco Unveils Live Music Fest Celebrating Ace Combat’s Iconic Soundtracks",
+          "claims": []
+        }
+      ]
+    },
+    "evt_11eb89f7faa629": {
+      "event_id": "evt_11eb89f7faa629",
+      "event_key": "jumanji open world feature",
+      "event_subject": "Jumanji Open World",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "jumanji open world feature",
+        "subject": "Jumanji Open World",
+        "event_type": "other",
+        "action": "interview",
+        "status": "upcoming",
+        "modality": "unknown",
+        "game": "Jumanji Open World",
+        "franchise": "Jumanji",
+        "institution": "Warner Bros. Games",
+        "target": "players",
+        "platforms": [],
+        "topic": "actor Alex Wolff"
+      },
+      "sources": [
+        "Polygon"
+      ],
+      "event_sources": [
+        "Polygon"
+      ],
+      "claims": [],
+      "importance_score": 35,
+      "coverage_score": 2,
+      "originality_score": 10,
+      "significance_score": 5,
+      "freshness_score": 10,
+      "source_trust_score": 8,
+      "headline": "Alex Wolff Takes Chess Seriously for Jumanji: Open World Tie‑In",
+      "summary": "Actor Alex Wolff admits he’s studying chess intensely while promoting the upcoming Jumanji: Open World game, despite his modest skill level.",
+      "published_at": "2026-12-24T20:00:17+06:00",
+      "selected_at": "2026-12-24T15:35:15.274170+00:00",
+      "status": "published",
+      "message_id": 1360,
+      "published_versions": [
+        {
+          "published_at": "2026-12-24T15:35:15.274170+00:00",
+          "headline": "Alex Wolff Takes Chess Seriously for Jumanji: Open World Tie‑In",
+          "claims": []
+        }
+      ]
+    },
+    "evt_570a39168d190f": {
+      "event_id": "evt_570a39168d190f",
+      "event_key": "ocarina of time music feature",
+      "event_subject": "Making music with Ocarina of Time",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "ocarina of time music feature",
+        "subject": "Making music with Ocarina of Time",
+        "event_type": "other",
+        "action": "tutorial",
+        "status": "published",
+        "modality": "unknown",
+        "game": "The Legend of Zelda: Ocarina of Time",
+        "franchise": "The Legend of Zelda",
+        "institution": "Nintendo",
+        "target": "players",
+        "platforms": [],
+        "topic": "music creation"
+      },
+      "sources": [
+        "Nintendo Life"
+      ],
+      "event_sources": [
+        "Nintendo Life"
+      ],
+      "claims": [],
+      "importance_score": 34,
+      "coverage_score": 2,
+      "originality_score": 10,
+      "significance_score": 4,
+      "freshness_score": 10,
+      "source_trust_score": 8,
+      "headline": "Fans Craft Iconic Film Themes Using Ocarina of Time and Zelda Notes",
+      "summary": "Players experiment with in‑game ocarina, the Zelda Notes app, and real instruments to recreate famous movie and game melodies this holiday season.",
+      "published_at": "2026-12-24T19:00:00+06:00",
+      "selected_at": "2026-12-24T15:35:20.881308+00:00",
+      "status": "published",
+      "message_id": 1361,
+      "published_versions": [
+        {
+          "published_at": "2026-12-24T15:35:20.881308+00:00",
+          "headline": "Fans Craft Iconic Film Themes Using Ocarina of Time and Zelda Notes",
+          "claims": []
+        }
+      ]
+    },
+    "evt_186cb57be60cb0": {
+      "event_id": "evt_186cb57be60cb0",
+      "event_key": "wish upon a llama update critique",
+      "event_subject": "Wish Upon a Llama update critique",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "wish upon a llama update critique",
+        "subject": "Wish Upon a Llama update critique",
+        "event_type": "other",
+        "action": "opinion",
+        "status": "published",
+        "modality": "unknown",
+        "game": "Wish Upon a Llama",
+        "franchise": "Wish Upon a Llama",
+        "institution": "Siliconera",
+        "target": "players",
+        "platforms": [],
+        "topic": "game balance"
+      },
+      "sources": [
+        "Siliconera"
+      ],
+      "event_sources": [
+        "Siliconera"
+      ],
+      "claims": [],
+      "importance_score": 31,
+      "coverage_score": 2,
+      "originality_score": 8,
+      "significance_score": 5,
+      "freshness_score": 10,
+      "source_trust_score": 6,
+      "headline": "Wish Upon a Llama Needs UI Overhaul to Unlock Its Potential",
+      "summary": "Millionhare Studios' animal‑breeding life sim suffers from confusing UI and shallow interactions, especially on the Switch, hindering player enjoyment.",
+      "published_at": "2026-12-24T20:00:00+06:00",
+      "selected_at": "2026-12-24T15:35:26.480450+00:00",
+      "status": "published",
+      "message_id": 1362,
+      "published_versions": [
+        {
+          "published_at": "2026-12-24T15:35:26.480450+00:00",
+          "headline": "Wish Upon a Llama Needs UI Overhaul to Unlock Its Potential",
+          "claims": []
         }
       ]
     }
@@ -241581,50 +242129,45 @@
     "evt_a6b4b8fe51b194": {
       "event_id": "evt_a6b4b8fe51b194",
       "event_key": "gta6 release",
-      "event_subject": "Grand Theft Auto 6",
-      "event_type": "other",
+      "event_subject": "Grand Theft Auto VI",
+      "event_type": "release",
       "event_frame": {
         "event_key": "gta6 release",
-        "subject": "Grand Theft Auto 6",
-        "event_type": "other",
-        "action": "list",
-        "status": "published",
+        "subject": "Grand Theft Auto VI",
+        "event_type": "release",
+        "action": "guide",
+        "status": "upcoming",
         "modality": "unknown",
-        "game": "Grand Theft Auto 6",
+        "game": "Grand Theft Auto VI",
         "franchise": "Grand Theft Auto",
-        "institution": "",
+        "institution": "Rockstar Games",
         "target": "players",
         "platforms": [
-          "PC",
           "PS5",
-          "Xbox Series X"
+          "Xbox Series X",
+          "PC"
         ],
-        "topic": "cheat codes"
+        "topic": "advanced tracker cars"
       },
       "modality": "unknown",
-      "topic": "cheat codes",
-      "institution": "",
+      "topic": "advanced tracker cars",
+      "institution": "Rockstar Games",
       "sources": [
-        "Polygon",
-        "GamesRadar+",
-        "GameSpot",
-        "Insider Gaming",
-        "VGC",
-        "Kotaku"
+        "Insider Gaming"
       ],
-      "source_count": 6,
-      "independent_source_count": 6,
+      "source_count": 1,
+      "independent_source_count": 1,
       "claims": [],
-      "importance_score": 67,
+      "importance_score": 77,
       "score_breakdown": {
-        "significance": 22,
-        "coverage": 17,
-        "originality": 8,
+        "significance": 42,
+        "coverage": 2,
+        "originality": 13,
         "freshness": 10,
         "source_trust": 10,
-        "total": 67
+        "total": 77
       },
-      "last_seen": "2026-12-18T01:02:15.842641+06:00"
+      "last_seen": "2026-12-24T21:26:40.635587+06:00"
     },
     "evt_bf5720be01c384": {
       "event_id": "evt_bf5720be01c384",
@@ -297789,18 +298332,1028 @@
         "total": 39
       },
       "last_seen": "2026-12-24T13:12:47.320144+06:00"
+    },
+    "evt_3527ec93d451fd": {
+      "event_id": "evt_3527ec93d451fd",
+      "event_key": "valve ecosystem analysis",
+      "event_subject": "Valve ecosystem analysis",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "valve ecosystem analysis",
+        "subject": "Valve ecosystem analysis",
+        "event_type": "other",
+        "action": "opinion",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "PC Gamer",
+        "target": "readers",
+        "platforms": [],
+        "topic": "hardware/software integration"
+      },
+      "modality": "unknown",
+      "topic": "hardware/software integration",
+      "institution": "PC Gamer",
+      "sources": [
+        "PC Gamer"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 45,
+      "score_breakdown": {
+        "significance": 15,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 45
+      },
+      "last_seen": "2026-12-24T21:26:40.635612+06:00"
+    },
+    "evt_c2a15e1ed5fbd3": {
+      "event_id": "evt_c2a15e1ed5fbd3",
+      "event_key": "call of duty modern warfare 4 sales controversy",
+      "event_subject": "Call of Duty: Modern Warfare 4 sales controversy",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "call of duty modern warfare 4 sales controversy",
+        "subject": "Call of Duty: Modern Warfare 4 sales controversy",
+        "event_type": "other",
+        "action": "report",
+        "status": "unconfirmed",
+        "modality": "unknown",
+        "game": "Call of Duty: Modern Warfare 4",
+        "franchise": "Call of Duty",
+        "institution": "Activision",
+        "target": "industry",
+        "platforms": [],
+        "topic": "sales figures"
+      },
+      "modality": "unknown",
+      "topic": "sales figures",
+      "institution": "Activision",
+      "sources": [
+        "Push Square"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 44,
+      "score_breakdown": {
+        "significance": 14,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 44
+      },
+      "last_seen": "2026-12-24T21:26:40.635618+06:00"
+    },
+    "evt_40830ca5e2f50b": {
+      "event_id": "evt_40830ca5e2f50b",
+      "event_key": "sims run remake announcement",
+      "event_subject": "The Simpsons: Hit & Run remake",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "sims run remake announcement",
+        "subject": "The Simpsons: Hit & Run remake",
+        "event_type": "other",
+        "action": "announcement",
+        "status": "upcoming",
+        "modality": "unknown",
+        "game": "The Simpsons: Hit & Run",
+        "franchise": "The Simpsons",
+        "institution": "Activision",
+        "target": "players",
+        "platforms": [],
+        "topic": "remake details"
+      },
+      "modality": "unknown",
+      "topic": "remake details",
+      "institution": "Activision",
+      "sources": [
+        "VGC"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 46,
+      "score_breakdown": {
+        "significance": 12,
+        "coverage": 2,
+        "originality": 12,
+        "freshness": 10,
+        "source_trust": 10,
+        "total": 46
+      },
+      "last_seen": "2026-12-24T21:26:40.635622+06:00"
+    },
+    "evt_198d56534c66a8": {
+      "event_id": "evt_198d56534c66a8",
+      "event_key": "activision modern warfare 4 sales statement",
+      "event_subject": "Activision statement on Modern Warfare 4 sales",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "activision modern warfare 4 sales statement",
+        "subject": "Activision statement on Modern Warfare 4 sales",
+        "event_type": "other",
+        "action": "release",
+        "status": "confirmed",
+        "modality": "unknown",
+        "game": "Call of Duty: Modern Warfare 4",
+        "franchise": "Call of Duty",
+        "institution": "Activision",
+        "target": "media",
+        "platforms": [],
+        "topic": "sales performance"
+      },
+      "modality": "unknown",
+      "topic": "sales performance",
+      "institution": "Activision",
+      "sources": [
+        "Pure Xbox"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 42,
+      "score_breakdown": {
+        "significance": 12,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 42
+      },
+      "last_seen": "2026-12-24T21:26:40.635627+06:00"
+    },
+    "evt_1e5692cbd6f02b": {
+      "event_id": "evt_1e5692cbd6f02b",
+      "event_key": "tomb raider legacy of atlantis gameplay preview",
+      "event_subject": "Tomb Raider: Legacy of Atlantis gameplay preview",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "tomb raider legacy of atlantis gameplay preview",
+        "subject": "Tomb Raider: Legacy of Atlantis gameplay preview",
+        "event_type": "other",
+        "action": "video release",
+        "status": "published",
+        "modality": "unknown",
+        "game": "Tomb Raider: Legacy of Atlantis",
+        "franchise": "Tomb Raider",
+        "institution": "Crystal Dynamics",
+        "target": "players",
+        "platforms": [],
+        "topic": "mixed reception"
+      },
+      "modality": "unknown",
+      "topic": "mixed reception",
+      "institution": "Crystal Dynamics",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 42,
+      "score_breakdown": {
+        "significance": 12,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 42
+      },
+      "last_seen": "2026-12-24T21:26:40.635631+06:00"
+    },
+    "evt_6d3ce254b30dcb": {
+      "event_id": "evt_6d3ce254b30dcb",
+      "event_key": "avengers doomsday release",
+      "event_subject": "Avengers: Doomsday",
+      "event_type": "release",
+      "event_frame": {
+        "event_key": "avengers doomsday release",
+        "subject": "Avengers: Doomsday",
+        "event_type": "release",
+        "action": "feature",
+        "status": "upcoming",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "Avengers",
+        "institution": "Marvel Studios",
+        "target": "audience",
+        "platforms": [],
+        "topic": "Cyclops portrayal"
+      },
+      "modality": "unknown",
+      "topic": "Cyclops portrayal",
+      "institution": "Marvel Studios",
+      "sources": [
+        "Polygon"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 40,
+      "score_breakdown": {
+        "significance": 10,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 40
+      },
+      "last_seen": "2026-12-24T21:26:40.635635+06:00"
+    },
+    "evt_42210afa56f464": {
+      "event_id": "evt_42210afa56f464",
+      "event_key": "gran turismo ai image controversy",
+      "event_subject": "Gran Turismo AI‑generated anniversary image controversy",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "gran turismo ai image controversy",
+        "subject": "Gran Turismo AI‑generated anniversary image controversy",
+        "event_type": "other",
+        "action": "report",
+        "status": "published",
+        "modality": "unknown",
+        "game": "Gran Turismo",
+        "franchise": "Gran Turismo",
+        "institution": "Polyphony Digital",
+        "target": "players",
+        "platforms": [],
+        "topic": "AI art"
+      },
+      "modality": "unknown",
+      "topic": "AI art",
+      "institution": "Polyphony Digital",
+      "sources": [
+        "Push Square"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 40,
+      "score_breakdown": {
+        "significance": 10,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 40
+      },
+      "last_seen": "2026-12-24T21:26:40.635639+06:00"
+    },
+    "evt_18471dbdf9e8ae": {
+      "event_id": "evt_18471dbdf9e8ae",
+      "event_key": "video game movies 2026 review",
+      "event_subject": "Video game movies 2026 review",
+      "event_type": "review",
+      "event_frame": {
+        "event_key": "video game movies 2026 review",
+        "subject": "Video game movies 2026 review",
+        "event_type": "review",
+        "action": "analysis",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "GamesRadar+",
+        "target": "readers",
+        "platforms": [],
+        "topic": "adaptations"
+      },
+      "modality": "unknown",
+      "topic": "adaptations",
+      "institution": "GamesRadar+",
+      "sources": [
+        "GamesRadar+"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 36,
+      "score_breakdown": {
+        "significance": 10,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 36
+      },
+      "last_seen": "2026-12-24T21:26:40.635643+06:00"
+    },
+    "evt_113a7a91d2e2f7": {
+      "event_id": "evt_113a7a91d2e2f7",
+      "event_key": "zeverland early access launch",
+      "event_subject": "Zeverland Early Access launch",
+      "event_type": "release",
+      "event_frame": {
+        "event_key": "zeverland early access launch",
+        "subject": "Zeverland Early Access launch",
+        "event_type": "release",
+        "action": "announcement",
+        "status": "upcoming",
+        "modality": "unknown",
+        "game": "Zeverland",
+        "franchise": "Zeverland",
+        "institution": "Zeverland Studios",
+        "target": "players",
+        "platforms": [
+          "PC"
+        ],
+        "topic": "early access"
+      },
+      "modality": "unknown",
+      "topic": "early access",
+      "institution": "Zeverland Studios",
+      "sources": [
+        "Gematsu"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 42,
+      "score_breakdown": {
+        "significance": 8,
+        "coverage": 2,
+        "originality": 12,
+        "freshness": 10,
+        "source_trust": 10,
+        "total": 42
+      },
+      "last_seen": "2026-12-24T21:26:40.635647+06:00"
+    },
+    "evt_038078176291ef": {
+      "event_id": "evt_038078176291ef",
+      "event_key": "japan charts nintendo q4 2026",
+      "event_subject": "Nintendo Japan sales charts Q4 2026",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "japan charts nintendo q4 2026",
+        "subject": "Nintendo Japan sales charts Q4 2026",
+        "event_type": "other",
+        "action": "report",
+        "status": "reported",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Nintendo",
+        "target": "industry",
+        "platforms": [],
+        "topic": "chart performance"
+      },
+      "modality": "unknown",
+      "topic": "chart performance",
+      "institution": "Nintendo",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 38,
+      "score_breakdown": {
+        "significance": 8,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 38
+      },
+      "last_seen": "2026-12-24T21:26:40.635650+06:00"
+    },
+    "evt_c5c89c84a87a8f": {
+      "event_id": "evt_c5c89c84a87a8f",
+      "event_key": "ps plus catalog update",
+      "event_subject": "PlayStation Plus game catalog",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "ps plus catalog update",
+        "subject": "PlayStation Plus game catalog",
+        "event_type": "other",
+        "action": "listing",
+        "status": "current",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Sony Interactive Entertainment",
+        "target": "subscribers",
+        "platforms": [
+          "PS5",
+          "PS4"
+        ],
+        "topic": "catalog list"
+      },
+      "modality": "unknown",
+      "topic": "catalog list",
+      "institution": "Sony Interactive Entertainment",
+      "sources": [
+        "Push Square"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 37,
+      "score_breakdown": {
+        "significance": 7,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 37
+      },
+      "last_seen": "2026-12-24T21:26:40.635653+06:00"
+    },
+    "evt_9ebf5d3afaac0a": {
+      "event_id": "evt_9ebf5d3afaac0a",
+      "event_key": "insider gaming aaa 2026",
+      "event_subject": "Insider Gaming Best Action‑Adventure 2026",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "insider gaming aaa 2026",
+        "subject": "Insider Gaming Best Action‑Adventure 2026",
+        "event_type": "other",
+        "action": "ranking",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Insider Gaming",
+        "target": "readers",
+        "platforms": [],
+        "topic": "year‑end awards"
+      },
+      "modality": "unknown",
+      "topic": "year‑end awards",
+      "institution": "Insider Gaming",
+      "sources": [
+        "Insider Gaming"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 40,
+      "score_breakdown": {
+        "significance": 6,
+        "coverage": 2,
+        "originality": 12,
+        "freshness": 10,
+        "source_trust": 10,
+        "total": 40
+      },
+      "last_seen": "2026-12-24T21:26:40.635657+06:00"
+    },
+    "evt_af775023615672": {
+      "event_id": "evt_af775023615672",
+      "event_key": "raiden i ii dx collection announcement",
+      "event_subject": "Raiden I·II·DX Collection announcement",
+      "event_type": "announcement",
+      "event_frame": {
+        "event_key": "raiden i ii dx collection announcement",
+        "subject": "Raiden I·II·DX Collection announcement",
+        "event_type": "announcement",
+        "action": "reveal",
+        "status": "confirmed",
+        "modality": "unknown",
+        "game": "Raiden I·II·DX Collection",
+        "franchise": "Raiden",
+        "institution": "MOSS",
+        "target": "players",
+        "platforms": [],
+        "topic": "collection details"
+      },
+      "modality": "unknown",
+      "topic": "collection details",
+      "institution": "MOSS",
+      "sources": [
+        "Gematsu"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 40,
+      "score_breakdown": {
+        "significance": 6,
+        "coverage": 2,
+        "originality": 12,
+        "freshness": 10,
+        "source_trust": 10,
+        "total": 40
+      },
+      "last_seen": "2026-12-24T21:26:40.635660+06:00"
+    },
+    "evt_0bdade28e87ba5": {
+      "event_id": "evt_0bdade28e87ba5",
+      "event_key": "forza horizon 6 rank discussion",
+      "event_subject": "Forza Horizon 6 ranking discussion",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "forza horizon 6 rank discussion",
+        "subject": "Forza Horizon 6 ranking discussion",
+        "event_type": "other",
+        "action": "discussion",
+        "status": "ongoing",
+        "modality": "unknown",
+        "game": "Forza Horizon 6",
+        "franchise": "Forza",
+        "institution": "Playground Games",
+        "target": "players",
+        "platforms": [],
+        "topic": "series ranking"
+      },
+      "modality": "unknown",
+      "topic": "series ranking",
+      "institution": "Playground Games",
+      "sources": [
+        "Pure Xbox"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 36,
+      "score_breakdown": {
+        "significance": 6,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 36
+      },
+      "last_seen": "2026-12-24T21:26:40.635664+06:00"
+    },
+    "evt_ffc9bd0d66f3a1": {
+      "event_id": "evt_ffc9bd0d66f3a1",
+      "event_key": "famitsu weekly sales 2026 12 14 20",
+      "event_subject": "Famitsu weekly sales report 12/14‑20 2026",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "famitsu weekly sales 2026 12 14 20",
+        "subject": "Famitsu weekly sales report 12/14‑20 2026",
+        "event_type": "other",
+        "action": "report",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Famitsu",
+        "target": "industry",
+        "platforms": [],
+        "topic": "physical software sales"
+      },
+      "modality": "unknown",
+      "topic": "physical software sales",
+      "institution": "Famitsu",
+      "sources": [
+        "Gematsu"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 39,
+      "score_breakdown": {
+        "significance": 5,
+        "coverage": 2,
+        "originality": 12,
+        "freshness": 10,
+        "source_trust": 10,
+        "total": 39
+      },
+      "last_seen": "2026-12-24T21:26:40.635668+06:00"
+    },
+    "evt_256a563ffc7639": {
+      "event_id": "evt_256a563ffc7639",
+      "event_key": "ace combat soundtrack festival",
+      "event_subject": "Ace Combat Soundtrack Live Festival",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "ace combat soundtrack festival",
+        "subject": "Ace Combat Soundtrack Live Festival",
+        "event_type": "other",
+        "action": "announcement",
+        "status": "confirmed",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "Ace Combat",
+        "institution": "Bandai Namco",
+        "target": "fans",
+        "platforms": [],
+        "topic": "music festival"
+      },
+      "modality": "unknown",
+      "topic": "music festival",
+      "institution": "Bandai Namco",
+      "sources": [
+        "Push Square"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 35,
+      "score_breakdown": {
+        "significance": 5,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 35
+      },
+      "last_seen": "2026-12-24T21:26:40.635671+06:00"
+    },
+    "evt_11eb89f7faa629": {
+      "event_id": "evt_11eb89f7faa629",
+      "event_key": "jumanji open world feature",
+      "event_subject": "Jumanji Open World",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "jumanji open world feature",
+        "subject": "Jumanji Open World",
+        "event_type": "other",
+        "action": "interview",
+        "status": "upcoming",
+        "modality": "unknown",
+        "game": "Jumanji Open World",
+        "franchise": "Jumanji",
+        "institution": "Warner Bros. Games",
+        "target": "players",
+        "platforms": [],
+        "topic": "actor Alex Wolff"
+      },
+      "modality": "unknown",
+      "topic": "actor Alex Wolff",
+      "institution": "Warner Bros. Games",
+      "sources": [
+        "Polygon"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 35,
+      "score_breakdown": {
+        "significance": 5,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 35
+      },
+      "last_seen": "2026-12-24T21:26:40.635675+06:00"
+    },
+    "evt_a84a8cc0b6940c": {
+      "event_id": "evt_a84a8cc0b6940c",
+      "event_key": "fable rpg design philosophy",
+      "event_subject": "Fable RPG design philosophy",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "fable rpg design philosophy",
+        "subject": "Fable RPG design philosophy",
+        "event_type": "other",
+        "action": "opinion",
+        "status": "published",
+        "modality": "unknown",
+        "game": "Fable",
+        "franchise": "Fable",
+        "institution": "Playground Games",
+        "target": "players",
+        "platforms": [],
+        "topic": "player freedom"
+      },
+      "modality": "unknown",
+      "topic": "player freedom",
+      "institution": "Playground Games",
+      "sources": [
+        "GamesRadar+"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 31,
+      "score_breakdown": {
+        "significance": 5,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 31
+      },
+      "last_seen": "2026-12-24T21:26:40.635678+06:00"
+    },
+    "evt_0bfe86528a20a9": {
+      "event_id": "evt_0bfe86528a20a9",
+      "event_key": "prove youre human development",
+      "event_subject": "Prove You're Human",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "prove youre human development",
+        "subject": "Prove You're Human",
+        "event_type": "other",
+        "action": "announcement",
+        "status": "confirmed",
+        "modality": "unknown",
+        "game": "Prove You're Human",
+        "franchise": "Prove You're Human",
+        "institution": "Black Tabby",
+        "target": "players",
+        "platforms": [],
+        "topic": "indie sci‑fi game"
+      },
+      "modality": "unknown",
+      "topic": "indie sci‑fi game",
+      "institution": "Black Tabby",
+      "sources": [
+        "GamesRadar+"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 31,
+      "score_breakdown": {
+        "significance": 5,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 31
+      },
+      "last_seen": "2026-12-24T21:26:40.635681+06:00"
+    },
+    "evt_186cb57be60cb0": {
+      "event_id": "evt_186cb57be60cb0",
+      "event_key": "wish upon a llama update critique",
+      "event_subject": "Wish Upon a Llama update critique",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "wish upon a llama update critique",
+        "subject": "Wish Upon a Llama update critique",
+        "event_type": "other",
+        "action": "opinion",
+        "status": "published",
+        "modality": "unknown",
+        "game": "Wish Upon a Llama",
+        "franchise": "Wish Upon a Llama",
+        "institution": "Siliconera",
+        "target": "players",
+        "platforms": [],
+        "topic": "game balance"
+      },
+      "modality": "unknown",
+      "topic": "game balance",
+      "institution": "Siliconera",
+      "sources": [
+        "Siliconera"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 31,
+      "score_breakdown": {
+        "significance": 5,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 31
+      },
+      "last_seen": "2026-12-24T21:26:40.635684+06:00"
+    },
+    "evt_570a39168d190f": {
+      "event_id": "evt_570a39168d190f",
+      "event_key": "ocarina of time music feature",
+      "event_subject": "Making music with Ocarina of Time",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "ocarina of time music feature",
+        "subject": "Making music with Ocarina of Time",
+        "event_type": "other",
+        "action": "tutorial",
+        "status": "published",
+        "modality": "unknown",
+        "game": "The Legend of Zelda: Ocarina of Time",
+        "franchise": "The Legend of Zelda",
+        "institution": "Nintendo",
+        "target": "players",
+        "platforms": [],
+        "topic": "music creation"
+      },
+      "modality": "unknown",
+      "topic": "music creation",
+      "institution": "Nintendo",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 34,
+      "score_breakdown": {
+        "significance": 4,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 34
+      },
+      "last_seen": "2026-12-24T21:26:40.635688+06:00"
+    },
+    "evt_7c20434659cc98": {
+      "event_id": "evt_7c20434659cc98",
+      "event_key": "mickey mouse christmas special review",
+      "event_subject": "Mickey Mouse Christmas Special review",
+      "event_type": "review",
+      "event_frame": {
+        "event_key": "mickey mouse christmas special review",
+        "subject": "Mickey Mouse Christmas Special review",
+        "event_type": "review",
+        "action": "analysis",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "Mickey Mouse",
+        "institution": "Disney",
+        "target": "viewers",
+        "platforms": [],
+        "topic": "holiday special"
+      },
+      "modality": "unknown",
+      "topic": "holiday special",
+      "institution": "Disney",
+      "sources": [
+        "Polygon"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 34,
+      "score_breakdown": {
+        "significance": 4,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 34
+      },
+      "last_seen": "2026-12-24T21:26:40.635691+06:00"
+    },
+    "evt_ef4842adf53dba": {
+      "event_id": "evt_ef4842adf53dba",
+      "event_key": "forza horizon 6 sotoyama location",
+      "event_subject": "Sotoyama Ski Resort location in Forza Horizon 6",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "forza horizon 6 sotoyama location",
+        "subject": "Sotoyama Ski Resort location in Forza Horizon 6",
+        "event_type": "other",
+        "action": "location guide",
+        "status": "available",
+        "modality": "unknown",
+        "game": "Forza Horizon 6",
+        "franchise": "Forza",
+        "institution": "Playground Games",
+        "target": "players",
+        "platforms": [],
+        "topic": "in‑game location"
+      },
+      "modality": "unknown",
+      "topic": "in‑game location",
+      "institution": "Playground Games",
+      "sources": [
+        "Polygon"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 34,
+      "score_breakdown": {
+        "significance": 4,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 34
+      },
+      "last_seen": "2026-12-24T21:26:40.635695+06:00"
+    },
+    "evt_e7ed07f23d1c65": {
+      "event_id": "evt_e7ed07f23d1c65",
+      "event_key": "charlie brown christmas streaming guide",
+      "event_subject": "Charlie Brown Christmas streaming guide",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "charlie brown christmas streaming guide",
+        "subject": "Charlie Brown Christmas streaming guide",
+        "event_type": "other",
+        "action": "location guide",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "Peanuts",
+        "institution": "Apple TV",
+        "target": "viewers",
+        "platforms": [],
+        "topic": "streaming locations"
+      },
+      "modality": "unknown",
+      "topic": "streaming locations",
+      "institution": "Apple TV",
+      "sources": [
+        "Polygon"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 33,
+      "score_breakdown": {
+        "significance": 3,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 33
+      },
+      "last_seen": "2026-12-24T21:26:40.635698+06:00"
+    },
+    "evt_94f94bf2407d94": {
+      "event_id": "evt_94f94bf2407d94",
+      "event_key": "doom god emperor status commentary",
+      "event_subject": "Doom God Emperor status commentary",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "doom god emperor status commentary",
+        "subject": "Doom God Emperor status commentary",
+        "event_type": "other",
+        "action": "opinion",
+        "status": "published",
+        "modality": "unknown",
+        "game": "Doom",
+        "franchise": "Doom",
+        "institution": "id Software",
+        "target": "players",
+        "platforms": [],
+        "topic": "franchise lore"
+      },
+      "modality": "unknown",
+      "topic": "franchise lore",
+      "institution": "id Software",
+      "sources": [
+        "GamesRadar+"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 29,
+      "score_breakdown": {
+        "significance": 3,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 29
+      },
+      "last_seen": "2026-12-24T21:26:40.635702+06:00"
+    },
+    "evt_ad92fc39fd0349": {
+      "event_id": "evt_ad92fc39fd0349",
+      "event_key": "silver palace voice actors reveal",
+      "event_subject": "Silver Palace (Munin & Hugin) voice actors",
+      "event_type": "reveal",
+      "event_frame": {
+        "event_key": "silver palace voice actors reveal",
+        "subject": "Silver Palace (Munin & Hugin) voice actors",
+        "event_type": "reveal",
+        "action": "announcement",
+        "status": "confirmed",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Siliconera",
+        "target": "players",
+        "platforms": [],
+        "topic": "voice casting"
+      },
+      "modality": "unknown",
+      "topic": "voice casting",
+      "institution": "Siliconera",
+      "sources": [
+        "Siliconera"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 29,
+      "score_breakdown": {
+        "significance": 3,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 29
+      },
+      "last_seen": "2026-12-24T21:26:40.635706+06:00"
     }
   },
   "posted_event_ids": [
-    "evt_fdd063159ac3d3",
-    "evt_74d24bea461c29",
-    "evt_7b8abed29379c2",
-    "evt_e0f6441c94c3ac",
-    "evt_8a586f20a48bd7",
-    "evt_e5d7539e4422dd",
-    "evt_37c4ee5fc9814c",
-    "evt_065ec33f7cfccc",
-    "evt_190ca9588b0622",
     "evt_d596dddfbcf995",
     "evt_8cddeeed2775b1",
     "evt_a6bc11735a1965",
@@ -298291,10 +299844,18 @@
     "evt_5b8a165558580b",
     "evt_900cc38d770379",
     "evt_ef4bdac006c5df",
-    "evt_de3aa6743a9ec6"
+    "evt_de3aa6743a9ec6",
+    "evt_a6b4b8fe51b194",
+    "evt_1e5692cbd6f02b",
+    "evt_42210afa56f464",
+    "evt_038078176291ef",
+    "evt_c5c89c84a87a8f",
+    "evt_256a563ffc7639",
+    "evt_11eb89f7faa629",
+    "evt_570a39168d190f",
+    "evt_186cb57be60cb0"
   ],
   "recent_titles": [
-    "major publishers adopt accessible games initiative tags across digital stores",
     "elder scrolls vi sentinel still over two years from launch report says",
     "nintendo faces new cartridge crisis as major rom supplier exits",
     "steam overhauls pre release review checklist amid surge in submissions",
@@ -298694,10 +300255,19 @@
     "xbox highlights 2026 disc to digital mythic achievements custom startup animations",
     "level 5 delays inazuma eleven re beyond 2026 window",
     "brotato workshop suspended over ai created malicious mods",
-    "ftc sues roblox and ceo david baszucki over child safety claims"
+    "ftc sues roblox and ceo david baszucki over child safety claims",
+    "how to register advanced tracker cars in gta 6 revealed",
+    "tomb raider legacy of atlantis gameplay sparks mixed reaction",
+    "gran turismo creator kaz yamauchi faces backlash over ai generated anniversary image",
+    "nintendo switch leads japanese charts as year end approaches",
+    "playstation plus catalog updated with 16 new ps5 and ps4 games",
+    "bandai namco unveils live music fest celebrating ace combat s iconic soundtracks",
+    "alex wolff takes chess seriously for jumanji open world tie in",
+    "fans craft iconic film themes using ocarina of time and zelda notes",
+    "wish upon a llama needs ui overhaul to unlock its potential"
   ],
   "category_coverage": {
-    "Game Updates": "2026-12-24T13:13:17.806418+06:00",
+    "Game Updates": "2026-12-24T21:35:26.480470+06:00",
     "Major Releases": "2026-12-23T20:56:39.757939+06:00",
     "Steam": "2026-11-10T23:08:27.321312+06:00",
     "Xbox": "2026-10-20T21:50:12.177319+06:00",
