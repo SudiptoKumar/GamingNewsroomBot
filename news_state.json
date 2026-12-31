@@ -4,547 +4,141 @@
     "https://feeds.ign.com/ign/all": {
       "etag": "W/\"1ad8b-wKcMBy79lavp7jH9kuBNBGj9hwk\"",
       "last_modified": null,
-      "last_checked": "2026-12-31T13:42:12.429613+06:00",
-      "fail_count": 57,
+      "last_checked": "2026-12-31T21:59:31.911906+06:00",
+      "fail_count": 58,
       "alerted": true
     },
     "https://www.gamespot.com/feeds/mashup/": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-31T13:42:12.534751+06:00",
+      "last_checked": "2026-12-31T21:59:31.963113+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "\"6b3606f0-adf\"",
-      "last_modified": "Thu, 31 Dec 2026 07:40:32 GMT",
-      "last_checked": "2026-12-31T13:42:13.048120+06:00",
+      "etag": "\"6b367af4-aad\"",
+      "last_modified": "Thu, 31 Dec 2026 15:55:32 GMT",
+      "last_checked": "2026-12-31T21:59:32.365589+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.eurogamer.net/?format=rss": {
       "etag": null,
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT",
-      "last_checked": "2026-12-31T13:42:13.243472+06:00",
-      "fail_count": 24,
+      "last_checked": "2026-12-31T21:59:32.426391+06:00",
+      "fail_count": 25,
       "alerted": true
     },
     "https://www.gematsu.com/feed": {
-      "etag": "W/\"5411a52ceeda53b7a6c4c912ef892f32\"",
-      "last_modified": "Wed, 30 Dec 2026 23:55:44 GMT",
-      "last_checked": "2026-12-31T13:42:13.458469+06:00",
+      "etag": "W/\"d9c9153db036fc727dab966d45d76245\"",
+      "last_modified": "Thu, 31 Dec 2026 14:57:49 GMT",
+      "last_checked": "2026-12-31T21:59:32.664399+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.pcgamer.com/feeds.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-31T13:42:13.779332+06:00",
+      "last_checked": "2026-12-31T21:59:32.882123+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.polygon.com/rss/index.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-31T13:42:15.020027+06:00",
+      "last_checked": "2026-12-31T21:59:33.711675+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://kotaku.com/rss": {
-      "etag": "W/\"a046be6f0351baa918b602a58c1393c8\"",
-      "last_modified": "Thu, 31 Dec 2026 07:42:03 GMT",
-      "last_checked": "2026-12-31T13:42:15.336138+06:00",
+      "etag": "W/\"217748ae7cd64264b3ae729082bb566d\"",
+      "last_modified": "Thu, 31 Dec 2026 15:48:59 GMT",
+      "last_checked": "2026-12-31T21:59:34.337788+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gamesradar.com/feeds.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-31T13:42:15.512869+06:00",
+      "last_checked": "2026-12-31T21:59:34.416087+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "http://feeds.feedburner.com/RockPaperShotgun": {
       "etag": null,
-      "last_modified": "Wed, 30 Dec 2026 17:33:08 GMT",
-      "last_checked": "2026-12-31T13:42:16.141593+06:00",
+      "last_modified": "Thu, 31 Dec 2026 10:59:57 GMT",
+      "last_checked": "2026-12-31T21:59:34.822267+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gamedeveloper.com/rss.xml": {
       "etag": null,
-      "last_modified": "Thu, 31 Dec 2026 07:42:16 GMT",
-      "last_checked": "2026-12-31T13:42:16.792259+06:00",
+      "last_modified": "Thu, 31 Dec 2026 15:59:35 GMT",
+      "last_checked": "2026-12-31T21:59:35.619942+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"a25b96a2b1bb1dcc5742ea7be8579f88\"",
-      "last_modified": "Wed, 30 Dec 2026 18:00:00 GMT",
-      "last_checked": "2026-12-31T13:42:16.931254+06:00",
+      "etag": "W/\"eb16e7079ce99bc016f3032706ce3d9c\"",
+      "last_modified": "Thu, 31 Dec 2026 14:00:00 GMT",
+      "last_checked": "2026-12-31T21:59:36.217429+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.nintendolife.com/feeds/latest": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-31T13:42:17.375048+06:00",
+      "last_checked": "2026-12-31T21:59:36.557079+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.pushsquare.com/feeds/latest": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-31T13:42:17.800264+06:00",
+      "last_checked": "2026-12-31T21:59:37.036887+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.purexbox.com/feeds/latest": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-31T13:42:18.265087+06:00",
+      "last_checked": "2026-12-31T21:59:37.381031+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.shacknews.com/feed": {
-      "last_checked": "2026-12-31T13:42:18.522728+06:00",
-      "fail_count": 271,
+      "last_checked": "2026-12-31T21:59:37.606421+06:00",
+      "fail_count": 272,
       "alerted": true
     },
     "https://www.siliconera.com/feed/": {
-      "etag": "W/\"715855765e10461f291336981b8404cb\"",
-      "last_modified": "Wed, 30 Dec 2026 22:00:18 GMT",
-      "last_checked": "2026-12-31T13:42:18.696505+06:00",
+      "etag": "W/\"5c85f6a6fb15e097a32025a650fde3de\"",
+      "last_modified": "Thu, 31 Dec 2026 14:00:07 GMT",
+      "last_checked": "2026-12-31T21:59:37.662271+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.vg247.com/feed": {
       "etag": null,
       "last_modified": "Tue, 02 Jun 2026 08:41:21 GMT",
-      "last_checked": "2026-12-31T13:42:19.052288+06:00",
+      "last_checked": "2026-12-31T21:59:37.752586+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://techraptor.net/gaming/rss.xml": {
-      "last_checked": "2026-12-31T13:42:19.506641+06:00",
-      "fail_count": 271,
+      "last_checked": "2026-12-31T21:59:37.887855+06:00",
+      "fail_count": 272,
       "alerted": true
     },
     "https://www.escapistmagazine.com/v2/feed/": {
       "etag": "W/\"ea1be89bdda4df4ad3367892f3ac73a1\"",
       "last_modified": "Thu, 31 Dec 2026 07:23:13 GMT",
-      "last_checked": "2026-12-31T13:42:19.722689+06:00",
+      "last_checked": "2026-12-31T21:59:38.782673+06:00",
       "fail_count": 0,
       "alerted": false
     }
   },
   "queue": {
-    "insider-gaming.com/all-escape-from-tarkov-codes-rewards": {
-      "title": "All Escape from Tarkov Codes—Active Reward Codes and Free Items",
-      "url": "https://insider-gaming.com/all-escape-from-tarkov-codes-rewards/",
-      "canonical": "insider-gaming.com/all-escape-from-tarkov-codes-rewards",
-      "published_dt": "2026-12-26T19:44:06+06:00",
-      "published_date": "2026-12-26T19:44:06+06:00",
-      "source": "Insider Gaming",
-      "region": "Gaming",
-      "excerpt": "If you're hunting for more Escape from Tarkov codes for free items, you'll want to check out this guide, it has all the codes you need. The post All Escape from Tarkov Codes—Active Reward Codes and Free Items appeared first on Insider Gaming .",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-26T20:04:23.060928+06:00",
-      "last_seen": "2026-12-27T20:14:34.411706+06:00"
-    },
-    "videogameschronicle.com/features/kirby-and-the-world-beyond": {
-      "title": "Kirby and the World Beyond looks set to fulfil the 3D Kirby promise that Forgotten Land started",
-      "url": "https://www.videogameschronicle.com/features/kirby-and-the-world-beyond/",
-      "canonical": "videogameschronicle.com/features/kirby-and-the-world-beyond",
-      "published_dt": "2026-12-27T20:00:18+06:00",
-      "published_date": "2026-12-27T20:00:18+06:00",
-      "source": "VGC",
-      "region": "Gaming",
-      "excerpt": "2027 Preview: Kirby's next 3D game promises to finally be a fully open-world adventure",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:14:29.172359+06:00",
-      "last_seen": "2026-12-27T20:14:29.172364+06:00"
-    },
-    "pcgamer.com/hardware/there-were-some-positives-about-pc-hardware-in-2026": {
-      "title": "There were some positives about PC hardware in 2026",
-      "url": "https://www.pcgamer.com/hardware/there-were-some-positives-about-pc-hardware-in-2026/",
-      "canonical": "pcgamer.com/hardware/there-were-some-positives-about-pc-hardware-in-2026",
-      "published_dt": "2026-12-27T20:00:00+06:00",
-      "published_date": "2026-12-27T20:00:00+06:00",
-      "source": "PC Gamer",
-      "region": "Gaming",
-      "excerpt": "It's not all doom and gloom.",
-      "image": "https://cdn.mos.cms.futurecdn.net/RiR6Ti5foCNBwfpVcgxzek-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:14:30.846963+06:00",
-      "last_seen": "2026-12-27T20:14:30.846970+06:00"
-    },
-    "pcgamer.com/hardware/gaming-headsets/pc-gamer-hardware-awards-the-best-gaming-headset-of-2026-is-the-powera-lucidsound-ls500": {
-      "title": "PC Gamer Hardware Awards: The best gaming headset of 2026 is... the PowerA LucidSound LS500",
-      "url": "https://www.pcgamer.com/hardware/gaming-headsets/pc-gamer-hardware-awards-the-best-gaming-headset-of-2026-is-the-powera-lucidsound-ls500/",
-      "canonical": "pcgamer.com/hardware/gaming-headsets/pc-gamer-hardware-awards-the-best-gaming-headset-of-2026-is-the-powera-lucidsound-ls500",
-      "published_dt": "2026-12-27T20:00:00+06:00",
-      "published_date": "2026-12-27T20:00:00+06:00",
-      "source": "PC Gamer",
-      "region": "Gaming",
-      "excerpt": "Affordable gear with the right idea.",
-      "image": "https://cdn.mos.cms.futurecdn.net/8wBBErCctPQWLPpSBn6DKT-1920-80.png",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:14:30.847114+06:00",
-      "last_seen": "2026-12-27T20:14:30.847138+06:00"
-    },
-    "pcgamer.com/hardware/gaming-keyboards/pc-gamer-hardware-awards-the-best-gaming-keyboard-of-2026-is-the-wooting-60he-v2": {
-      "title": "PC Gamer Hardware Awards: The best gaming keyboard of 2026 is... the Wooting 60HE v2",
-      "url": "https://www.pcgamer.com/hardware/gaming-keyboards/pc-gamer-hardware-awards-the-best-gaming-keyboard-of-2026-is-the-wooting-60he-v2/",
-      "canonical": "pcgamer.com/hardware/gaming-keyboards/pc-gamer-hardware-awards-the-best-gaming-keyboard-of-2026-is-the-wooting-60he-v2",
-      "published_dt": "2026-12-27T18:00:00+06:00",
-      "published_date": "2026-12-27T18:00:00+06:00",
-      "source": "PC Gamer",
-      "region": "Gaming",
-      "excerpt": "Wooting pushed its gaming keyboard dominance to the next level this year.",
-      "image": "https://cdn.mos.cms.futurecdn.net/EJXxpSeJ4hKu6WX7rhxqeB-1920-80.png",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-27T20:14:30.847283+06:00",
-      "last_seen": "2026-12-27T20:14:30.847287+06:00",
-      "posted_at": "2026-12-27T20:23:17.976166+06:00"
-    },
-    "polygon.com/biggest-gaming-disappointments-2026": {
-      "title": "The 9 Biggest Gaming Disappointments of 2026",
-      "url": "https://www.polygon.com/biggest-gaming-disappointments-2026/",
-      "canonical": "polygon.com/biggest-gaming-disappointments-2026",
-      "published_dt": "2026-12-27T20:00:17+06:00",
-      "published_date": "2026-12-27T20:00:17+06:00",
-      "source": "Polygon",
-      "region": "Gaming",
-      "excerpt": "From Sony killing physical games to the closure of BioWare and cancellation of Mass Effect, these are the worst gaming stories of the year",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/me-universe-liara-16-9.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-27T20:14:31.371170+06:00",
-      "last_seen": "2026-12-27T20:14:31.371176+06:00",
-      "posted_at": "2026-12-27T20:22:50.568739+06:00"
-    },
-    "polygon.com/russo-brothers-avengers-doomsday-directors-cut": {
-      "title": "Russo Brothers Debunk 'Avengers: Doomsday' Extended Cut Rumors",
-      "url": "https://www.polygon.com/russo-brothers-avengers-doomsday-directors-cut/",
-      "canonical": "polygon.com/russo-brothers-avengers-doomsday-directors-cut",
-      "published_dt": "2026-12-27T19:00:17+06:00",
-      "published_date": "2026-12-27T19:00:17+06:00",
-      "source": "Polygon",
-      "region": "Gaming",
-      "excerpt": "'Avengers: Doomsday' has fans divided. And the Russo Brothers have spoken about the Director's Cut rumors.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers_-doomsday-doctor-doom.jpeg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:14:31.371322+06:00",
-      "last_seen": "2026-12-27T20:14:31.371326+06:00"
-    },
-    "polygon.com/best-video-game-music-2026": {
-      "title": "The Best Video Game Music of 2026, Ranked",
-      "url": "https://www.polygon.com/best-video-game-music-2026/",
-      "canonical": "polygon.com/best-video-game-music-2026",
-      "published_dt": "2026-12-27T18:00:18+06:00",
-      "published_date": "2026-12-27T18:00:18+06:00",
-      "source": "Polygon",
-      "region": "Gaming",
-      "excerpt": "007 First Light, GTA 6, and Ace Combat 8 have a few of our favorite tracks in a banner year for video game music.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/polygon-stock-art-gta-6-real-dimez-2.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-27T20:14:31.371458+06:00",
-      "last_seen": "2026-12-27T20:14:31.371462+06:00",
-      "posted_at": "2026-12-27T20:23:12.213457+06:00"
-    },
-    "gamesradar.com/games/devil-may-cry/after-leaving-capcom-devil-may-cry-and-dragons-dogma-director-hideaki-itsuno-hopes-to-announce-his-all-new-action-game-in-2027": {
-      "title": "Devil May Cry and Dragon's Dogma director Hideaki Itsuno hopes to announce his new game in 2027",
-      "url": "https://www.gamesradar.com/games/devil-may-cry/after-leaving-capcom-devil-may-cry-and-dragons-dogma-director-hideaki-itsuno-hopes-to-announce-his-all-new-action-game-in-2027/",
-      "canonical": "gamesradar.com/games/devil-may-cry/after-leaving-capcom-devil-may-cry-and-dragons-dogma-director-hideaki-itsuno-hopes-to-announce-his-all-new-action-game-in-2027",
-      "published_dt": "2026-12-27T20:09:37+06:00",
-      "published_date": "2026-12-27T20:09:37+06:00",
-      "source": "GamesRadar+",
-      "region": "Gaming",
-      "excerpt": "\"I'll do my best\"",
-      "image": "https://cdn.mos.cms.futurecdn.net/nz6Hc7fHYZm4A4hpLvVQqT-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:14:32.241002+06:00",
-      "last_seen": "2026-12-27T20:14:32.241008+06:00"
-    },
-    "gamesradar.com/games/grand-theft-auto/games-like-gta-6": {
-      "title": "The best games like GTA 6 that you can play right now",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/games-like-gta-6/",
-      "canonical": "gamesradar.com/games/grand-theft-auto/games-like-gta-6",
-      "published_dt": "2026-12-27T20:00:00+06:00",
-      "published_date": "2026-12-27T20:00:00+06:00",
-      "source": "GamesRadar+",
-      "region": "Gaming",
-      "excerpt": "Here are the 10 best games like GTA 6 to play right now if you are waiting for Rockstar's latest title to head to PC, or you're looking for something new",
-      "image": "https://cdn.mos.cms.futurecdn.net/irD8BopW54FgPaVvaeJaDa-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:14:32.241156+06:00",
-      "last_seen": "2026-12-27T20:14:32.241161+06:00"
-    },
-    "gamesradar.com/games/action/naughty-dog-reportedly-eyes-up-a-late-2027-release-window-for-intergalactic-the-heretic-prophet-its-first-new-game-of-the-ps5-generation": {
-      "title": "Naughty Dog reportedly eyes up a late 2027 release window for Intergalactic: The Heretic Prophet",
-      "url": "https://www.gamesradar.com/games/action/naughty-dog-reportedly-eyes-up-a-late-2027-release-window-for-intergalactic-the-heretic-prophet-its-first-new-game-of-the-ps5-generation/",
-      "canonical": "gamesradar.com/games/action/naughty-dog-reportedly-eyes-up-a-late-2027-release-window-for-intergalactic-the-heretic-prophet-its-first-new-game-of-the-ps5-generation",
-      "published_dt": "2026-12-27T19:27:53+06:00",
-      "published_date": "2026-12-27T19:27:53+06:00",
-      "source": "GamesRadar+",
-      "region": "Gaming",
-      "excerpt": "Strap in",
-      "image": "https://cdn.mos.cms.futurecdn.net/RY7b5eee4osmEBUTzrx9jd-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:14:32.241285+06:00",
-      "last_seen": "2026-12-27T20:14:32.241289+06:00"
-    },
-    "insider-gaming.com/insider-gaming-best-horror-game-of-the-year-2026": {
-      "title": "Insider Gaming’s Best Horror Game of the Year 2026",
-      "url": "https://insider-gaming.com/insider-gaming-best-horror-game-of-the-year-2026/",
-      "canonical": "insider-gaming.com/insider-gaming-best-horror-game-of-the-year-2026",
-      "published_dt": "2026-12-27T20:00:00+06:00",
-      "published_date": "2026-12-27T20:00:00+06:00",
-      "source": "Insider Gaming",
-      "region": "Gaming",
-      "excerpt": "If you love your jump scares, limited resources, and nasty-looking enemies, then check out Insider Gaming's Horror GOTY for 2026. The post Insider Gaming’s Best Horror Game of the Year 2026 appeared first on Insider Gaming .",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-27T20:14:34.411428+06:00",
-      "last_seen": "2026-12-27T20:14:34.411434+06:00",
-      "posted_at": "2026-12-27T20:23:06.751538+06:00"
-    },
-    "insider-gaming.com/gta-6-vignette-effect-update-dataminer": {
-      "title": "GTA 6 Update Has Secretly Fixed Vignette Effect, Dataminer Claims",
-      "url": "https://insider-gaming.com/gta-6-vignette-effect-update-dataminer/",
-      "canonical": "insider-gaming.com/gta-6-vignette-effect-update-dataminer",
-      "published_dt": "2026-12-27T19:39:28+06:00",
-      "published_date": "2026-12-27T19:39:28+06:00",
-      "source": "Insider Gaming",
-      "region": "Gaming",
-      "excerpt": "Grand Theft Auto 6's next update might enable a hidden setting that players will be very grateful for, according to a dataminer. The post GTA 6 Update Has Secretly Fixed Vignette Effect, Dataminer Claims appeared first on Insider Gaming .",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:14:34.411966+06:00",
-      "last_seen": "2026-12-27T20:14:34.411970+06:00"
-    },
-    "insider-gaming.com/chongyun-build-guide-genshin-impact": {
-      "title": "How to Build Chongyun After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide",
-      "url": "https://insider-gaming.com/chongyun-build-guide-genshin-impact/",
-      "canonical": "insider-gaming.com/chongyun-build-guide-genshin-impact",
-      "published_dt": "2026-12-27T18:07:43+06:00",
-      "published_date": "2026-12-27T18:07:43+06:00",
-      "source": "Insider Gaming",
-      "region": "Gaming",
-      "excerpt": "Here is how you should build Chongyun with the best Artifact sets and team comps after the Genshin Impact 7.4 Liyue character buffs. The post How to Build Chongyun After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide appeared first on Insider Gaming .",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-27T20:14:34.412244+06:00",
-      "last_seen": "2026-12-27T20:14:34.412249+06:00",
-      "posted_at": "2026-12-27T20:22:55.978753+06:00"
-    },
-    "insider-gaming.com/yanfei-build-guide-genshin-impact": {
-      "title": "How to Build Yanfei After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide",
-      "url": "https://insider-gaming.com/yanfei-build-guide-genshin-impact/",
-      "canonical": "insider-gaming.com/yanfei-build-guide-genshin-impact",
-      "published_dt": "2026-12-27T18:07:41+06:00",
-      "published_date": "2026-12-27T18:07:41+06:00",
-      "source": "Insider Gaming",
-      "region": "Gaming",
-      "excerpt": "Here are the best Artifacts and team compositions for the best Yanfei build after the Genshin Impact Version 7.4 Liyue character buffs. The post How to Build Yanfei After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide appeared first on Insider Gaming .",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:14:34.412502+06:00",
-      "last_seen": "2026-12-27T20:14:34.412506+06:00"
-    },
-    "insider-gaming.com/keqing-build-guide-genshin-impact": {
-      "title": "How to Build Keqing After Genshin Impact 7.4 Liyue Character Buffs—Best Artifacts, Teams, & More",
-      "url": "https://insider-gaming.com/keqing-build-guide-genshin-impact/",
-      "canonical": "insider-gaming.com/keqing-build-guide-genshin-impact",
-      "published_dt": "2026-12-27T18:04:16+06:00",
-      "published_date": "2026-12-27T18:04:16+06:00",
-      "source": "Insider Gaming",
-      "region": "Gaming",
-      "excerpt": "Here is how you should build Keqing with the best Artifacts and teams after the Genshin Impact Version 7.4 Liyue character buffs. The post How to Build Keqing After Genshin Impact 7.4 Liyue Character Buffs—Best Artifacts, Teams, & More appeared first on Insider Gaming .",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:14:34.412767+06:00",
-      "last_seen": "2026-12-27T20:14:34.412772+06:00"
-    },
-    "insider-gaming.com/zhongli-build-guide-genshin-impact": {
-      "title": "How to Build Zhongli After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide",
-      "url": "https://insider-gaming.com/zhongli-build-guide-genshin-impact/",
-      "canonical": "insider-gaming.com/zhongli-build-guide-genshin-impact",
-      "published_dt": "2026-12-27T18:04:13+06:00",
-      "published_date": "2026-12-27T18:04:13+06:00",
-      "source": "Insider Gaming",
-      "region": "Gaming",
-      "excerpt": "Here's how you should build Zhongli with his best Artifacts and weapon after the Genshin Impact Version 7.4 Liyue character buffs. The post How to Build Zhongli After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide appeared first on Insider Gaming .",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:14:34.413018+06:00",
-      "last_seen": "2026-12-27T20:14:34.413022+06:00"
-    },
-    "insider-gaming.com/ganyu-build-guide-genshin-impact": {
-      "title": "How to Build Ganyu After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide",
-      "url": "https://insider-gaming.com/ganyu-build-guide-genshin-impact/",
-      "canonical": "insider-gaming.com/ganyu-build-guide-genshin-impact",
-      "published_dt": "2026-12-27T18:00:45+06:00",
-      "published_date": "2026-12-27T18:00:45+06:00",
-      "source": "Insider Gaming",
-      "region": "Gaming",
-      "excerpt": "Here's a complete guide on how you should build Ganyu after the Liyue character buffs in Genshin Impact version 7.4. The post How to Build Ganyu After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide appeared first on Insider Gaming .",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:14:34.413287+06:00",
-      "last_seen": "2026-12-27T20:14:34.413292+06:00"
-    },
-    "insider-gaming.com/shenhe-build-guide-genshin-impact": {
-      "title": "How to Build Shenhe After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide",
-      "url": "https://insider-gaming.com/shenhe-build-guide-genshin-impact/",
-      "canonical": "insider-gaming.com/shenhe-build-guide-genshin-impact",
-      "published_dt": "2026-12-27T18:00:42+06:00",
-      "published_date": "2026-12-27T18:00:42+06:00",
-      "source": "Insider Gaming",
-      "region": "Gaming",
-      "excerpt": "Shenhe is now a great support for Cryo and Hydro characters, and here's how you should build her after the Genshin Impact version 7.4 buffs. The post How to Build Shenhe After Genshin Impact 7.4 Changes—Liyue Character Buffs Guide appeared first on Insider Gaming .",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:14:34.413533+06:00",
-      "last_seen": "2026-12-27T20:14:34.413537+06:00"
-    },
-    "insider-gaming.com/most-memorable-valorant-esports-moments-of-2026": {
-      "title": "Most Memorable Valorant Esports Moments of 2026",
-      "url": "https://insider-gaming.com/most-memorable-valorant-esports-moments-of-2026/",
-      "canonical": "insider-gaming.com/most-memorable-valorant-esports-moments-of-2026",
-      "published_dt": "2026-12-27T18:00:00+06:00",
-      "published_date": "2026-12-27T18:00:00+06:00",
-      "source": "Insider Gaming",
-      "region": "Gaming",
-      "excerpt": "Insider Gaming has a look back at some of the best and most memorable moments of Valorant esports of the year to reflect on 2026. The post Most Memorable Valorant Esports Moments of 2026 appeared first on Insider Gaming .",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-27T20:14:34.413778+06:00",
-      "last_seen": "2026-12-27T20:14:34.413782+06:00",
-      "posted_at": "2026-12-27T20:23:01.561832+06:00"
-    },
-    "nintendolife.com/features/community-which-switch-2-games-are-you-wishlisting-for-2027": {
-      "title": "Community: Which Switch 2 Games Are You Wishlisting For 2027?",
-      "url": "https://www.nintendolife.com/features/community-which-switch-2-games-are-you-wishlisting-for-2027",
-      "canonical": "nintendolife.com/features/community-which-switch-2-games-are-you-wishlisting-for-2027",
-      "published_dt": "2026-12-27T18:00:00+06:00",
-      "published_date": "2026-12-27T18:00:00+06:00",
-      "source": "Nintendo Life",
-      "region": "Gaming",
-      "excerpt": "Twenty-twenty-heaven. As 2026 draws to a close, it's time to look ahead to the coming year. We've got months' worth of last year's games still to enjoy, but 2027 isn't giving us much of a breather, with January including Danganronpa 2x2 , Terranigma , Witchbrook , and the return of Samus in Metroid Ravenous . Read the full article on nintendolife.com",
-      "image": "https://images.nintendolife.com/60ca8c02e7ade/large.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:14:34.966771+06:00",
-      "last_seen": "2026-12-27T20:14:34.966776+06:00"
-    },
-    "pushsquare.com/news/2026/12/rumour-naughty-dogs-intergalactic-ps5-release-date-narrowed-down": {
-      "title": "Rumour: Naughty Dog's Intergalactic PS5 Release Date Narrowed Down",
-      "url": "https://www.pushsquare.com/news/2026/12/rumour-naughty-dogs-intergalactic-ps5-release-date-narrowed-down",
-      "canonical": "pushsquare.com/news/2026/12/rumour-naughty-dogs-intergalactic-ps5-release-date-narrowed-down",
-      "published_dt": "2026-12-27T19:00:00+06:00",
-      "published_date": "2026-12-27T19:00:00+06:00",
-      "source": "Push Square",
-      "region": "Gaming",
-      "excerpt": "It's coming. Naughty Dog’s new game Intergalactic: The Heretic Prophet has always felt like it’s on course for a release next year, but “multiple sources” now claim it will launch specifically in Fall 2027. That’s according to reporting from Bonus XP , which would see the title deploying right in the thick of the hectic holiday schedule, anywhere from around early September to presumably before Thanksgiving on 25th November. Read the full article on pushsquare.com",
-      "image": "https://images.pushsquare.com/76cd2d8926b7b/large.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:14:35.489228+06:00",
-      "last_seen": "2026-12-27T20:14:35.489233+06:00"
-    },
-    "purexbox.com/features/pure-xboxs-game-of-the-year-2026-the-results-you-didnt-see": {
-      "title": "Feature: Pure Xbox's Game Of The Year 2026: The Results You Didn't See",
-      "url": "https://www.purexbox.com/features/pure-xboxs-game-of-the-year-2026-the-results-you-didnt-see",
-      "canonical": "purexbox.com/features/pure-xboxs-game-of-the-year-2026-the-results-you-didnt-see",
-      "published_dt": "2026-12-27T20:00:00+06:00",
-      "published_date": "2026-12-27T20:00:00+06:00",
-      "source": "Pure Xbox",
-      "region": "Gaming",
-      "excerpt": "Including how many votes the winner got! Earlier this week, we published our Pure Xbox Game of the Year results for 2026 , and the winner was crowned as GTA 6 (no surprise there!), followed by Xbox first-party titles Gears of War: E-Day and Forza Horizon 6 . <related ids=\"210905\"> Read the full article on purexbox.com",
-      "image": "https://images.purexbox.com/11c62fa1fa235/large.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:14:36.046634+06:00",
-      "last_seen": "2026-12-27T20:14:36.046640+06:00"
-    },
-    "purexbox.com/features/game-of-the-year-craigs-top-5-xbox-games-of-2026": {
-      "title": "Game Of The Year: Craig's Top 5 Xbox Games Of 2026",
-      "url": "https://www.purexbox.com/features/game-of-the-year-craigs-top-5-xbox-games-of-2026",
-      "canonical": "purexbox.com/features/game-of-the-year-craigs-top-5-xbox-games-of-2026",
-      "published_dt": "2026-12-27T18:00:00+06:00",
-      "published_date": "2026-12-27T18:00:00+06:00",
-      "source": "Pure Xbox",
-      "region": "Gaming",
-      "excerpt": "Zee one and only. Our individual Game of the Year articles let our small but lovely team share their own personal Xbox picks for 2026. First up, it's the turn of staff writer Craig Reid . I played a lot of games this year, like an actual load of 'em. Which made whittling them down to just five an incredibly difficult thing to do. 2026 has given me so much to shout about, including phenomenal games like Hades II , Star Wars Zero Company , Pragmata , and 007 First Light - any of them could have nabbed fifth spot. Read the full article on purexbox.com",
-      "image": "https://images.purexbox.com/4f70c1cf17bdc/large.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:14:36.047148+06:00",
-      "last_seen": "2026-12-27T20:14:36.047153+06:00"
-    },
-    "siliconera.com/ascend-the-shinra-tower-feels-like-an-appropriate-ffvii-board-game": {
-      "title": "Ascend the Shinra Tower Feels Like an Appropriate FFVII Board Game",
-      "url": "https://www.siliconera.com/ascend-the-shinra-tower-feels-like-an-appropriate-ffvii-board-game/",
-      "canonical": "siliconera.com/ascend-the-shinra-tower-feels-like-an-appropriate-ffvii-board-game",
-      "published_dt": "2026-12-27T20:00:00+06:00",
-      "published_date": "2026-12-27T20:00:00+06:00",
-      "source": "Siliconera",
-      "region": "Gaming",
-      "excerpt": "Ascend the Shinra Tower: FFVII Board Game is an on-point cooperative title that suits the series and features fantastic character art.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:14:36.583195+06:00",
-      "last_seen": "2026-12-27T20:14:36.583200+06:00"
-    },
     "gematsu.com/2026/12/bringer-mobile-tech-alpha-for-android-set-for-january-2027": {
       "title": "Bringer ‘Mobile Tech Alpha’ for Android set for January 2027",
       "url": "https://www.gematsu.com/2026/12/bringer-mobile-tech-alpha-for-android-set-for-january-2027",
@@ -2826,6 +2420,279 @@
       "status": "pending",
       "first_seen": "2026-12-31T13:42:19.763373+06:00",
       "last_seen": "2026-12-31T13:42:19.763378+06:00"
+    },
+    "videogameschronicle.com/features/there-might-never-be-another-nintendo-switch-2-game-like-the-duskbloods": {
+      "title": "There might never be another Nintendo Switch 2 game like The Duskbloods",
+      "url": "https://www.videogameschronicle.com/features/there-might-never-be-another-nintendo-switch-2-game-like-the-duskbloods/",
+      "canonical": "videogameschronicle.com/features/there-might-never-be-another-nintendo-switch-2-game-like-the-duskbloods",
+      "published_dt": "2026-12-31T20:00:42+06:00",
+      "published_date": "2026-12-31T20:00:42+06:00",
+      "source": "VGC",
+      "region": "Gaming",
+      "excerpt": "2027 Preview: Why The Duskbloods is FromSoftware's biggest gamble since Sekiro",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-31T21:59:32.371837+06:00",
+      "last_seen": "2026-12-31T21:59:32.371840+06:00"
+    },
+    "gematsu.com/2026/12/melty-blood-twi-lumina-satsuki-yumizuka-battle-trailer-opening-animation": {
+      "title": "Melty Blood: Twi-Lumina ‘Satsuki Yumizuka’ battle trailer, opening animation",
+      "url": "https://www.gematsu.com/2026/12/melty-blood-twi-lumina-satsuki-yumizuka-battle-trailer-opening-animation",
+      "canonical": "gematsu.com/2026/12/melty-blood-twi-lumina-satsuki-yumizuka-battle-trailer-opening-animation",
+      "published_dt": "2026-12-31T20:14:44+06:00",
+      "published_date": "2026-12-31T20:14:44+06:00",
+      "source": "Gematsu",
+      "region": "Gaming",
+      "excerpt": "Publisher Aniplex and developer French-Bread released a new trailer and the opening animation for fighting …",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-31T21:59:32.678595+06:00",
+      "last_seen": "2026-12-31T21:59:32.678599+06:00"
+    },
+    "gematsu.com/2026/12/fate-extra-record-opening-movie": {
+      "title": "Fate/EXTRA Record opening movie",
+      "url": "https://www.gematsu.com/2026/12/fate-extra-record-opening-movie",
+      "canonical": "gematsu.com/2026/12/fate-extra-record-opening-movie",
+      "published_dt": "2026-12-31T19:59:30+06:00",
+      "published_date": "2026-12-31T19:59:30+06:00",
+      "source": "Gematsu",
+      "region": "Gaming",
+      "excerpt": "Publisher Aniplex and developers Meteorise and TYPE-MOON have released the opening movie for Fate/EXTRA Record, …",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-31T21:59:32.678705+06:00",
+      "last_seen": "2026-12-31T21:59:32.678707+06:00"
+    },
+    "pcgamer.com/games/pc-gamer-indie-fanatic-jody-macgregors-top-10-games-of-2026": {
+      "title": "PC Gamer indie fanatic Jody Macgregor's top 10 games of 2026",
+      "url": "https://www.pcgamer.com/games/pc-gamer-indie-fanatic-jody-macgregors-top-10-games-of-2026/",
+      "canonical": "pcgamer.com/games/pc-gamer-indie-fanatic-jody-macgregors-top-10-games-of-2026",
+      "published_dt": "2026-12-31T20:55:00+06:00",
+      "published_date": "2026-12-31T20:55:00+06:00",
+      "source": "PC Gamer",
+      "region": "Gaming",
+      "excerpt": "We do the weird stuff.",
+      "image": "https://cdn.mos.cms.futurecdn.net/x6EatFWmjAmi5DqFQcQDQG-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-31T21:59:33.327072+06:00",
+      "last_seen": "2026-12-31T21:59:33.327078+06:00"
+    },
+    "polygon.com/stalker-2-second-expansion-dlc-trailer-teased-make-a-wish": {
+      "title": "Stalker 2 Officially Teases Major New Update for 2027",
+      "url": "https://www.polygon.com/stalker-2-second-expansion-dlc-trailer-teased-make-a-wish/",
+      "canonical": "polygon.com/stalker-2-second-expansion-dlc-trailer-teased-make-a-wish",
+      "published_dt": "2026-12-31T20:54:32+06:00",
+      "published_date": "2026-12-31T20:54:32+06:00",
+      "source": "Polygon",
+      "region": "Gaming",
+      "excerpt": "Stalker 2 could be getting its next major DLC in 2027 based on a new teaser trailer for the survival horror shooter",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/19569305/stalker2_art_uhd_cropped.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-31T21:59:33.717174+06:00",
+      "last_seen": "2026-12-31T21:59:33.717177+06:00"
+    },
+    "kotaku.com/sony-sues-trump-government-to-get-its-tariff-refund-back-2001015285": {
+      "title": "Sony Sues Trump Government To Get Its Full Tariff Refund Back",
+      "url": "https://kotaku.com/sony-sues-trump-government-to-get-its-tariff-refund-back-2001015285",
+      "canonical": "kotaku.com/sony-sues-trump-government-to-get-its-tariff-refund-back-2001015285",
+      "published_dt": "2026-12-31T21:15:46+06:00",
+      "published_date": "2026-12-31T21:15:46+06:00",
+      "source": "Kotaku",
+      "region": "Gaming",
+      "excerpt": "The PlayStation 5 maker is demanding a prompt refund while an appeal is underway",
+      "image": "https://kotaku.com/app/uploads/2026/08/playstation-1280x731.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-31T21:59:34.348179+06:00",
+      "last_seen": "2026-12-31T21:59:34.348182+06:00"
+    },
+    "kotaku.com/the-7-best-zelda-games-to-play-after-finishing-the-ocarina-of-time-remake-2001001935": {
+      "title": "The 7 Best Zelda Games To Play After Finishing The Ocarina Of Time Remake",
+      "url": "https://kotaku.com/the-7-best-zelda-games-to-play-after-finishing-the-ocarina-of-time-remake-2001001935",
+      "canonical": "kotaku.com/the-7-best-zelda-games-to-play-after-finishing-the-ocarina-of-time-remake-2001001935",
+      "published_dt": "2026-12-31T20:00:31+06:00",
+      "published_date": "2026-12-31T20:00:31+06:00",
+      "source": "Kotaku",
+      "region": "Gaming",
+      "excerpt": "Hey, listen!",
+      "image": "https://kotaku.com/app/uploads/2026/12/zelda-games.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-31T21:59:34.348271+06:00",
+      "last_seen": "2026-12-31T21:59:34.348273+06:00"
+    },
+    "kotaku.com/the-10-upcoming-winter-2027-anime-you-should-be-most-excited-for-2001014816": {
+      "title": "The 10 Upcoming Winter 2027 Anime You Should Be Most Excited For",
+      "url": "https://kotaku.com/the-10-upcoming-winter-2027-anime-you-should-be-most-excited-for-2001014816",
+      "canonical": "kotaku.com/the-10-upcoming-winter-2027-anime-you-should-be-most-excited-for-2001014816",
+      "published_dt": "2026-12-31T19:00:50+06:00",
+      "published_date": "2026-12-31T19:00:50+06:00",
+      "source": "Kotaku",
+      "region": "Gaming",
+      "excerpt": "New Year, new never-ending list of anime to watch",
+      "image": "https://kotaku.com/app/uploads/2026/12/WinterPreview_Frame.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-31T21:59:34.348348+06:00",
+      "last_seen": "2026-12-31T21:59:34.348350+06:00"
+    },
+    "gamesradar.com/games/open-world/crimson-deserts-biggest-fan-john-palworld-says-its-like-red-dead-redemption-2-on-steroids-and-the-richest-open-world-not-in-an-mmo": {
+      "title": "Palworld lead says Crimson Desert is \"like Red Dead Redemption 2 on steroids\"",
+      "url": "https://www.gamesradar.com/games/open-world/crimson-deserts-biggest-fan-john-palworld-says-its-like-red-dead-redemption-2-on-steroids-and-the-richest-open-world-not-in-an-mmo/",
+      "canonical": "gamesradar.com/games/open-world/crimson-deserts-biggest-fan-john-palworld-says-its-like-red-dead-redemption-2-on-steroids-and-the-richest-open-world-not-in-an-mmo",
+      "published_dt": "2026-12-31T19:19:57+06:00",
+      "published_date": "2026-12-31T19:19:57+06:00",
+      "source": "GamesRadar+",
+      "region": "Gaming",
+      "excerpt": "He's really taken by what Pearl Abyss have constructed",
+      "image": "https://cdn.mos.cms.futurecdn.net/JLomMtQi9xoCcR8a7C4baA-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-31T21:59:34.667123+06:00",
+      "last_seen": "2026-12-31T21:59:34.667129+06:00"
+    },
+    "insider-gaming.com/year-in-review-did-gta-6-live-up-to-the-hype": {
+      "title": "Year In Review: Did GTA 6 Live Up To The Hype?",
+      "url": "https://insider-gaming.com/year-in-review-did-gta-6-live-up-to-the-hype/",
+      "canonical": "insider-gaming.com/year-in-review-did-gta-6-live-up-to-the-hype",
+      "published_dt": "2026-12-31T20:00:00+06:00",
+      "published_date": "2026-12-31T20:00:00+06:00",
+      "source": "Insider Gaming",
+      "region": "Gaming",
+      "excerpt": "GTA 6 was touted as the biggest video game ever—the biggest multimedia launch in history—but was it worth the hype and the wait? The post Year In Review: Did GTA 6 Live Up To The Hype? appeared first on Insider Gaming .",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2026-12-31T21:59:36.224880+06:00",
+      "last_seen": "2026-12-31T21:59:36.224883+06:00",
+      "posted_at": "2026-12-31T22:03:51.682121+06:00"
+    },
+    "nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2": {
+      "title": "Silent Hill Creator's Body-Swapping Horror Has Been Rated For Switch 2",
+      "url": "https://www.nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2",
+      "canonical": "nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2",
+      "published_dt": "2026-12-31T21:00:00+06:00",
+      "published_date": "2026-12-31T21:00:00+06:00",
+      "source": "Nintendo Life",
+      "region": "Gaming",
+      "excerpt": "Dead Island 2 also rated. If you thought ports would be calming down on Switch 2, think again. Two ratings for a couple of games have appeared on the Taiwanese ratings board for Switch 2, via the GamingLeaksAndRumors subreddit. First spotted by Twisted Voxel , Bokeh Head Studio's Slitterhead is apparently getting a port to Nintendo's console. If that name sounds familiar, that's because one of the game's co-directors — and the studio founder — is Keiichiro Toyama, the creator of Silent Hill and Gravity Rush . Read the full article on nintendolife.com",
+      "image": "https://images.nintendolife.com/00ac81a6eeb3a/large.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-31T21:59:36.571714+06:00",
+      "last_seen": "2026-12-31T21:59:36.571719+06:00"
+    },
+    "nintendolife.com/guides/our-most-anticipated-nintendo-switch-1-and-2-games-in-2027": {
+      "title": "Guide: Our Most Anticipated Nintendo Switch 1 & 2 Games In 2027",
+      "url": "https://www.nintendolife.com/guides/our-most-anticipated-nintendo-switch-1-and-2-games-in-2027",
+      "canonical": "nintendolife.com/guides/our-most-anticipated-nintendo-switch-1-and-2-games-in-2027",
+      "published_dt": "2026-12-31T20:00:00+06:00",
+      "published_date": "2026-12-31T20:00:00+06:00",
+      "source": "Nintendo Life",
+      "region": "Gaming",
+      "excerpt": "New year, new games. Nintendo is fully in its stride with the Switch 2, and 2027 looks to be a stacked year for the console. Big tentpole franchises are making the jump, and the third parties aren't just porting games anymore — they're consistently coming day-and-date. Metroid , Kirby , Xenoblade , and Pokémon are all getting new mainline games — and we're crossing our fingers for a certain overalled guy to join the fray. Read the full article on nintendolife.com",
+      "image": "https://images.nintendolife.com/b4c72ade2636a/large.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-31T21:59:36.572001+06:00",
+      "last_seen": "2026-12-31T21:59:36.572004+06:00"
+    },
+    "nintendolife.com/news/2026/12/queens-domain-sequel-is-unlikely-but-next-game-will-take-place-in-connected-universe": {
+      "title": "Queen's Domain Sequel Is Unlikely, But Next Game Will Take Place In \"Connected Universe\"",
+      "url": "https://www.nintendolife.com/news/2026/12/queens-domain-sequel-is-unlikely-but-next-game-will-take-place-in-connected-universe",
+      "canonical": "nintendolife.com/news/2026/12/queens-domain-sequel-is-unlikely-but-next-game-will-take-place-in-connected-universe",
+      "published_dt": "2026-12-31T19:30:00+06:00",
+      "published_date": "2026-12-31T19:30:00+06:00",
+      "source": "Nintendo Life",
+      "region": "Gaming",
+      "excerpt": "\"We were gonna probably not approach sequels ever\". It's safe to say that Queen's Domain has been a hit, selling 500,000 copies in just a few months and appearing in various Game of the Year lists across the industry — including our own. But those of you hoping for a sequel from Freshly Baked Games may be waiting a while, as Eric Berger — one half of the team — told Polygon that it's not really on the cards, and instead it's the idea of a shared universe that interests them. Read the full article on nintendolife.com",
+      "image": "https://images.nintendolife.com/07b6df2b1766d/large.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-31T21:59:36.572229+06:00",
+      "last_seen": "2026-12-31T21:59:36.572231+06:00"
+    },
+    "nintendolife.com/guides/60plus-of-the-best-switch-1-and-2-games-discounted-in-nintendos-play-the-hits-sale-north-america": {
+      "title": "Guide: 60+ Of The Best Switch 1 & 2 Games Discounted In Nintendo's 'Play The Hits' Sale (North America)",
+      "url": "https://www.nintendolife.com/guides/60plus-of-the-best-switch-1-and-2-games-discounted-in-nintendos-play-the-hits-sale-north-america",
+      "canonical": "nintendolife.com/guides/60plus-of-the-best-switch-1-and-2-games-discounted-in-nintendos-play-the-hits-sale-north-america",
+      "published_dt": "2026-12-31T19:00:00+06:00",
+      "published_date": "2026-12-31T19:00:00+06:00",
+      "source": "Nintendo Life",
+      "region": "Gaming",
+      "excerpt": "Every game we scored 9/10 or higher. Just a reminder that this sale runs until 3rd January . Enjoy! Hot off the back of Europe's ' Holiday Deals ' sale, Nintendo of America has introduced one of its own for those across the pond. Read the full article on nintendolife.com",
+      "image": "https://images.nintendolife.com/aa4bfdf59ce96/large.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-31T21:59:36.572455+06:00",
+      "last_seen": "2026-12-31T21:59:36.572457+06:00"
+    },
+    "pushsquare.com/news/2026/12/zenless-zone-zero-teases-its-new-cast-of-characters-as-competition-hots-up-in-2027": {
+      "title": "Zenless Zone Zero Teases Its New Cast of Characters as Competition Hots Up in 2027",
+      "url": "https://www.pushsquare.com/news/2026/12/zenless-zone-zero-teases-its-new-cast-of-characters-as-competition-hots-up-in-2027",
+      "canonical": "pushsquare.com/news/2026/12/zenless-zone-zero-teases-its-new-cast-of-characters-as-competition-hots-up-in-2027",
+      "published_dt": "2026-12-31T21:30:00+06:00",
+      "published_date": "2026-12-31T21:30:00+06:00",
+      "source": "Push Square",
+      "region": "Gaming",
+      "excerpt": "Time is limited. In the increasingly crowded PS5 gacha game space, competition is at an all-time high. Following the recent release of the surprisingly strong Silver Palace , and with the highly anticipated Ananta a little over two weeks away, free-to-play titles are fighting for time more than ever. Read the full article on pushsquare.com",
+      "image": "https://images.pushsquare.com/8772de5f5f23e/large.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-31T21:59:37.050826+06:00",
+      "last_seen": "2026-12-31T21:59:37.050830+06:00"
+    },
+    "purexbox.com/features/game-of-the-year-pure-xbox-readers-20-most-anticipated-xbox-games-of-2027": {
+      "title": "Game Of The Year: Pure Xbox Readers' 20 Most Anticipated Xbox Games Of 2027",
+      "url": "https://www.purexbox.com/features/game-of-the-year-pure-xbox-readers-20-most-anticipated-xbox-games-of-2027",
+      "canonical": "purexbox.com/features/game-of-the-year-pure-xbox-readers-20-most-anticipated-xbox-games-of-2027",
+      "published_dt": "2026-12-31T20:10:00+06:00",
+      "published_date": "2026-12-31T20:10:00+06:00",
+      "source": "Pure Xbox",
+      "region": "Gaming",
+      "excerpt": "As voted by you! It's time to wrap up our Game of the Year conversations for another year by looking ahead at what's to come. A couple of weeks ago, we asked Pure Xbox readers to vote for their most anticipated Xbox games of 2027, providing a mahoosive list of 75 titles. And even that was after we'd culled it down enough to fit our poll system. Read the full article on purexbox.com",
+      "image": "https://images.purexbox.com/73b4d1a6fa6f4/large.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-31T21:59:37.393464+06:00",
+      "last_seen": "2026-12-31T21:59:37.393468+06:00"
+    },
+    "siliconera.com/preview-hell-maiden-mixes-bullet-hell-elements-with-vampire-survivors": {
+      "title": "Preview: Hell Maiden Mixes Bullet Hell Elements With Vampire Survivors",
+      "url": "https://www.siliconera.com/preview-hell-maiden-mixes-bullet-hell-elements-with-vampire-survivors/",
+      "canonical": "siliconera.com/preview-hell-maiden-mixes-bullet-hell-elements-with-vampire-survivors",
+      "published_dt": "2026-12-31T20:00:00+06:00",
+      "published_date": "2026-12-31T20:00:00+06:00",
+      "source": "Siliconera",
+      "region": "Gaming",
+      "excerpt": "Hell Maiden already features AstralShift’s trademark style and seems to include substantial combat too.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-31T21:59:37.694723+06:00",
+      "last_seen": "2026-12-31T21:59:37.694726+06:00"
     }
   },
   "events": {
@@ -2929,213 +2796,6 @@
           "claims": [
             "Tar Trek update adds new biomes and creatures",
             "Developers discuss early‑access phase as Tar Trek update launches"
-          ]
-        }
-      ]
-    },
-    "evt_0465f91efa2af4": {
-      "event_id": "evt_0465f91efa2af4",
-      "event_key": "enshrouded roadmap 2027 announcement news",
-      "event_subject": "Enshrouded",
-      "event_type": "other",
-      "event_frame": {
-        "event_key": "enshrouded roadmap 2027 announcement news",
-        "subject": "Enshrouded",
-        "event_type": "other",
-        "action": "announce",
-        "status": "published",
-        "modality": "unknown",
-        "game": "Enshrouded",
-        "franchise": "Enshrouded",
-        "institution": "Keen Games",
-        "target": "2027 content roadmap",
-        "platforms": [],
-        "topic": "roadmap announcement"
-      },
-      "sources": [
-        "Insider Gaming"
-      ],
-      "event_sources": [
-        "Insider Gaming"
-      ],
-      "claims": [
-        "Keen Games revealed 2027 roadmap featuring new mount ability, creative mode and DLC"
-      ],
-      "importance_score": 46,
-      "coverage_score": 2,
-      "originality_score": 12,
-      "significance_score": 12,
-      "freshness_score": 10,
-      "source_trust_score": 10,
-      "headline": "Enshrouded 2027 Roadmap Unveils Free Updates, New Expansions, and Xbox Release",
-      "summary": "Keen Games announced a 2027 roadmap delivering free content, paid expansions, vanity packs, Creative Mode, and an Xbox Series X|S launch for Enshrouded.",
-      "published_at": "2026-12-01T21:32:13+06:00",
-      "selected_at": "2026-12-01T17:29:08.861840+00:00",
-      "status": "published",
-      "message_id": 1157,
-      "published_versions": [
-        {
-          "published_at": "2026-12-01T17:29:08.861840+00:00",
-          "headline": "Enshrouded 2027 Roadmap Unveils Free Updates, New Expansions, and Xbox Release",
-          "claims": [
-            "Keen Games revealed 2027 roadmap featuring new mount ability, creative mode and DLC"
-          ]
-        }
-      ]
-    },
-    "evt_daeda2a79500f6": {
-      "event_id": "evt_daeda2a79500f6",
-      "event_key": "second stone multi platform launch announcement news",
-      "event_subject": "Second Stone",
-      "event_type": "release",
-      "event_frame": {
-        "event_key": "second stone multi platform launch announcement news",
-        "subject": "Second Stone",
-        "event_type": "release",
-        "action": "announce",
-        "status": "published",
-        "modality": "unknown",
-        "game": "Second Stone",
-        "franchise": "Second Stone",
-        "institution": "",
-        "target": "PS5, Xbox Series, Switch 2 versions",
-        "platforms": [
-          "PlayStation 5",
-          "Xbox Series",
-          "Switch 2"
-        ],
-        "topic": "multi‑platform launch"
-      },
-      "sources": [
-        "Gematsu"
-      ],
-      "event_sources": [
-        "Gematsu"
-      ],
-      "claims": [
-        "Second Stone will launch on PS5, Xbox Series and Switch 2"
-      ],
-      "importance_score": 46,
-      "coverage_score": 2,
-      "originality_score": 12,
-      "significance_score": 12,
-      "freshness_score": 10,
-      "source_trust_score": 10,
-      "headline": "Second Stone Expands to PS5, Xbox Series, and Switch 2",
-      "summary": "Action RPG Second Stone will launch on PlayStation 5, Xbox Series, Switch 2, and PC, offering high‑mobility combat and modular build customization.",
-      "published_at": "2026-12-01T21:31:39+06:00",
-      "selected_at": "2026-12-01T17:29:14.692362+00:00",
-      "status": "published",
-      "message_id": 1158,
-      "published_versions": [
-        {
-          "published_at": "2026-12-01T17:29:14.692362+00:00",
-          "headline": "Second Stone Expands to PS5, Xbox Series, and Switch 2",
-          "claims": [
-            "Second Stone will launch on PS5, Xbox Series and Switch 2"
-          ]
-        }
-      ]
-    },
-    "evt_d0dada7cca02c9": {
-      "event_id": "evt_d0dada7cca02c9",
-      "event_key": "skyblivion release date delay announcement news",
-      "event_subject": "Skyblivion",
-      "event_type": "release",
-      "event_frame": {
-        "event_key": "skyblivion release date delay announcement news",
-        "subject": "Skyblivion",
-        "event_type": "release",
-        "action": "announce",
-        "status": "published",
-        "modality": "unknown",
-        "game": "Skyblivion",
-        "franchise": "Skyblivion",
-        "institution": "Skyblivion Team",
-        "target": "2027 release date locked in",
-        "platforms": [],
-        "topic": "release schedule"
-      },
-      "sources": [
-        "PC Gamer"
-      ],
-      "event_sources": [
-        "PC Gamer"
-      ],
-      "claims": [
-        "Skyblivion officially locked in a 2027 release date after delay"
-      ],
-      "importance_score": 44,
-      "coverage_score": 2,
-      "originality_score": 10,
-      "significance_score": 14,
-      "freshness_score": 10,
-      "source_trust_score": 8,
-      "headline": "Skyblivion Locks In Q1 2027 Release After Series of Delays",
-      "summary": "The community‑driven remake of The Elder Scrolls IV, built on Skyrim Special Edition’s engine, is now officially slated for launch in the first quarter of 2027.",
-      "published_at": "2026-12-01T21:14:31+06:00",
-      "selected_at": "2026-12-01T17:29:20.187040+00:00",
-      "status": "published",
-      "message_id": 1159,
-      "published_versions": [
-        {
-          "published_at": "2026-12-01T17:29:20.187040+00:00",
-          "headline": "Skyblivion Locks In Q1 2027 Release After Series of Delays",
-          "claims": [
-            "Skyblivion officially locked in a 2027 release date after delay"
-          ]
-        }
-      ]
-    },
-    "evt_4db04a13a625ef": {
-      "event_id": "evt_4db04a13a625ef",
-      "event_key": "lufia i ii switch release announcement news",
-      "event_subject": "Lufia I & II: The Sinistrals Saga",
-      "event_type": "release",
-      "event_frame": {
-        "event_key": "lufia i ii switch release announcement news",
-        "subject": "Lufia I & II: The Sinistrals Saga",
-        "event_type": "release",
-        "action": "announce",
-        "status": "published",
-        "modality": "unknown",
-        "game": "Lufia I & II: The Sinistrals Saga",
-        "franchise": "Lufia",
-        "institution": "Clear River Games / Taito",
-        "target": "Switch 1 & 2 release April 2027",
-        "platforms": [
-          "Switch 1",
-          "Switch 2"
-        ],
-        "topic": "release announcement"
-      },
-      "sources": [
-        "Nintendo Life"
-      ],
-      "event_sources": [
-        "Nintendo Life"
-      ],
-      "claims": [
-        "Lufia I & II will launch on Switch 1 and 2 in April 2027, with physical editions planned"
-      ],
-      "importance_score": 42,
-      "coverage_score": 2,
-      "originality_score": 10,
-      "significance_score": 12,
-      "freshness_score": 10,
-      "source_trust_score": 8,
-      "headline": "Lufia I & II: The Sinistrals Saga Launches on Switch April 2027",
-      "summary": "Classic SNES RPGs Lufia I & II arrive on Switch on 22nd April 2027 with new quality‑of‑life features and multiple collector editions.",
-      "published_at": "2026-12-01T21:30:00+06:00",
-      "selected_at": "2026-12-01T17:29:25.547318+00:00",
-      "status": "published",
-      "message_id": 1160,
-      "published_versions": [
-        {
-          "published_at": "2026-12-01T17:29:25.547318+00:00",
-          "headline": "Lufia I & II: The Sinistrals Saga Launches on Switch April 2027",
-          "claims": [
-            "Lufia I & II will launch on Switch 1 and 2 in April 2027, with physical editions planned"
           ]
         }
       ]
@@ -13589,6 +13249,52 @@
           "claims": [
             "List of titles removed from stores in 2026"
           ]
+        }
+      ]
+    },
+    "evt_e8d769456e437b": {
+      "event_id": "evt_e8d769456e437b",
+      "event_key": "gta 6 year in review analysis",
+      "event_subject": "Grand Theft Auto 6",
+      "event_type": "review",
+      "event_frame": {
+        "event_key": "gta 6 year in review analysis",
+        "subject": "Grand Theft Auto 6",
+        "event_type": "review",
+        "action": "analyze_year_performance",
+        "status": "published",
+        "modality": "unknown",
+        "game": "Grand Theft Auto VI",
+        "franchise": "Grand Theft Auto",
+        "institution": "Insider Gaming",
+        "target": "",
+        "platforms": [],
+        "topic": "hype_vs_reality"
+      },
+      "sources": [
+        "Insider Gaming"
+      ],
+      "event_sources": [
+        "Insider Gaming"
+      ],
+      "claims": [],
+      "importance_score": 64,
+      "coverage_score": 2,
+      "originality_score": 12,
+      "significance_score": 30,
+      "freshness_score": 10,
+      "source_trust_score": 10,
+      "headline": "GTA 6 Lives Up to Hype, But Not All Players Are Satisfied",
+      "summary": "Six weeks after launch, Rockstar’s GTA 6 dazzles with record sales and massive world depth, yet performance and story issues divide fans.",
+      "published_at": "2026-12-31T20:00:00+06:00",
+      "selected_at": "2026-12-31T16:03:51.682157+00:00",
+      "status": "published",
+      "message_id": 1380,
+      "published_versions": [
+        {
+          "published_at": "2026-12-31T16:03:51.682157+00:00",
+          "headline": "GTA 6 Lives Up to Hype, But Not All Players Are Satisfied",
+          "claims": []
         }
       ]
     }
@@ -306618,10 +306324,648 @@
         "total": 31
       },
       "last_seen": "2026-12-31T13:43:25.347723+06:00"
+    },
+    "evt_e8d769456e437b": {
+      "event_id": "evt_e8d769456e437b",
+      "event_key": "gta 6 year in review analysis",
+      "event_subject": "Grand Theft Auto 6",
+      "event_type": "review",
+      "event_frame": {
+        "event_key": "gta 6 year in review analysis",
+        "subject": "Grand Theft Auto 6",
+        "event_type": "review",
+        "action": "analyze_year_performance",
+        "status": "published",
+        "modality": "unknown",
+        "game": "Grand Theft Auto VI",
+        "franchise": "Grand Theft Auto",
+        "institution": "Insider Gaming",
+        "target": "",
+        "platforms": [],
+        "topic": "hype_vs_reality"
+      },
+      "modality": "unknown",
+      "topic": "hype_vs_reality",
+      "institution": "Insider Gaming",
+      "sources": [
+        "Insider Gaming"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 64,
+      "score_breakdown": {
+        "significance": 30,
+        "coverage": 2,
+        "originality": 12,
+        "freshness": 10,
+        "source_trust": 10,
+        "total": 64
+      },
+      "last_seen": "2026-12-31T22:01:44.113308+06:00"
+    },
+    "evt_ff13a525fbfcfe": {
+      "event_id": "evt_ff13a525fbfcfe",
+      "event_key": "sony tariff refund lawsuit trump government",
+      "event_subject": "Sony",
+      "event_type": "legal",
+      "event_frame": {
+        "event_key": "sony tariff refund lawsuit trump government",
+        "subject": "Sony",
+        "event_type": "legal",
+        "action": "file_lawsuit",
+        "status": "ongoing",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Sony Interactive Entertainment",
+        "target": "U.S. government (Trump administration)",
+        "platforms": [],
+        "topic": "tariff_refund"
+      },
+      "modality": "unknown",
+      "topic": "tariff_refund",
+      "institution": "Sony Interactive Entertainment",
+      "sources": [
+        "Kotaku"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "full tariff refund"
+      ],
+      "importance_score": 46,
+      "score_breakdown": {
+        "significance": 20,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 46
+      },
+      "last_seen": "2026-12-31T22:01:44.113327+06:00"
+    },
+    "evt_08d2f133b4ea27": {
+      "event_id": "evt_08d2f133b4ea27",
+      "event_key": "stalker 2 major update teaser 2027",
+      "event_subject": "Stalker 2",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "stalker 2 major update teaser 2027",
+        "subject": "Stalker 2",
+        "event_type": "other",
+        "action": "tease_major_update",
+        "status": "announced",
+        "modality": "unknown",
+        "game": "Stalker 2",
+        "franchise": "Stalker 2",
+        "institution": "",
+        "target": "",
+        "platforms": [
+          "PC",
+          "PS5",
+          "Xbox Series X|S"
+        ],
+        "topic": "2027_update"
+      },
+      "modality": "unknown",
+      "topic": "2027_update",
+      "institution": "",
+      "sources": [
+        "Polygon"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 40,
+      "score_breakdown": {
+        "significance": 10,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 40
+      },
+      "last_seen": "2026-12-31T22:01:44.113331+06:00"
+    },
+    "evt_1775841a51784c": {
+      "event_id": "evt_1775841a51784c",
+      "event_key": "nintendo anticipated switch1 2 games 2027",
+      "event_subject": "Nintendo",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "nintendo anticipated switch1 2 games 2027",
+        "subject": "Nintendo",
+        "event_type": "other",
+        "action": "compile_anticipated_games_guide",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Nintendo",
+        "target": "",
+        "platforms": [
+          "Switch",
+          "Switch 2"
+        ],
+        "topic": "2027_lineup"
+      },
+      "modality": "unknown",
+      "topic": "2027_lineup",
+      "institution": "Nintendo",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 38,
+      "score_breakdown": {
+        "significance": 8,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 38
+      },
+      "last_seen": "2026-12-31T22:01:44.113335+06:00"
+    },
+    "evt_06cad22c5356ac": {
+      "event_id": "evt_06cad22c5356ac",
+      "event_key": "queen s domain sequel unlikely shared universe statement",
+      "event_subject": "Queen's Domain",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "queen s domain sequel unlikely shared universe statement",
+        "subject": "Queen's Domain",
+        "event_type": "other",
+        "action": "announce_sequel_unlikely_and_shared_universe",
+        "status": "confirmed",
+        "modality": "unknown",
+        "game": "Queen's Domain",
+        "franchise": "Queen's Domain",
+        "institution": "Freshly Baked Games",
+        "target": "",
+        "platforms": [],
+        "topic": "future_plans"
+      },
+      "modality": "unknown",
+      "topic": "future_plans",
+      "institution": "Freshly Baked Games",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 38,
+      "score_breakdown": {
+        "significance": 8,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 38
+      },
+      "last_seen": "2026-12-31T22:01:44.113338+06:00"
+    },
+    "evt_9a575676d11ee4": {
+      "event_id": "evt_9a575676d11ee4",
+      "event_key": "the duskbloods preview 2027",
+      "event_subject": "The Duskbloods",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "the duskbloods preview 2027",
+        "subject": "The Duskbloods",
+        "event_type": "other",
+        "action": "preview_game",
+        "status": "previewed",
+        "modality": "unknown",
+        "game": "The Duskbloods",
+        "franchise": "The Duskbloods",
+        "institution": "",
+        "target": "",
+        "platforms": [],
+        "topic": "FromSoftware_gamble"
+      },
+      "modality": "unknown",
+      "topic": "FromSoftware_gamble",
+      "institution": "",
+      "sources": [
+        "VGC"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 41,
+      "score_breakdown": {
+        "significance": 7,
+        "coverage": 2,
+        "originality": 12,
+        "freshness": 10,
+        "source_trust": 10,
+        "total": 41
+      },
+      "last_seen": "2026-12-31T22:01:44.113341+06:00"
+    },
+    "evt_86f50a96bbe6c2": {
+      "event_id": "evt_86f50a96bbe6c2",
+      "event_key": "fate extra record opening movie release",
+      "event_subject": "Fate/EXTRA Record",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "fate extra record opening movie release",
+        "subject": "Fate/EXTRA Record",
+        "event_type": "other",
+        "action": "release_opening_movie",
+        "status": "published",
+        "modality": "unknown",
+        "game": "Fate/EXTRA Record",
+        "franchise": "Fate",
+        "institution": "Aniplex",
+        "target": "",
+        "platforms": [],
+        "topic": "opening_movie"
+      },
+      "modality": "unknown",
+      "topic": "opening_movie",
+      "institution": "Aniplex",
+      "sources": [
+        "Gematsu"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 39,
+      "score_breakdown": {
+        "significance": 5,
+        "coverage": 2,
+        "originality": 12,
+        "freshness": 10,
+        "source_trust": 10,
+        "total": 39
+      },
+      "last_seen": "2026-12-31T22:01:44.113344+06:00"
+    },
+    "evt_4eeb58855192fe": {
+      "event_id": "evt_4eeb58855192fe",
+      "event_key": "melty blood twi lumina satsuki yumizuka trailer release",
+      "event_subject": "Melty Blood: Twi-Lumina",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "melty blood twi lumina satsuki yumizuka trailer release",
+        "subject": "Melty Blood: Twi-Lumina",
+        "event_type": "other",
+        "action": "release_trailer_and_opening_animation",
+        "status": "published",
+        "modality": "unknown",
+        "game": "Melty Blood: Twi-Lumina",
+        "franchise": "Melty Blood: Twi-Lumina",
+        "institution": "Aniplex / French-Bread",
+        "target": "",
+        "platforms": [],
+        "topic": "Satsuki_Yumizuka"
+      },
+      "modality": "unknown",
+      "topic": "Satsuki_Yumizuka",
+      "institution": "Aniplex / French-Bread",
+      "sources": [
+        "Gematsu"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 39,
+      "score_breakdown": {
+        "significance": 5,
+        "coverage": 2,
+        "originality": 12,
+        "freshness": 10,
+        "source_trust": 10,
+        "total": 39
+      },
+      "last_seen": "2026-12-31T22:01:44.113347+06:00"
+    },
+    "evt_27fd7e5ba7e837": {
+      "event_id": "evt_27fd7e5ba7e837",
+      "event_key": "slitterhead rating approval switch2 taiwan",
+      "event_subject": "Slitterhead",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "slitterhead rating approval switch2 taiwan",
+        "subject": "Slitterhead",
+        "event_type": "other",
+        "action": "receive_rating_approval",
+        "status": "confirmed",
+        "modality": "unknown",
+        "game": "Slitterhead",
+        "franchise": "Slitterhead",
+        "institution": "Taiwanese Rating Board",
+        "target": "Nintendo Switch 2",
+        "platforms": [
+          "Switch 2"
+        ],
+        "topic": "rating"
+      },
+      "modality": "unknown",
+      "topic": "rating",
+      "institution": "Taiwanese Rating Board",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 35,
+      "score_breakdown": {
+        "significance": 5,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 35
+      },
+      "last_seen": "2026-12-31T22:01:44.113349+06:00"
+    },
+    "evt_ac81c85d1aa99a": {
+      "event_id": "evt_ac81c85d1aa99a",
+      "event_key": "zenless zone zero character cast teaser 2027",
+      "event_subject": "Zenless Zone Zero",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "zenless zone zero character cast teaser 2027",
+        "subject": "Zenless Zone Zero",
+        "event_type": "other",
+        "action": "tease_new_characters",
+        "status": "announced",
+        "modality": "unknown",
+        "game": "Zenless Zone Zero",
+        "franchise": "Zenless Zone Zero",
+        "institution": "",
+        "target": "",
+        "platforms": [
+          "PS5"
+        ],
+        "topic": "new_cast"
+      },
+      "modality": "unknown",
+      "topic": "new_cast",
+      "institution": "",
+      "sources": [
+        "Push Square"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 35,
+      "score_breakdown": {
+        "significance": 5,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 35
+      },
+      "last_seen": "2026-12-31T22:01:44.113352+06:00"
+    },
+    "evt_50727a145df657": {
+      "event_id": "evt_50727a145df657",
+      "event_key": "hell maiden bullet hell vampire survivors preview",
+      "event_subject": "Hell Maiden",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "hell maiden bullet hell vampire survivors preview",
+        "subject": "Hell Maiden",
+        "event_type": "other",
+        "action": "preview_gameplay_elements",
+        "status": "previewed",
+        "modality": "unknown",
+        "game": "Hell Maiden",
+        "franchise": "Hell Maiden",
+        "institution": "Siliconera",
+        "target": "",
+        "platforms": [],
+        "topic": "bullet_hell_vampire_survivors"
+      },
+      "modality": "unknown",
+      "topic": "bullet_hell_vampire_survivors",
+      "institution": "Siliconera",
+      "sources": [
+        "Siliconera"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 31,
+      "score_breakdown": {
+        "significance": 5,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 31
+      },
+      "last_seen": "2026-12-31T22:01:44.113355+06:00"
+    },
+    "evt_18a8bf5bc99ca8": {
+      "event_id": "evt_18a8bf5bc99ca8",
+      "event_key": "palworld lead comparison crimson desert rdr2",
+      "event_subject": "Palworld lead",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "palworld lead comparison crimson desert rdr2",
+        "subject": "Palworld lead",
+        "event_type": "other",
+        "action": "compare_Crimson_Desert_to_RDR2",
+        "status": "published",
+        "modality": "unknown",
+        "game": "Crimson Desert",
+        "franchise": "Crimson Desert",
+        "institution": "",
+        "target": "",
+        "platforms": [],
+        "topic": "comparison"
+      },
+      "modality": "unknown",
+      "topic": "comparison",
+      "institution": "",
+      "sources": [
+        "GamesRadar+"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "\"like Red Dead Redemption 2 on steroids\""
+      ],
+      "importance_score": 30,
+      "score_breakdown": {
+        "significance": 4,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 30
+      },
+      "last_seen": "2026-12-31T22:01:44.113357+06:00"
+    },
+    "evt_dd8c7a2272828d": {
+      "event_id": "evt_dd8c7a2272828d",
+      "event_key": "zelda post ocarina of time remake recommendations",
+      "event_subject": "Zelda series",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "zelda post ocarina of time remake recommendations",
+        "subject": "Zelda series",
+        "event_type": "other",
+        "action": "list_best_followup_games",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "The Legend of Zelda",
+        "institution": "",
+        "target": "",
+        "platforms": [],
+        "topic": "post_remake"
+      },
+      "modality": "unknown",
+      "topic": "post_remake",
+      "institution": "",
+      "sources": [
+        "Kotaku"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 30,
+      "score_breakdown": {
+        "significance": 4,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 30
+      },
+      "last_seen": "2026-12-31T22:01:44.113360+06:00"
+    },
+    "evt_fded081407a0da": {
+      "event_id": "evt_fded081407a0da",
+      "event_key": "pc gamer jody macgregor top10 2026",
+      "event_subject": "Jody Macgregor",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "pc gamer jody macgregor top10 2026",
+        "subject": "Jody Macgregor",
+        "event_type": "other",
+        "action": "publish_top10_list",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "PC Gamer",
+        "target": "",
+        "platforms": [],
+        "topic": "top10_2026"
+      },
+      "modality": "unknown",
+      "topic": "top10_2026",
+      "institution": "PC Gamer",
+      "sources": [
+        "PC Gamer"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 33,
+      "score_breakdown": {
+        "significance": 3,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 33
+      },
+      "last_seen": "2026-12-31T22:01:44.113362+06:00"
+    },
+    "evt_1008ed28d07cf3": {
+      "event_id": "evt_1008ed28d07cf3",
+      "event_key": "pure xbox readers most anticipated 2027",
+      "event_subject": "Pure Xbox",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "pure xbox readers most anticipated 2027",
+        "subject": "Pure Xbox",
+        "event_type": "other",
+        "action": "publish_reader_poll_results",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Pure Xbox",
+        "target": "",
+        "platforms": [],
+        "topic": "most_anticipated_2027"
+      },
+      "modality": "unknown",
+      "topic": "most_anticipated_2027",
+      "institution": "Pure Xbox",
+      "sources": [
+        "Pure Xbox"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 33,
+      "score_breakdown": {
+        "significance": 3,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 33
+      },
+      "last_seen": "2026-12-31T22:01:44.113365+06:00"
+    },
+    "evt_739977b5ca80ca": {
+      "event_id": "evt_739977b5ca80ca",
+      "event_key": "winter 2027 anime upcoming list",
+      "event_subject": "Winter 2027 Anime",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "winter 2027 anime upcoming list",
+        "subject": "Winter 2027 Anime",
+        "event_type": "other",
+        "action": "publish_upcoming_anime_guide",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Kotaku",
+        "target": "",
+        "platforms": [],
+        "topic": "anime_2027"
+      },
+      "modality": "unknown",
+      "topic": "anime_2027",
+      "institution": "Kotaku",
+      "sources": [
+        "Kotaku"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 28,
+      "score_breakdown": {
+        "significance": 2,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 28
+      },
+      "last_seen": "2026-12-31T22:01:44.113368+06:00"
     }
   },
   "posted_event_ids": [
-    "evt_039229551c3fda",
     "evt_309e1cf190198d",
     "evt_50b14aa45fa3ec",
     "evt_af1702c463b4f6",
@@ -307120,7 +307464,8 @@
     "evt_74c9a6cdb067aa",
     "evt_f09279d34ce196",
     "evt_df379879f2ccb6",
-    "evt_60c7716c574ede"
+    "evt_60c7716c574ede",
+    "evt_e8d769456e437b"
   ],
   "recent_titles": [
     "playstation owned dark outlaw games cancels doom inspired project",
@@ -307522,10 +307867,11 @@
     "tom holland s uncharted film set to vanish from hulu streaming",
     "xbox faces massive layoffs reorg and uncertain future after ceo shake up",
     "remedy signals new alan wake chapter after control resonant release",
-    "2026 digital purge major games vanish from stores"
+    "2026 digital purge major games vanish from stores",
+    "gta 6 lives up to hype but not all players are satisfied"
   ],
   "category_coverage": {
-    "Game Updates": "2026-12-31T03:49:51.558642+06:00",
+    "Game Updates": "2026-12-31T22:03:51.682188+06:00",
     "Major Releases": "2026-12-30T21:54:48.628581+06:00",
     "Steam": "2026-11-10T23:08:27.321312+06:00",
     "Xbox": "2026-10-20T21:50:12.177319+06:00",
