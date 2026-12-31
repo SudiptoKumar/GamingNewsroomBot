@@ -4,461 +4,141 @@
     "https://feeds.ign.com/ign/all": {
       "etag": "W/\"1ad8b-wKcMBy79lavp7jH9kuBNBGj9hwk\"",
       "last_modified": null,
-      "last_checked": "2026-12-31T21:59:31.911906+06:00",
-      "fail_count": 58,
+      "last_checked": "2027-01-01T03:48:25.560351+06:00",
+      "fail_count": 59,
       "alerted": true
     },
     "https://www.gamespot.com/feeds/mashup/": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-31T21:59:31.963113+06:00",
+      "last_checked": "2027-01-01T03:48:25.613118+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "\"6b367af4-aad\"",
-      "last_modified": "Thu, 31 Dec 2026 15:55:32 GMT",
-      "last_checked": "2026-12-31T21:59:32.365589+06:00",
+      "etag": "\"6b36ccfc-ad4\"",
+      "last_modified": "Thu, 31 Dec 2026 21:45:32 GMT",
+      "last_checked": "2027-01-01T03:48:25.968789+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.eurogamer.net/?format=rss": {
       "etag": null,
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT",
-      "last_checked": "2026-12-31T21:59:32.426391+06:00",
-      "fail_count": 25,
+      "last_checked": "2027-01-01T03:48:26.049791+06:00",
+      "fail_count": 26,
       "alerted": true
     },
     "https://www.gematsu.com/feed": {
-      "etag": "W/\"d9c9153db036fc727dab966d45d76245\"",
-      "last_modified": "Thu, 31 Dec 2026 14:57:49 GMT",
-      "last_checked": "2026-12-31T21:59:32.664399+06:00",
+      "etag": "W/\"fcbfc71794fb51cbe037e5535970eb21\"",
+      "last_modified": "Thu, 31 Dec 2026 18:02:41 GMT",
+      "last_checked": "2027-01-01T03:48:26.276697+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.pcgamer.com/feeds.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-31T21:59:32.882123+06:00",
+      "last_checked": "2027-01-01T03:48:26.520888+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.polygon.com/rss/index.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-31T21:59:33.711675+06:00",
+      "last_checked": "2027-01-01T03:48:27.339450+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://kotaku.com/rss": {
-      "etag": "W/\"217748ae7cd64264b3ae729082bb566d\"",
-      "last_modified": "Thu, 31 Dec 2026 15:48:59 GMT",
-      "last_checked": "2026-12-31T21:59:34.337788+06:00",
+      "etag": "W/\"d744b19169fd1405ee1be95a2ee8f467\"",
+      "last_modified": "Thu, 31 Dec 2026 19:00:14 GMT",
+      "last_checked": "2027-01-01T03:48:27.575220+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gamesradar.com/feeds.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-31T21:59:34.416087+06:00",
+      "last_checked": "2027-01-01T03:48:27.650442+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "http://feeds.feedburner.com/RockPaperShotgun": {
       "etag": null,
-      "last_modified": "Thu, 31 Dec 2026 10:59:57 GMT",
-      "last_checked": "2026-12-31T21:59:34.822267+06:00",
+      "last_modified": "Thu, 31 Dec 2026 17:41:54 GMT",
+      "last_checked": "2027-01-01T03:48:28.041216+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gamedeveloper.com/rss.xml": {
       "etag": null,
-      "last_modified": "Thu, 31 Dec 2026 15:59:35 GMT",
-      "last_checked": "2026-12-31T21:59:35.619942+06:00",
+      "last_modified": "Thu, 31 Dec 2026 21:48:28 GMT",
+      "last_checked": "2027-01-01T03:48:28.674137+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"eb16e7079ce99bc016f3032706ce3d9c\"",
-      "last_modified": "Thu, 31 Dec 2026 14:00:00 GMT",
-      "last_checked": "2026-12-31T21:59:36.217429+06:00",
+      "etag": "W/\"9bf2f8e6e19b5cb2dae1398f2c564605\"",
+      "last_modified": "Thu, 31 Dec 2026 20:00:00 GMT",
+      "last_checked": "2027-01-01T03:48:29.268053+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.nintendolife.com/feeds/latest": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-31T21:59:36.557079+06:00",
+      "last_checked": "2027-01-01T03:48:29.644335+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.pushsquare.com/feeds/latest": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-31T21:59:37.036887+06:00",
+      "last_checked": "2027-01-01T03:48:30.001573+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.purexbox.com/feeds/latest": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-31T21:59:37.381031+06:00",
+      "last_checked": "2027-01-01T03:48:30.214958+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.shacknews.com/feed": {
-      "last_checked": "2026-12-31T21:59:37.606421+06:00",
-      "fail_count": 272,
+      "last_checked": "2027-01-01T03:48:30.473515+06:00",
+      "fail_count": 273,
       "alerted": true
     },
     "https://www.siliconera.com/feed/": {
-      "etag": "W/\"5c85f6a6fb15e097a32025a650fde3de\"",
-      "last_modified": "Thu, 31 Dec 2026 14:00:07 GMT",
-      "last_checked": "2026-12-31T21:59:37.662271+06:00",
+      "etag": "W/\"ba7e6a19f1a277b6d41c26faba41d097\"",
+      "last_modified": "Thu, 31 Dec 2026 21:05:35 GMT",
+      "last_checked": "2027-01-01T03:48:30.523794+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.vg247.com/feed": {
       "etag": null,
       "last_modified": "Tue, 02 Jun 2026 08:41:21 GMT",
-      "last_checked": "2026-12-31T21:59:37.752586+06:00",
+      "last_checked": "2027-01-01T03:48:30.635579+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://techraptor.net/gaming/rss.xml": {
-      "last_checked": "2026-12-31T21:59:37.887855+06:00",
-      "fail_count": 272,
+      "last_checked": "2027-01-01T03:48:30.783381+06:00",
+      "fail_count": 273,
       "alerted": true
     },
     "https://www.escapistmagazine.com/v2/feed/": {
       "etag": "W/\"ea1be89bdda4df4ad3367892f3ac73a1\"",
       "last_modified": "Thu, 31 Dec 2026 07:23:13 GMT",
-      "last_checked": "2026-12-31T21:59:38.782673+06:00",
+      "last_checked": "2027-01-01T03:48:30.939357+06:00",
       "fail_count": 0,
       "alerted": false
     }
   },
   "queue": {
-    "gematsu.com/2026/12/bringer-mobile-tech-alpha-for-android-set-for-january-2027": {
-      "title": "Bringer ‘Mobile Tech Alpha’ for Android set for January 2027",
-      "url": "https://www.gematsu.com/2026/12/bringer-mobile-tech-alpha-for-android-set-for-january-2027",
-      "canonical": "gematsu.com/2026/12/bringer-mobile-tech-alpha-for-android-set-for-january-2027",
-      "published_dt": "2026-12-27T22:38:43+06:00",
-      "published_date": "2026-12-27T22:38:43+06:00",
-      "source": "Gematsu",
-      "region": "Gaming",
-      "excerpt": "YHKT ENTERTAINMENT has opened sign-ups for the narrative-driven fantasy action RPG Bringer mobile tech alpha, …",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:26:53.410766+06:00",
-      "last_seen": "2026-12-28T01:26:53.410770+06:00"
-    },
-    "pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage": {
-      "title": "Doja Cat has spoken: 'Square Enix your website is so garbage'",
-      "url": "https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/",
-      "canonical": "pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage",
-      "published_dt": "2026-12-28T00:03:36+06:00",
-      "published_date": "2026-12-28T00:03:36+06:00",
-      "source": "PC Gamer",
-      "region": "Gaming",
-      "excerpt": "It's not the first time she's expressed her gaming frustrations on social media.",
-      "image": "https://cdn.mos.cms.futurecdn.net/htMfhRxpTQ2dZPcMDCVZhU-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:26:54.413133+06:00",
-      "last_seen": "2026-12-28T01:26:54.413139+06:00"
-    },
-    "pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release": {
-      "title": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release",
-      "url": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
-      "canonical": "pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release",
-      "published_dt": "2026-12-28T00:01:35+06:00",
-      "published_date": "2026-12-28T00:01:35+06:00",
-      "source": "PC Gamer",
-      "region": "Gaming",
-      "excerpt": "The virtual hangout tool continues its tradition of smashing records right around the new year.",
-      "image": "https://cdn.mos.cms.futurecdn.net/4sgVtbLV9VBukK9pLVFQDd-1920-80.png",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:26:54.413247+06:00",
-      "last_seen": "2026-12-28T01:26:54.413250+06:00"
-    },
-    "pcgamer.com/games/life-sim/i-have-a-crush-on-nivalis-nights-and-all-the-saucy-sarcastic-fascinating-folks-who-live-there": {
-      "title": "I have a crush on Nivalis Nights and all the saucy, sarcastic, fascinating folks who live there",
-      "url": "https://www.pcgamer.com/games/life-sim/i-have-a-crush-on-nivalis-nights-and-all-the-saucy-sarcastic-fascinating-folks-who-live-there/",
-      "canonical": "pcgamer.com/games/life-sim/i-have-a-crush-on-nivalis-nights-and-all-the-saucy-sarcastic-fascinating-folks-who-live-there",
-      "published_dt": "2026-12-28T00:00:00+06:00",
-      "published_date": "2026-12-28T00:00:00+06:00",
-      "source": "PC Gamer",
-      "region": "Gaming",
-      "excerpt": "They aren't real, but my heart rate says otherwise.",
-      "image": "https://cdn.mos.cms.futurecdn.net/s2wWTuDp2ybN3pjq7Lskv8-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:26:54.413334+06:00",
-      "last_seen": "2026-12-28T01:26:54.413335+06:00"
-    },
-    "pcgamer.com/games/pc-gamer-crafting-menace-andrea-shearons-top-10-games-of-2026": {
-      "title": "PC Gamer crafting menace Andrea Shearon's top 10 games of 2026",
-      "url": "https://www.pcgamer.com/games/pc-gamer-crafting-menace-andrea-shearons-top-10-games-of-2026/",
-      "canonical": "pcgamer.com/games/pc-gamer-crafting-menace-andrea-shearons-top-10-games-of-2026",
-      "published_dt": "2026-12-27T23:00:00+06:00",
-      "published_date": "2026-12-27T23:00:00+06:00",
-      "source": "PC Gamer",
-      "region": "Gaming",
-      "excerpt": "Significantly less crafting than expected, but there's a theme here if you squint.",
-      "image": "https://cdn.mos.cms.futurecdn.net/UV5HGKPLD9zUpr5LDBrMe8-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:26:54.413415+06:00",
-      "last_seen": "2026-12-28T01:26:54.413416+06:00"
-    },
-    "polygon.com/vindictus-defying-fate-global-approach": {
-      "title": "Vindictus: Defying Fate Team Surprised by Western Love of Beautiful Characters",
-      "url": "https://www.polygon.com/vindictus-defying-fate-global-approach/",
-      "canonical": "polygon.com/vindictus-defying-fate-global-approach",
-      "published_dt": "2026-12-28T01:00:17+06:00",
-      "published_date": "2026-12-28T01:00:17+06:00",
-      "source": "Polygon",
-      "region": "Gaming",
-      "excerpt": "The new ARPG goes into open beta in January, and is optimized for global appeal.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/vindictus-defying-fate-new-trailer-screenshots-5.png",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:26:54.855106+06:00",
-      "last_seen": "2026-12-28T01:26:54.855109+06:00"
-    },
-    "polygon.com/dungeon-crawler-carl-rpg-fan-made-game": {
-      "title": "The Wait for the Next Dungeon Crawler Carl Book Was Too Long, So Fans Took Matters Into Their Own Hands",
-      "url": "https://www.polygon.com/dungeon-crawler-carl-rpg-fan-made-game/",
-      "canonical": "polygon.com/dungeon-crawler-carl-rpg-fan-made-game",
-      "published_dt": "2026-12-28T01:00:17+06:00",
-      "published_date": "2026-12-28T01:00:17+06:00",
-      "source": "Polygon",
-      "region": "Gaming",
-      "excerpt": "Matt Dinniman's 'Dungeon Crawler Carl' series is a massive hit. But the wait for Book 9 was too much for fans.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/dungeon-crawler-carl.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:26:54.855203+06:00",
-      "last_seen": "2026-12-28T01:26:54.855205+06:00"
-    },
-    "polygon.com/best-x-files-episodes-leaving-pluto-tv": {
-      "title": "5 Essential ‘X-Files’ Episodes to Watch Before the Sci-Fi Classic Leaves Pluto TV",
-      "url": "https://www.polygon.com/best-x-files-episodes-leaving-pluto-tv/",
-      "canonical": "polygon.com/best-x-files-episodes-leaving-pluto-tv",
-      "published_dt": "2026-12-28T00:00:17+06:00",
-      "published_date": "2026-12-28T00:00:17+06:00",
-      "source": "Polygon",
-      "region": "Gaming",
-      "excerpt": "The X-Files is about to leave the free streaming service Pluto TV. Before it does, you should check out these five episodes",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/tsdxfil_fe029-1.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:26:54.855301+06:00",
-      "last_seen": "2026-12-28T01:26:54.855303+06:00"
-    },
-    "polygon.com/earthbound-mother-like-rpg-hermit-pig": {
-      "title": "2026's Big Hidden Gem RPG Stole From a Legendary Unreleased Game",
-      "url": "https://www.polygon.com/earthbound-mother-like-rpg-hermit-pig/",
-      "canonical": "polygon.com/earthbound-mother-like-rpg-hermit-pig",
-      "published_dt": "2026-12-27T23:30:17+06:00",
-      "published_date": "2026-12-27T23:30:17+06:00",
-      "source": "Polygon",
-      "region": "Gaming",
-      "excerpt": "Hermit and Pig's developers break down exactly how Earthbound and Mother 3 inspired one of the year's best RPG hidden gems",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/hermit-and-pig-review-4.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:26:54.855378+06:00",
-      "last_seen": "2026-12-28T01:26:54.855379+06:00"
-    },
-    "polygon.com/avengers-doomsday-jumanji-angry-birds-christmas-box-office": {
-      "title": "Jumanji And Angry Birds Can't Dethrone Avengers: Doomsday At The Christmas Weekend Box Office",
-      "url": "https://www.polygon.com/avengers-doomsday-jumanji-angry-birds-christmas-box-office/",
-      "canonical": "polygon.com/avengers-doomsday-jumanji-angry-birds-christmas-box-office",
-      "published_dt": "2026-12-27T23:06:26+06:00",
-      "published_date": "2026-12-27T23:06:26+06:00",
-      "source": "Polygon",
-      "region": "Gaming",
-      "excerpt": "Avengers held strong at the box office despite strong openings from Jumanji: Open World and other new movies",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-gambit.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:26:54.855452+06:00",
-      "last_seen": "2026-12-28T01:26:54.855454+06:00"
-    },
-    "polygon.com/batgirl-firefly-comic-return": {
-      "title": "Batgirl’s Canceled Movie Villain Is Getting a Second Chance — And It’s Not Where You’d Expect",
-      "url": "https://www.polygon.com/batgirl-firefly-comic-return/",
-      "canonical": "polygon.com/batgirl-firefly-comic-return",
-      "published_dt": "2026-12-27T23:00:18+06:00",
-      "published_date": "2026-12-27T23:00:18+06:00",
-      "source": "Polygon",
-      "region": "Gaming",
-      "excerpt": "After the shelved 'Batgirl' movie, fans wondered where we'd see her villain again. And he's back (with a twist).",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23920273/FJG6kZAXoAEFyRA.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:26:54.855526+06:00",
-      "last_seen": "2026-12-28T01:26:54.855528+06:00"
-    },
-    "kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934": {
-      "title": "Anthropic Employee Says That Claude ‘Should Be Allowed To Kill In Some Circumstances’",
-      "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
-      "canonical": "kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
-      "published_dt": "2026-12-28T00:48:38+06:00",
-      "published_date": "2026-12-28T00:48:38+06:00",
-      "source": "Kotaku",
-      "region": "Gaming",
-      "excerpt": "One engineer at the major AI company is willing to toss out Asimov's most load-bearing law of robotics",
-      "image": "https://kotaku.com/app/uploads/2026/07/terminator-2d-no-fate-1280x720.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:26:55.101529+06:00",
-      "last_seen": "2026-12-28T01:26:55.101533+06:00"
-    },
-    "kotaku.com/doja-cat-is-unloading-on-square-enix-your-website-is-so-garbage-2001013923": {
-      "title": "Doja Cat Is Unloading On Square Enix: ‘Your Website Is So Garbage’",
-      "url": "https://kotaku.com/doja-cat-is-unloading-on-square-enix-your-website-is-so-garbage-2001013923",
-      "canonical": "kotaku.com/doja-cat-is-unloading-on-square-enix-your-website-is-so-garbage-2001013923",
-      "published_dt": "2026-12-27T22:34:04+06:00",
-      "published_date": "2026-12-27T22:34:04+06:00",
-      "source": "Kotaku",
-      "region": "Gaming",
-      "excerpt": "Will someone on tech support please help the ‘Say So’ songstress log back in?",
-      "image": "https://kotaku.com/app/uploads/2026/12/dojafortnite-1280x849.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:26:55.101622+06:00",
-      "last_seen": "2026-12-28T01:26:55.101624+06:00"
-    },
-    "gamesradar.com/entertainment/anime-shows/anime-is-bigger-than-ever-so-why-did-2026-feel-like-such-an-uneventful-year": {
-      "title": "Anime is bigger than ever, so why did 2026 feel like such an uneventful year?",
-      "url": "https://www.gamesradar.com/entertainment/anime-shows/anime-is-bigger-than-ever-so-why-did-2026-feel-like-such-an-uneventful-year/",
-      "canonical": "gamesradar.com/entertainment/anime-shows/anime-is-bigger-than-ever-so-why-did-2026-feel-like-such-an-uneventful-year",
-      "published_dt": "2026-12-28T01:00:00+06:00",
-      "published_date": "2026-12-28T01:00:00+06:00",
-      "source": "GamesRadar+",
-      "region": "Gaming",
-      "excerpt": "Year in Review 2026 | A look back at the highs and lows of anime in the past 12 months",
-      "image": "https://cdn.mos.cms.futurecdn.net/V3S8uHqt7xWRYHTPmeUGaN-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:26:55.444683+06:00",
-      "last_seen": "2026-12-28T01:26:55.444688+06:00"
-    },
-    "gamesradar.com/games/exploring-all-avenues-metroidvanias-thrive-on-mystery-and-discovery-but-what-does-the-genre-have-left-to-reveal": {
-      "title": "Exploring all Avenues: Metroidvanias thrive on mystery and discovery, but what does the genre have left to reveal?",
-      "url": "https://www.gamesradar.com/games/exploring-all-avenues-metroidvanias-thrive-on-mystery-and-discovery-but-what-does-the-genre-have-left-to-reveal/",
-      "canonical": "gamesradar.com/games/exploring-all-avenues-metroidvanias-thrive-on-mystery-and-discovery-but-what-does-the-genre-have-left-to-reveal",
-      "published_dt": "2026-12-28T00:00:00+06:00",
-      "published_date": "2026-12-28T00:00:00+06:00",
-      "source": "GamesRadar+",
-      "region": "Gaming",
-      "excerpt": "The makers of Ultros, Blasphemous, Animal Well, and Axiom Verge weigh in",
-      "image": "https://cdn.mos.cms.futurecdn.net/YfuZSPN4gmBPzgLWZNiCCo-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:26:55.444778+06:00",
-      "last_seen": "2026-12-28T01:26:55.444780+06:00"
-    },
-    "gamesradar.com/games/action-rpg/beast-of-reincarnation-might-look-different-from-other-game-freak-games-but-its-a-reflection-of-the-very-philosophy-that-lies-at-the-core-of-the-studio": {
-      "title": "Beast of Reincarnation is a \"reflection of the very philosophy that lies at the core of the studio\"",
-      "url": "https://www.gamesradar.com/games/action-rpg/beast-of-reincarnation-might-look-different-from-other-game-freak-games-but-its-a-reflection-of-the-very-philosophy-that-lies-at-the-core-of-the-studio/",
-      "canonical": "gamesradar.com/games/action-rpg/beast-of-reincarnation-might-look-different-from-other-game-freak-games-but-its-a-reflection-of-the-very-philosophy-that-lies-at-the-core-of-the-studio",
-      "published_dt": "2026-12-28T00:00:00+06:00",
-      "published_date": "2026-12-28T00:00:00+06:00",
-      "source": "GamesRadar+",
-      "region": "Gaming",
-      "excerpt": "Year in Review 2026 | Beast of Reincarnation game director Kota Furushima answers our questions",
-      "image": "https://cdn.mos.cms.futurecdn.net/QQ2XbBHZoh9mRVg6WHFzcR-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:26:55.444864+06:00",
-      "last_seen": "2026-12-28T01:26:55.444866+06:00"
-    },
-    "gamesradar.com/hardware/headsets-headphones/sonys-latest-ps5-headset-has-a-feature-ive-never-seen-in-a-sub-usd100-device-before-but-its-about-time-it-got-cheaper": {
-      "title": "Sony's latest PS5 headset has a feature I've never seen in a sub-$100 device before, but it's about time it got cheaper",
-      "url": "https://www.gamesradar.com/hardware/headsets-headphones/sonys-latest-ps5-headset-has-a-feature-ive-never-seen-in-a-sub-usd100-device-before-but-its-about-time-it-got-cheaper/",
-      "canonical": "gamesradar.com/hardware/headsets-headphones/sonys-latest-ps5-headset-has-a-feature-ive-never-seen-in-a-sub-usd100-device-before-but-its-about-time-it-got-cheaper",
-      "published_dt": "2026-12-27T23:00:00+06:00",
-      "published_date": "2026-12-27T23:00:00+06:00",
-      "source": "GamesRadar+",
-      "region": "Gaming",
-      "excerpt": "Sony's latest Pulse Wireless headset packs simultaneous 2.4GHz and Bluetooth audio into a $99.99 price point for the first time, whereas most headsets will charge more than $200 for the feature.",
-      "image": "https://cdn.mos.cms.futurecdn.net/eJeWMqRF8rifgofkBMh686-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:26:55.444942+06:00",
-      "last_seen": "2026-12-28T01:26:55.444943+06:00"
-    },
-    "rockpapershotgun.com/julians-most-anticipated-pc-games-for-2027": {
-      "title": "Julian's most anticipated PC games for 2027",
-      "url": "https://www.rockpapershotgun.com/julians-most-anticipated-pc-games-for-2027",
-      "canonical": "rockpapershotgun.com/julians-most-anticipated-pc-games-for-2027",
-      "published_dt": "2026-12-27T23:00:00+06:00",
-      "published_date": "2026-12-27T23:00:00+06:00",
-      "source": "Rock Paper Shotgun",
-      "region": "Gaming",
-      "excerpt": "Looking through last year's list of my most anticipated games, I'm beginning to wonder if my spotlight has a cursed withering effect. Of my mainline picks, only Ace Combat 8 was actually released. My secondary inclusions – Iron Nest and Wandeburg – did see the light of day, but I'm still waiting for Total War: Warhammer 40,000, Castle Come, Garbage County, and PVKK: Planetenverteidigungskanonenkommandant . While they all still have a place in my heart and I could just roll them over into this year's picks, I'm throwing them all out in favour of a new crop. (Incidentally, Crop very nearly made it onto this year's list .) Read more",
-      "image": "https://assetsio.gnwcdn.com/most-anticipated-Julian.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:26:55.683370+06:00",
-      "last_seen": "2026-12-28T01:26:55.683377+06:00"
-    },
-    "insider-gaming.com/forgotten-games-2026": {
-      "title": "10 Best Forgotten Games of 2026",
-      "url": "https://insider-gaming.com/forgotten-games-2026/",
-      "canonical": "insider-gaming.com/forgotten-games-2026",
-      "published_dt": "2026-12-28T00:00:00+06:00",
-      "published_date": "2026-12-28T00:00:00+06:00",
-      "source": "Insider Gaming",
-      "region": "Gaming",
-      "excerpt": "It's impossible to keep up with everything that comes out in a year. Here are ten video games from 2026 that got lost in the shuffle. The post 10 Best Forgotten Games of 2026 appeared first on Insider Gaming .",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:26:56.246472+06:00",
-      "last_seen": "2026-12-28T01:26:56.246477+06:00"
-    },
-    "polygon.com/spyro-reignited-trilogy-steam-winter-sale": {
-      "title": "Steam Officially Drops Classic 3D Platformer Trilogy to Its Lowest Price Ever - Polygon.com",
-      "url": "https://www.polygon.com/spyro-reignited-trilogy-steam-winter-sale/",
-      "canonical": "polygon.com/spyro-reignited-trilogy-steam-winter-sale",
-      "published_dt": "2026-12-27T23:00:18+06:00",
-      "published_date": "2026-12-27T23:00:18+06:00",
-      "source": "Polygon",
-      "region": "Gaming",
-      "excerpt": "Steam Officially Drops Classic 3D Platformer Trilogy to Its Lowest Price Ever Polygon.com",
-      "image": "",
-      "discovery": "google_news",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:26:59.425825+06:00",
-      "last_seen": "2026-12-28T01:26:59.425830+06:00"
-    },
     "gamesradar.com/entertainment/star-wars-tv-shows/dave-filoni-rejects-idea-hes-not-doing-anything-fresh-with-star-wars-its-always-new-to-somebody": {
       "title": "Dave Filoni rejects idea he's not doing anything fresh with Star Wars: \"It's always new to somebody\"",
       "url": "https://www.gamesradar.com/entertainment/star-wars-tv-shows/dave-filoni-rejects-idea-hes-not-doing-anything-fresh-with-star-wars-its-always-new-to-somebody/",
@@ -2693,167 +2373,185 @@
       "status": "pending",
       "first_seen": "2026-12-31T21:59:37.694723+06:00",
       "last_seen": "2026-12-31T21:59:37.694726+06:00"
+    },
+    "pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next": {
+      "title": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
+      "url": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
+      "canonical": "pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next",
+      "published_dt": "2027-01-01T02:43:37+06:00",
+      "published_date": "2027-01-01T02:43:37+06:00",
+      "source": "PC Gamer",
+      "region": "Gaming",
+      "excerpt": "Eric Berger thinks the world needs more survival action games and he's not wrong.",
+      "image": "https://cdn.mos.cms.futurecdn.net/jmCS9j6pR7FX2n63Ys63QF-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:48:26.929667+06:00",
+      "last_seen": "2027-01-01T03:48:26.929673+06:00"
+    },
+    "polygon.com/blood-dawnwalker-director-witcher-3-geralt-interview": {
+      "title": "The Witcher 3 Director Spent 14 years in Geralt's World. His New RPG Needed To Get away from It",
+      "url": "https://www.polygon.com/blood-dawnwalker-director-witcher-3-geralt-interview/",
+      "canonical": "polygon.com/blood-dawnwalker-director-witcher-3-geralt-interview",
+      "published_dt": "2027-01-01T02:30:21+06:00",
+      "published_date": "2027-01-01T02:30:21+06:00",
+      "source": "Polygon",
+      "region": "Gaming",
+      "excerpt": "The Blood of Dawnwalker's director spoke with Polygon about creating a new series and life after The Witcher 3.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24285183/Witcher_3_Ciri.png",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:48:27.345644+06:00",
+      "last_seen": "2027-01-01T03:48:27.345648+06:00"
+    },
+    "polygon.com/star-trek-trouble-with-tribbles-59th-anniversary": {
+      "title": "59 Years Later, Captain Kirk’s Funniest ‘Star Trek’ Episode Is Still a Sci-Fi Classic",
+      "url": "https://www.polygon.com/star-trek-trouble-with-tribbles-59th-anniversary/",
+      "canonical": "polygon.com/star-trek-trouble-with-tribbles-59th-anniversary",
+      "published_dt": "2027-01-01T01:30:22+06:00",
+      "published_date": "2027-01-01T01:30:22+06:00",
+      "source": "Polygon",
+      "region": "Gaming",
+      "excerpt": "Star Trek’s “The Trouble with Tribbles” turns 59 this year, and William Shatner’s comedic performance as Captain Kirk remains as entertaining as ever.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/9374271/tribbles.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:48:27.345748+06:00",
+      "last_seen": "2027-01-01T03:48:27.345750+06:00"
+    },
+    "polygon.com/steam-best-selling-top-played-2026-analysis": {
+      "title": "5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026",
+      "url": "https://www.polygon.com/steam-best-selling-top-played-2026-analysis/",
+      "canonical": "polygon.com/steam-best-selling-top-played-2026-analysis",
+      "published_dt": "2027-01-01T01:25:18+06:00",
+      "published_date": "2027-01-01T01:25:18+06:00",
+      "source": "Polygon",
+      "region": "Gaming",
+      "excerpt": "Valve's best-selling games of 2026 charts illuminate unexpected trends for AI games, sport titles, and even GTA 6's PC port.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22688609/InkeeWang_210625_ecl1087_Steam_0001.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:48:27.345835+06:00",
+      "last_seen": "2027-01-01T03:48:27.345836+06:00"
+    },
+    "kotaku.com/anti-piracy-measure-reportedly-morphs-cutesy-new-ant-colony-sim-into-a-horror-game-with-multiple-endings-2001015289": {
+      "title": "Anti-Piracy Measure Reportedly Morphs Cutesy New Ant Colony Sim Into A Horror Game With Multiple Endings",
+      "url": "https://kotaku.com/anti-piracy-measure-reportedly-morphs-cutesy-new-ant-colony-sim-into-a-horror-game-with-multiple-endings-2001015289",
+      "canonical": "kotaku.com/anti-piracy-measure-reportedly-morphs-cutesy-new-ant-colony-sim-into-a-horror-game-with-multiple-endings-2001015289",
+      "published_dt": "2027-01-01T01:00:14+06:00",
+      "published_date": "2027-01-01T01:00:14+06:00",
+      "source": "Kotaku",
+      "region": "Gaming",
+      "excerpt": "The pirated version of the Steam indie game Antopolis: The Ant Colony Simulator sounds like something straight out of a creepypasta",
+      "image": "https://kotaku.com/app/uploads/2026/12/Antopolis-The-Ant-Colony-Simulator-pirated-image-with-Amelie-FitGirl-altered-image.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:48:27.585472+06:00",
+      "last_seen": "2027-01-01T03:48:27.585475+06:00"
+    },
+    "gamesradar.com/games/action/ace-combat-8-wings-of-theve-succeeds-in-part-because-it-sticks-to-three-basic-concepts-that-are-vital-to-the-series": {
+      "title": "Ace Combat 8: Wings of Theve succeeds, in part, because it sticks to \"three basic concepts\" that are \"vital to the series\"",
+      "url": "https://www.gamesradar.com/games/action/ace-combat-8-wings-of-theve-succeeds-in-part-because-it-sticks-to-three-basic-concepts-that-are-vital-to-the-series/",
+      "canonical": "gamesradar.com/games/action/ace-combat-8-wings-of-theve-succeeds-in-part-because-it-sticks-to-three-basic-concepts-that-are-vital-to-the-series",
+      "published_dt": "2027-01-01T03:00:00+06:00",
+      "published_date": "2027-01-01T03:00:00+06:00",
+      "source": "GamesRadar+",
+      "region": "Gaming",
+      "excerpt": "Year in Review 2026 | According to director Kazutoki Kono and producer Manabu Shimomoto, anyway",
+      "image": "https://cdn.mos.cms.futurecdn.net/hxqhFhnvvBAqP5dtJLhzQC-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:48:27.905241+06:00",
+      "last_seen": "2027-01-01T03:48:27.905246+06:00"
+    },
+    "gamesradar.com/entertainment/star-wars-movies/2026-might-have-been-the-strangest-year-yet-for-star-wars-but-it-delivered-some-important-lessons-for-the-saga": {
+      "title": "2026 might have been the strangest year yet for Star Wars, but it delivered some important lessons for the saga",
+      "url": "https://www.gamesradar.com/entertainment/star-wars-movies/2026-might-have-been-the-strangest-year-yet-for-star-wars-but-it-delivered-some-important-lessons-for-the-saga/",
+      "canonical": "gamesradar.com/entertainment/star-wars-movies/2026-might-have-been-the-strangest-year-yet-for-star-wars-but-it-delivered-some-important-lessons-for-the-saga",
+      "published_dt": "2027-01-01T01:00:00+06:00",
+      "published_date": "2027-01-01T01:00:00+06:00",
+      "source": "GamesRadar+",
+      "region": "Gaming",
+      "excerpt": "Year in Review 2026 | Star Wars has had ups and downs this year, but it's clear there are lessons for the future",
+      "image": "https://cdn.mos.cms.futurecdn.net/bTqKwWAoWmmPcgSZZkRqMc-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:48:27.905334+06:00",
+      "last_seen": "2027-01-01T03:48:27.905336+06:00"
+    },
+    "insider-gaming.com/7-best-gaming-related-christmas-gifts-of-the-past-20-years": {
+      "title": "7 Best Gaming-Related Christmas Gifts of the Past 20 Years",
+      "url": "https://insider-gaming.com/7-best-gaming-related-christmas-gifts-of-the-past-20-years/",
+      "canonical": "insider-gaming.com/7-best-gaming-related-christmas-gifts-of-the-past-20-years",
+      "published_dt": "2027-01-01T02:00:00+06:00",
+      "published_date": "2027-01-01T02:00:00+06:00",
+      "source": "Insider Gaming",
+      "region": "Gaming",
+      "excerpt": "From the 2006 Nintendo Wii craze to the Steam Deck and PS5,  here are 7 of the best and most iconic gaming Christmas gifts of the past 20 years. The post 7 Best Gaming-Related Christmas Gifts of the Past 20 Years appeared first on Insider Gaming .",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:48:29.275208+06:00",
+      "last_seen": "2027-01-01T03:48:29.275213+06:00"
+    },
+    "pushsquare.com/news/2026/12/game-of-the-year-top-10-ps5-soundtracks-of-2026": {
+      "title": "Game of the Year: Top 10 PS5 Soundtracks of 2026",
+      "url": "https://www.pushsquare.com/news/2026/12/game-of-the-year-top-10-ps5-soundtracks-of-2026",
+      "canonical": "pushsquare.com/news/2026/12/game-of-the-year-top-10-ps5-soundtracks-of-2026",
+      "published_dt": "2027-01-01T02:00:00+06:00",
+      "published_date": "2027-01-01T02:00:00+06:00",
+      "source": "Push Square",
+      "region": "Gaming",
+      "excerpt": "\"A matter of interpretation, I’d say\". Game of the Year articles are always such a joy to put together. Reflecting on gaming’s best moments over the past 12 months really puts into perspective just how many amazing things this industry can push out in just one short calendar year. Read the full article on pushsquare.com",
+      "image": "https://images.pushsquare.com/67d16d8bcc974/large.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:48:30.014561+06:00",
+      "last_seen": "2027-01-01T03:48:30.014566+06:00"
+    },
+    "purexbox.com/news/2026/12/gamesir-reveals-project-tarantula-2-a-controller-than-can-swap-between-xbox-and-playstation-layouts": {
+      "title": "GameSir Reveals Project Tarantula 2, A Controller Than Can Swap Between Xbox And PlayStation Layouts",
+      "url": "https://www.purexbox.com/news/2026/12/gamesir-reveals-project-tarantula-2-a-controller-than-can-swap-between-xbox-and-playstation-layouts",
+      "canonical": "purexbox.com/news/2026/12/gamesir-reveals-project-tarantula-2-a-controller-than-can-swap-between-xbox-and-playstation-layouts",
+      "published_dt": "2027-01-01T01:00:00+06:00",
+      "published_date": "2027-01-01T01:00:00+06:00",
+      "source": "Pure Xbox",
+      "region": "Gaming",
+      "excerpt": "You can swap ABXY display buttons for custom animations. GameSir recently unveiled Project Tarantula 2 - a reimagining of its popular Taratula Series third-party controllers. Whilst previous iterations of the 'Pro' gamepad were coined as having \"the best Xbox controller in symmetry\", GameSir says Project Tarantula 2 has reached \"the next level\" in its arachnid design. Read the full article on purexbox.com",
+      "image": "https://images.purexbox.com/f8981e3a3ff18/large.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:48:30.227179+06:00",
+      "last_seen": "2027-01-01T03:48:30.227183+06:00"
+    },
+    "siliconera.com/siliconeras-best-remake-or-remaster-of-2026": {
+      "title": "Siliconera’s Best Remake or Remaster of 2026",
+      "url": "https://www.siliconera.com/siliconeras-best-remake-or-remaster-of-2026/",
+      "canonical": "siliconera.com/siliconeras-best-remake-or-remaster-of-2026",
+      "published_dt": "2027-01-01T02:00:00+06:00",
+      "published_date": "2027-01-01T02:00:00+06:00",
+      "source": "Siliconera",
+      "region": "Gaming",
+      "excerpt": "Remaking a game can often be tougher than making it the first time. The ones that manage it deserve praise! So here’s ours: our Best Remake/Remaster of 2026 selections.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:48:30.556750+06:00",
+      "last_seen": "2027-01-01T03:48:30.556756+06:00"
     }
   },
   "events": {
-    "evt_aa1f4abf07ea7e": {
-      "event_id": "evt_aa1f4abf07ea7e",
-      "event_key": "steam next fest cancellation feb 2027",
-      "event_subject": "Valve cancels upcoming Steam Next Fest, promises submission improvements after flood of AI‑made games",
-      "event_type": "cancellation",
-      "event_frame": {
-        "event_key": "steam next fest cancellation feb 2027",
-        "subject": "Valve cancels upcoming Steam Next Fest, promises submission improvements after flood of AI‑made games",
-        "event_type": "cancellation",
-        "action": "cancel",
-        "status": "confirmed",
-        "modality": "unknown",
-        "game": "",
-        "franchise": "",
-        "institution": "Valve",
-        "target": "developers",
-        "platforms": [],
-        "topic": "Event cancellation"
-      },
-      "sources": [
-        "Game Developer"
-      ],
-      "event_sources": [
-        "Game Developer"
-      ],
-      "claims": [
-        "February 2027 Steam Next Fest cancelled due to AI‑generated game flood"
-      ],
-      "importance_score": 69,
-      "coverage_score": 2,
-      "originality_score": 12,
-      "significance_score": 35,
-      "freshness_score": 10,
-      "source_trust_score": 10,
-      "headline": "Valve Cancels February Steam Next Fest Amid AI‑Generated Game Flood",
-      "summary": "Valve has postponed the February Steam Next Fest, citing an overwhelming influx of generative AI‑created demos and a need to overhaul its submission system.",
-      "published_at": "2026-12-01T22:01:14+06:00",
-      "selected_at": "2026-12-01T17:28:57.098343+00:00",
-      "status": "published",
-      "message_id": 1155,
-      "published_versions": [
-        {
-          "published_at": "2026-12-01T17:28:57.098343+00:00",
-          "headline": "Valve Cancels February Steam Next Fest Amid AI‑Generated Game Flood",
-          "claims": [
-            "February 2027 Steam Next Fest cancelled due to AI‑generated game flood"
-          ]
-        }
-      ]
-    },
-    "evt_19d85b16fe1490": {
-      "event_id": "evt_19d85b16fe1490",
-      "event_key": "subnautica 2 tar trek update 2026",
-      "event_subject": "Subnautica 2: Tar Trek Is its Biggest Update Yet and Adds Several New Biomes and a Very Scary Squid",
-      "event_type": "other",
-      "event_frame": {
-        "event_key": "subnautica 2 tar trek update 2026",
-        "subject": "Subnautica 2: Tar Trek Is its Biggest Update Yet and Adds Several New Biomes and a Very Scary Squid",
-        "event_type": "other",
-        "action": "announce",
-        "status": "released",
-        "modality": "unknown",
-        "game": "Subnautica 2",
-        "franchise": "Subnautica 2",
-        "institution": "Unknown Worlds Entertainment",
-        "target": "players",
-        "platforms": [],
-        "topic": "Game update"
-      },
-      "sources": [
-        "IGN",
-        "Rock Paper Shotgun"
-      ],
-      "event_sources": [
-        "IGN",
-        "Rock Paper Shotgun"
-      ],
-      "claims": [
-        "Tar Trek update adds new biomes and creatures",
-        "Developers discuss early‑access phase as Tar Trek update launches"
-      ],
-      "importance_score": 53,
-      "coverage_score": 6,
-      "originality_score": 10,
-      "significance_score": 18,
-      "freshness_score": 10,
-      "source_trust_score": 9,
-      "headline": "Subnautica 2 Tar Trek Update Expands Map and Introduces Terrifying Collector Leviathan",
-      "summary": "The Tar Trek patch adds a massive tar‑filled region, new biomes, deeper dive limits, and the fearsome Collector Leviathan to early‑access Subnautica 2.",
-      "published_at": "2026-12-01T22:00:00+06:00",
-      "selected_at": "2026-12-01T17:29:02.794084+00:00",
-      "status": "published",
-      "message_id": 1156,
-      "published_versions": [
-        {
-          "published_at": "2026-12-01T17:29:02.794084+00:00",
-          "headline": "Subnautica 2 Tar Trek Update Expands Map and Introduces Terrifying Collector Leviathan",
-          "claims": [
-            "Tar Trek update adds new biomes and creatures",
-            "Developers discuss early‑access phase as Tar Trek update launches"
-          ]
-        }
-      ]
-    },
-    "evt_a8505e39ca8620": {
-      "event_id": "evt_a8505e39ca8620",
-      "event_key": "spider man brand new day streaming release date 2026",
-      "event_subject": "Spider-Man: Brand New Day Officially Sets Streaming Release Date",
-      "event_type": "other",
-      "event_frame": {
-        "event_key": "spider man brand new day streaming release date 2026",
-        "subject": "Spider-Man: Brand New Day Officially Sets Streaming Release Date",
-        "event_type": "other",
-        "action": "announce",
-        "status": "confirmed",
-        "modality": "unknown",
-        "game": "Spider-Man: Brand New Day",
-        "franchise": "Spider-Man",
-        "institution": "Sony Pictures",
-        "target": "viewers",
-        "platforms": [
-          "Netflix"
-        ],
-        "topic": "Streaming schedule"
-      },
-      "sources": [
-        "Polygon"
-      ],
-      "event_sources": [
-        "Polygon"
-      ],
-      "claims": [
-        "Streaming release set for end of month",
-        "Streaming and physical release windows outlined"
-      ],
-      "importance_score": 42,
-      "coverage_score": 2,
-      "originality_score": 10,
-      "significance_score": 12,
-      "freshness_score": 10,
-      "source_trust_score": 8,
-      "headline": "Spider-Man: Brand New Day Sets Netflix Premiere for Dec. 29",
-      "summary": "After a theatrical run and a VOD debut, Spider-Man: Brand New Day will stream on Netflix starting Dec.",
-      "published_at": "2026-12-01T22:29:15+06:00",
-      "selected_at": "2026-12-01T17:29:31.322986+00:00",
-      "status": "published",
-      "message_id": 1161,
-      "published_versions": [
-        {
-          "published_at": "2026-12-01T17:29:31.322986+00:00",
-          "headline": "Spider-Man: Brand New Day Sets Netflix Premiere for Dec. 29",
-          "claims": [
-            "Streaming release set for end of month",
-            "Streaming and physical release windows outlined"
-          ]
-        }
-      ]
-    },
     "evt_8101ee56d72e42": {
       "event_id": "evt_8101ee56d72e42",
       "event_key": "xbox developer tools change",
@@ -306963,6 +306661,442 @@
         "total": 28
       },
       "last_seen": "2026-12-31T22:01:44.113368+06:00"
+    },
+    "evt_9053b164e87ffc": {
+      "event_id": "evt_9053b164e87ffc",
+      "event_key": "gamesir project tarantula2 release 2026",
+      "event_subject": "GameSir Reveals Project Tarantula 2, A Controller Than Can Swap Between Xbox And PlayStation Layouts",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "gamesir project tarantula2 release 2026",
+        "subject": "GameSir Reveals Project Tarantula 2, A Controller Than Can Swap Between Xbox And PlayStation Layouts",
+        "event_type": "other",
+        "action": "reveal",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Pure Xbox",
+        "target": "Project Tarantula 2 controller",
+        "platforms": [
+          "Xbox",
+          "PlayStation"
+        ],
+        "topic": "hardware"
+      },
+      "modality": "unknown",
+      "topic": "hardware",
+      "institution": "Pure Xbox",
+      "sources": [
+        "Pure Xbox"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 39,
+      "score_breakdown": {
+        "significance": 9,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 39
+      },
+      "last_seen": "2027-01-01T03:49:36.179514+06:00"
+    },
+    "evt_cf68ea67e40e80": {
+      "event_id": "evt_cf68ea67e40e80",
+      "event_key": "steam best selling analysis 2026",
+      "event_subject": "5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "steam best selling analysis 2026",
+        "subject": "5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026",
+        "event_type": "other",
+        "action": "reveal_trends",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Polygon",
+        "target": "Steam best‑selling titles",
+        "platforms": [],
+        "topic": "market analysis"
+      },
+      "modality": "unknown",
+      "topic": "market analysis",
+      "institution": "Polygon",
+      "sources": [
+        "Polygon"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 36,
+      "score_breakdown": {
+        "significance": 6,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 36
+      },
+      "last_seen": "2027-01-01T03:49:36.179536+06:00"
+    },
+    "evt_8603e7808ff183": {
+      "event_id": "evt_8603e7808ff183",
+      "event_key": "blood of dawnwalker director interview 2026",
+      "event_subject": "The Witcher 3 Director Spent 14 years in Geralt's World. His New RPG Needed To Get away from It",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "blood of dawnwalker director interview 2026",
+        "subject": "The Witcher 3 Director Spent 14 years in Geralt's World. His New RPG Needed To Get away from It",
+        "event_type": "other",
+        "action": "share_career_reflection",
+        "status": "published",
+        "modality": "unknown",
+        "game": "The Witcher 3",
+        "franchise": "The Witcher",
+        "institution": "Polygon",
+        "target": "new RPG development",
+        "platforms": [],
+        "topic": "career"
+      },
+      "modality": "unknown",
+      "topic": "career",
+      "institution": "Polygon",
+      "sources": [
+        "Polygon"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 34,
+      "score_breakdown": {
+        "significance": 4,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 34
+      },
+      "last_seen": "2027-01-01T03:49:36.179542+06:00"
+    },
+    "evt_8b876bcf06995b": {
+      "event_id": "evt_8b876bcf06995b",
+      "event_key": "ace combat 8 developer interview 2026",
+      "event_subject": "Ace Combat 8: Wings of Theve succeeds, in part, because it sticks to \"three basic concepts\" that are \"vital to the series\"",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "ace combat 8 developer interview 2026",
+        "subject": "Ace Combat 8: Wings of Theve succeeds, in part, because it sticks to \"three basic concepts\" that are \"vital to the series\"",
+        "event_type": "other",
+        "action": "discuss",
+        "status": "published",
+        "modality": "unknown",
+        "game": "Ace Combat 8: Wings of Theve",
+        "franchise": "Ace Combat",
+        "institution": "GamesRadar+",
+        "target": "core design concepts",
+        "platforms": [],
+        "topic": "game design"
+      },
+      "modality": "unknown",
+      "topic": "game design",
+      "institution": "GamesRadar+",
+      "sources": [
+        "GamesRadar+"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 30,
+      "score_breakdown": {
+        "significance": 4,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 30
+      },
+      "last_seen": "2027-01-01T03:49:36.179548+06:00"
+    },
+    "evt_a11095cf8e64d6": {
+      "event_id": "evt_a11095cf8e64d6",
+      "event_key": "queen s domain studio future plans 2026",
+      "event_subject": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "queen s domain studio future plans 2026",
+        "subject": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
+        "event_type": "other",
+        "action": "reveal_future_plans",
+        "status": "published",
+        "modality": "unknown",
+        "game": "Queen's Domain",
+        "franchise": "Queen's Domain",
+        "institution": "PC Gamer",
+        "target": "next project direction",
+        "platforms": [],
+        "topic": "studio strategy"
+      },
+      "modality": "unknown",
+      "topic": "studio strategy",
+      "institution": "PC Gamer",
+      "sources": [
+        "PC Gamer"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 33,
+      "score_breakdown": {
+        "significance": 3,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 33
+      },
+      "last_seen": "2027-01-01T03:49:36.179552+06:00"
+    },
+    "evt_eeab5fc9b2b887": {
+      "event_id": "evt_eeab5fc9b2b887",
+      "event_key": "star wars year in review 2026",
+      "event_subject": "2026 might have been the strangest year yet for Star Wars, but it delivered some important lessons for the saga",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "star wars year in review 2026",
+        "subject": "2026 might have been the strangest year yet for Star Wars, but it delivered some important lessons for the saga",
+        "event_type": "other",
+        "action": "summarize",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "Star Wars",
+        "institution": "GamesRadar+",
+        "target": "Star Wars franchise developments",
+        "platforms": [],
+        "topic": "year review"
+      },
+      "modality": "unknown",
+      "topic": "year review",
+      "institution": "GamesRadar+",
+      "sources": [
+        "GamesRadar+"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 29,
+      "score_breakdown": {
+        "significance": 3,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 29
+      },
+      "last_seen": "2027-01-01T03:49:36.179555+06:00"
+    },
+    "evt_7a26cc220fbfa4": {
+      "event_id": "evt_7a26cc220fbfa4",
+      "event_key": "antopolis piracy horror rumor 2026",
+      "event_subject": "Anti-Piracy Measure Reportedly Morphs Cutesy New Ant Colony Sim Into A Horror Game With Multiple Endings",
+      "event_type": "rumor",
+      "event_frame": {
+        "event_key": "antopolis piracy horror rumor 2026",
+        "subject": "Anti-Piracy Measure Reportedly Morphs Cutesy New Ant Colony Sim Into A Horror Game With Multiple Endings",
+        "event_type": "rumor",
+        "action": "report",
+        "status": "published",
+        "modality": "unknown",
+        "game": "Antopolis: The Ant Colony Simulator",
+        "franchise": "Antopolis: The Ant Colony Simulator",
+        "institution": "Kotaku",
+        "target": "pirated version transformation",
+        "platforms": [],
+        "topic": "piracy"
+      },
+      "modality": "unknown",
+      "topic": "piracy",
+      "institution": "Kotaku",
+      "sources": [
+        "Kotaku"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [
+        "pirated version includes horror elements"
+      ],
+      "importance_score": 29,
+      "score_breakdown": {
+        "significance": 3,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 29
+      },
+      "last_seen": "2027-01-01T03:49:36.179559+06:00"
+    },
+    "evt_81b43268d18896": {
+      "event_id": "evt_81b43268d18896",
+      "event_key": "gaming gifts best of 20 years 2026",
+      "event_subject": "7 Best Gaming-Related Christmas Gifts of the Past 20 Years",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "gaming gifts best of 20 years 2026",
+        "subject": "7 Best Gaming-Related Christmas Gifts of the Past 20 Years",
+        "event_type": "other",
+        "action": "rank",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Insider Gaming",
+        "target": "gaming gifts",
+        "platforms": [],
+        "topic": "gift guide"
+      },
+      "modality": "unknown",
+      "topic": "gift guide",
+      "institution": "Insider Gaming",
+      "sources": [
+        "Insider Gaming"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 36,
+      "score_breakdown": {
+        "significance": 2,
+        "coverage": 2,
+        "originality": 12,
+        "freshness": 10,
+        "source_trust": 10,
+        "total": 36
+      },
+      "last_seen": "2027-01-01T03:49:36.179563+06:00"
+    },
+    "evt_b41ead3639005d": {
+      "event_id": "evt_b41ead3639005d",
+      "event_key": "ps5 soundtracks top10 2026",
+      "event_subject": "Game of the Year: Top 10 PS5 Soundtracks of 2026",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "ps5 soundtracks top10 2026",
+        "subject": "Game of the Year: Top 10 PS5 Soundtracks of 2026",
+        "event_type": "other",
+        "action": "rank",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Push Square",
+        "target": "PS5 soundtracks",
+        "platforms": [
+          "PS5"
+        ],
+        "topic": "music"
+      },
+      "modality": "unknown",
+      "topic": "music",
+      "institution": "Push Square",
+      "sources": [
+        "Push Square"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 32,
+      "score_breakdown": {
+        "significance": 2,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 32
+      },
+      "last_seen": "2027-01-01T03:49:36.179568+06:00"
+    },
+    "evt_de971e6c938020": {
+      "event_id": "evt_de971e6c938020",
+      "event_key": "siliconera best remake 2026",
+      "event_subject": "Siliconera’s Best Remake or Remaster of 2026",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "siliconera best remake 2026",
+        "subject": "Siliconera’s Best Remake or Remaster of 2026",
+        "event_type": "other",
+        "action": "rank",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Siliconera",
+        "target": "remake/remaster titles",
+        "platforms": [],
+        "topic": "remake"
+      },
+      "modality": "unknown",
+      "topic": "remake",
+      "institution": "Siliconera",
+      "sources": [
+        "Siliconera"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 28,
+      "score_breakdown": {
+        "significance": 2,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 28
+      },
+      "last_seen": "2027-01-01T03:49:36.179572+06:00"
+    },
+    "evt_a3c1e8754a20d1": {
+      "event_id": "evt_a3c1e8754a20d1",
+      "event_key": "star trek tribbles 59th anniversary 2026",
+      "event_subject": "59 Years Later, Captain Kirk’s Funniest ‘Star Trek’ Episode Is Still a Sci-Fi Classic",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "star trek tribbles 59th anniversary 2026",
+        "subject": "59 Years Later, Captain Kirk’s Funniest ‘Star Trek’ Episode Is Still a Sci-Fi Classic",
+        "event_type": "other",
+        "action": "celebrate",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "Star Trek",
+        "institution": "Polygon",
+        "target": "The Trouble with Tribbles episode",
+        "platforms": [],
+        "topic": "anniversary"
+      },
+      "modality": "unknown",
+      "topic": "anniversary",
+      "institution": "Polygon",
+      "sources": [
+        "Polygon"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 31,
+      "score_breakdown": {
+        "significance": 1,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 31
+      },
+      "last_seen": "2027-01-01T03:49:36.179575+06:00"
     }
   },
   "posted_event_ids": [
@@ -307468,7 +307602,6 @@
     "evt_e8d769456e437b"
   ],
   "recent_titles": [
-    "playstation owned dark outlaw games cancels doom inspired project",
     "xbox pc app update cuts load times up to 65 promises faster access",
     "gears of war e day launches legacy season with classic maps modes skins",
     "canadian mp pushes government funding to rescue bioware from ea",
