@@ -4,541 +4,141 @@
     "https://feeds.ign.com/ign/all": {
       "etag": "W/\"1ad8b-wKcMBy79lavp7jH9kuBNBGj9hwk\"",
       "last_modified": null,
-      "last_checked": "2027-01-01T22:22:47.777797+06:00",
-      "fail_count": 61,
+      "last_checked": "2027-01-02T04:32:25.925952+06:00",
+      "fail_count": 62,
       "alerted": true
     },
     "https://www.gamespot.com/feeds/mashup/": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2027-01-01T22:22:47.826388+06:00",
+      "last_checked": "2027-01-02T04:32:26.090580+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.videogameschronicle.com/feed/": {
-      "etag": "\"6b37d250-b34\"",
-      "last_modified": "Fri, 01 Jan 2027 16:20:32 GMT",
-      "last_checked": "2027-01-01T22:22:48.178991+06:00",
+      "etag": "\"6b382908-b35\"",
+      "last_modified": "Fri, 01 Jan 2027 22:30:32 GMT",
+      "last_checked": "2027-01-02T04:32:26.491964+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.eurogamer.net/?format=rss": {
       "etag": null,
       "last_modified": "Tue, 22 Dec 2026 14:37:40 GMT",
-      "last_checked": "2027-01-01T22:22:48.215864+06:00",
-      "fail_count": 28,
+      "last_checked": "2027-01-02T04:32:26.689297+06:00",
+      "fail_count": 29,
       "alerted": true
     },
     "https://www.gematsu.com/feed": {
-      "etag": "W/\"1aa8276d9d7d657fefd3d0fc7f801172\"",
-      "last_modified": "Fri, 01 Jan 2027 08:22:20 GMT",
-      "last_checked": "2027-01-01T22:22:48.408564+06:00",
+      "etag": "W/\"db3288e77a01b81e30312f651287545d\"",
+      "last_modified": "Fri, 01 Jan 2027 20:33:13 GMT",
+      "last_checked": "2027-01-02T04:32:26.942064+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.pcgamer.com/feeds.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2027-01-01T22:22:48.501272+06:00",
+      "last_checked": "2027-01-02T04:32:27.167945+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.polygon.com/rss/index.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2027-01-01T22:22:49.296260+06:00",
+      "last_checked": "2027-01-02T04:32:27.880082+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://kotaku.com/rss": {
       "etag": "W/\"489aaee745c775d043421b1e4fde50eb\"",
       "last_modified": "Fri, 01 Jan 2027 16:01:41 GMT",
-      "last_checked": "2027-01-01T22:22:49.603973+06:00",
+      "last_checked": "2027-01-02T04:32:28.091636+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gamesradar.com/feeds.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2027-01-01T22:22:49.689837+06:00",
+      "last_checked": "2027-01-02T04:32:28.309732+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "http://feeds.feedburner.com/RockPaperShotgun": {
       "etag": null,
       "last_modified": "Fri, 1 Jan 2027 11:11:39 GMT",
-      "last_checked": "2027-01-01T22:22:50.093514+06:00",
+      "last_checked": "2027-01-02T04:32:28.882797+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gamedeveloper.com/rss.xml": {
       "etag": null,
-      "last_modified": "Fri, 01 Jan 2027 16:22:50 GMT",
-      "last_checked": "2027-01-01T22:22:50.697277+06:00",
+      "last_modified": "Fri, 01 Jan 2027 22:32:29 GMT",
+      "last_checked": "2027-01-02T04:32:29.788372+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://insider-gaming.com/feed/": {
-      "etag": "W/\"e1425bcb2e7af8fd6aea4ae31c16bb25\"",
-      "last_modified": "Fri, 01 Jan 2027 16:14:54 GMT",
-      "last_checked": "2027-01-01T22:22:50.769026+06:00",
+      "etag": "W/\"84dfd17a59068495bace1321609110c7\"",
+      "last_modified": "Fri, 01 Jan 2027 21:27:18 GMT",
+      "last_checked": "2027-01-02T04:32:29.971394+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.nintendolife.com/feeds/latest": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2027-01-01T22:22:51.286470+06:00",
+      "last_checked": "2027-01-02T04:32:30.221951+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.pushsquare.com/feeds/latest": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2027-01-01T22:22:51.631740+06:00",
+      "last_checked": "2027-01-02T04:32:30.592584+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.purexbox.com/feeds/latest": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2027-01-01T22:22:52.125947+06:00",
+      "last_checked": "2027-01-02T04:32:31.072650+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.shacknews.com/feed": {
-      "last_checked": "2027-01-01T22:22:52.366407+06:00",
-      "fail_count": 275,
+      "last_checked": "2027-01-02T04:32:31.287388+06:00",
+      "fail_count": 276,
       "alerted": true
     },
     "https://www.siliconera.com/feed/": {
-      "etag": "W/\"720b1e9b283e3bab44b8a2b4b21e2e05\"",
-      "last_modified": "Fri, 01 Jan 2027 16:00:07 GMT",
-      "last_checked": "2027-01-01T22:22:52.465193+06:00",
+      "etag": "W/\"f7c81ba5ef82e62dd9e1bcb294e77b04\"",
+      "last_modified": "Fri, 01 Jan 2027 22:00:04 GMT",
+      "last_checked": "2027-01-02T04:32:31.439139+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.vg247.com/feed": {
       "etag": null,
       "last_modified": "Tue, 02 Jun 2026 08:41:21 GMT",
-      "last_checked": "2027-01-01T22:22:52.560000+06:00",
+      "last_checked": "2027-01-02T04:32:31.640919+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://techraptor.net/gaming/rss.xml": {
-      "last_checked": "2027-01-01T22:22:52.727521+06:00",
-      "fail_count": 275,
+      "last_checked": "2027-01-02T04:32:31.851046+06:00",
+      "fail_count": 276,
       "alerted": true
     },
     "https://www.escapistmagazine.com/v2/feed/": {
       "etag": "W/\"f1213627fb261f2d46a2d9161dbde912\"",
       "last_modified": "Fri, 01 Jan 2027 07:24:49 GMT",
-      "last_checked": "2027-01-01T22:22:53.724791+06:00",
+      "last_checked": "2027-01-02T04:32:32.055345+06:00",
       "fail_count": 0,
       "alerted": false
     }
   },
   "queue": {
-    "gamespot.com/videos/gamings-best-side-characters-in-2026": {
-      "title": "Gaming’s Best Side Characters In 2026",
-      "url": "https://www.gamespot.com/videos/gamings-best-side-characters-in-2026/",
-      "canonical": "gamespot.com/videos/gamings-best-side-characters-in-2026",
-      "published_dt": "2026-12-28T22:00:00+06:00",
-      "published_date": "2026-12-28T22:00:00+06:00",
-      "source": "GameSpot",
-      "region": "Gaming",
-      "excerpt": "The GameSpot staff share their thoughts on who the best 2026 gaming side character was. From Cal Hampton in GTA 6, to Anca from The Blood of Dawnwalker to Zoe from Control Resonant. Share who your favorite side character was this year in the comments below.",
-      "image": "https://www.gamespot.com/wp-content/uploads/2026/12/superlative_favorite_side_character_SITE.jpg?w=300",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:34:09.156634+06:00",
-      "last_seen": "2026-12-29T00:34:09.156641+06:00"
-    },
-    "gamespot.com/articles/call-of-duty-modern-warfare-4-is-the-best-far-cry-game-ubisoft-never-made": {
-      "title": "Call Of Duty: Modern Warfare 4 Is The Best Far Cry Game Ubisoft Never Made",
-      "url": "https://www.gamespot.com/articles/call-of-duty-modern-warfare-4-is-the-best-far-cry-game-ubisoft-never-made/",
-      "canonical": "gamespot.com/articles/call-of-duty-modern-warfare-4-is-the-best-far-cry-game-ubisoft-never-made",
-      "published_dt": "2026-12-28T22:00:00+06:00",
-      "published_date": "2026-12-28T22:00:00+06:00",
-      "source": "GameSpot",
-      "region": "Gaming",
-      "excerpt": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. When Far Cry 3 first released back in 2012 at the tail end of the seventh console generation, it felt like the future. The tropical island adventure was a statement of intent from Ubisoft : a bold, ambitious, and experimental open-world experience that offered freedom many of us hadn’t seen in a first-person shooter before. It ushered in an era of climbing up towers and wiping out enemy outposts that is still commonplace today, influencing everything from The Legend of Zelda to Metal Gear Solid . Far Cry 3 was excellent fun, but ever since then, the series has failed to evolve its formula in any meaningful way. Compelling villains and regional settings aside, each new entry walked the same walk and talked the same talk. You would step into a gorgeous open world, be given a monologue by a fiercely charismatic antagonist, and slowly but surely start a rebellion to take the region back. Exploring the likes of Rook Island, Kyrat, and Hope County was often enjoyable, but seldom did the stories give you a reason to care beyond getting to the next big set-piece. Narrative shortcomings aside, what properly brought Far Cry to its modern position of open-world stagnation is an unwillingness to evolve how it played. Each new entry looked visually impressive and took advantage of the setting to introduce new weapons and vehicles, but it meant nothing when you were forced to raid identical outposts and take out hordes of enemies that brainlessly ran at you as if they wanted to be slaughtered. It began getting old, right as the rest of the medium was finding ways to innovate upon the tower-climbing, outpost-clearing formula or even leaving it behind altogether. Something had to change, but after all this time, nothing has. Which brings me to Call of Duty: Modern Warfare 4 , a game that has been the subject of deserved praise for its roller coaste",
-      "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Call-of-Dutt-MW4.jpg?w=300",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:34:09.157665+06:00",
-      "last_seen": "2026-12-29T00:34:09.157669+06:00"
-    },
-    "videogameschronicle.com/features/pokemon-winds-and-waves": {
-      "title": "Pokémon Winds and Waves needs to avoid Scarlet and Violet’s biggest mistakes on Switch 2",
-      "url": "https://www.videogameschronicle.com/features/pokemon-winds-and-waves/",
-      "canonical": "videogameschronicle.com/features/pokemon-winds-and-waves",
-      "published_dt": "2026-12-28T22:00:30+06:00",
-      "published_date": "2026-12-28T22:00:30+06:00",
-      "source": "VGC",
-      "region": "Gaming",
-      "excerpt": "2027 preview: Can Pokémon kick off the next generation with a bang?",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:34:09.339625+06:00",
-      "last_seen": "2026-12-29T00:34:09.339631+06:00"
-    },
-    "pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling": {
-      "title": "In a year of great 80+ hour games, Creature Kitchen is bite-sized but plenty fulfilling",
-      "url": "https://www.pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling/",
-      "canonical": "pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling",
-      "published_dt": "2026-12-28T23:29:20+06:00",
-      "published_date": "2026-12-28T23:29:20+06:00",
-      "source": "PC Gamer",
-      "region": "Gaming",
-      "excerpt": "Sometimes a game can hit all the right notes in a single session.",
-      "image": "https://cdn.mos.cms.futurecdn.net/MGx8456eDVQDWij3nLbC3n-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:34:10.984309+06:00",
-      "last_seen": "2026-12-29T00:34:10.984315+06:00"
-    },
-    "pcgamer.com/hardware/pc-gamers-hardware-reviews-of-2026-the-pc-gear-which-scored-the-highest-and-the-pariahs-which-scored-the-lowest": {
-      "title": "PC Gamer's hardware reviews of 2026: The PC gear which scored the highest... and the pariahs which scored the lowest",
-      "url": "https://www.pcgamer.com/hardware/pc-gamers-hardware-reviews-of-2026-the-pc-gear-which-scored-the-highest-and-the-pariahs-which-scored-the-lowest/",
-      "canonical": "pcgamer.com/hardware/pc-gamers-hardware-reviews-of-2026-the-pc-gear-which-scored-the-highest-and-the-pariahs-which-scored-the-lowest",
-      "published_dt": "2026-12-28T23:00:00+06:00",
-      "published_date": "2026-12-28T23:00:00+06:00",
-      "source": "PC Gamer",
-      "region": "Gaming",
-      "excerpt": "We've reviewed 205 different products this year. It was definitely not a fallow 12 months.",
-      "image": "https://cdn.mos.cms.futurecdn.net/oz3HL6HrgZYVzxHbakQpan-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:34:10.984427+06:00",
-      "last_seen": "2026-12-29T00:34:10.984429+06:00"
-    },
-    "pcgamer.com/hardware/gaming-mice/it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-heart-is-with-the-logitech-g-pro-x2-superstrike-and-its-revolutionary-analog-click-tech": {
-      "title": "It might not be the best gaming mouse to launch in 2026, but my heart is with the Logitech G Pro X2 Superstrike and its revolutionary analog click tech",
-      "url": "https://www.pcgamer.com/hardware/gaming-mice/it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-heart-is-with-the-logitech-g-pro-x2-superstrike-and-its-revolutionary-analog-click-tech/",
-      "canonical": "pcgamer.com/hardware/gaming-mice/it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-heart-is-with-the-logitech-g-pro-x2-superstrike-and-its-revolutionary-analog-click-tech",
-      "published_dt": "2026-12-28T22:00:00+06:00",
-      "published_date": "2026-12-28T22:00:00+06:00",
-      "source": "PC Gamer",
-      "region": "Gaming",
-      "excerpt": "I'm here for the tech if not fully for the mouse itself.",
-      "image": "https://cdn.mos.cms.futurecdn.net/iaCMHxXbXbpnpdKnNmqAX-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:34:10.984529+06:00",
-      "last_seen": "2026-12-29T00:34:10.984531+06:00"
-    },
-    "pcgamer.com/games/rpg/deus-ex-would-have-had-to-think-about-marxism-if-it-was-made-in-the-age-of-ai-says-one-of-its-writers-but-instead-it-came-at-the-end-of-history": {
-      "title": "Deus Ex 'would have had to think about Marxism' if it was made in the age of AI, says one of its writers, but instead it came at 'the end of history'",
-      "url": "https://www.pcgamer.com/games/rpg/deus-ex-would-have-had-to-think-about-marxism-if-it-was-made-in-the-age-of-ai-says-one-of-its-writers-but-instead-it-came-at-the-end-of-history/",
-      "canonical": "pcgamer.com/games/rpg/deus-ex-would-have-had-to-think-about-marxism-if-it-was-made-in-the-age-of-ai-says-one-of-its-writers-but-instead-it-came-at-the-end-of-history",
-      "published_dt": "2026-12-28T22:00:00+06:00",
-      "published_date": "2026-12-28T22:00:00+06:00",
-      "source": "PC Gamer",
-      "region": "Gaming",
-      "excerpt": "A time which now seems quite distant.",
-      "image": "https://cdn.mos.cms.futurecdn.net/vLuf2MATvdCyMpmvzuBCGn-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:34:10.984640+06:00",
-      "last_seen": "2026-12-29T00:34:10.984642+06:00"
-    },
-    "polygon.com/petit-planet-codes-list-redeem-how-to": {
-      "title": "All active Petit Planet codes list",
-      "url": "https://www.polygon.com/petit-planet-codes-list-redeem-how-to/",
-      "canonical": "polygon.com/petit-planet-codes-list-redeem-how-to",
-      "published_dt": "2026-12-28T23:38:40+06:00",
-      "published_date": "2026-12-28T23:38:40+06:00",
-      "source": "Polygon",
-      "region": "Gaming",
-      "excerpt": "Petit Planet codes give you free currency like Sea Whistles and Lucasprouts. These are all the active Petit Planet codes and how to redeem them",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/petit-planet-release-date-trailer-thumb.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:34:11.140343+06:00",
-      "last_seen": "2026-12-29T00:34:11.140348+06:00"
-    },
-    "polygon.com/playstation-privacy-policy-ai-training-person-info": {
-      "title": "PlayStation Quietly Changes Privacy Policy, and Your Data Can Now Train AI",
-      "url": "https://www.polygon.com/playstation-privacy-policy-ai-training-person-info/",
-      "canonical": "polygon.com/playstation-privacy-policy-ai-training-person-info",
-      "published_dt": "2026-12-28T23:20:11+06:00",
-      "published_date": "2026-12-28T23:20:11+06:00",
-      "source": "Polygon",
-      "region": "Gaming",
-      "excerpt": "Sony's new privacy policy adds disclosure that PlayStation Account holders' personal information can be used to train AI.",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24674044/playstation_showcase_may_2023_logo.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:34:11.140464+06:00",
-      "last_seen": "2026-12-29T00:34:11.140467+06:00"
-    },
-    "polygon.com/gta-6-chapter-4-3-hotel-y-fast-travel-tablet-hideout": {
-      "title": "GTA 6's Chapter 4 Comes With A Ragebaiting Catch",
-      "url": "https://www.polygon.com/gta-6-chapter-4-3-hotel-y-fast-travel-tablet-hideout/",
-      "canonical": "polygon.com/gta-6-chapter-4-3-hotel-y-fast-travel-tablet-hideout",
-      "published_dt": "2026-12-28T22:47:28+06:00",
-      "published_date": "2026-12-28T22:47:28+06:00",
-      "source": "Polygon",
-      "region": "Gaming",
-      "excerpt": "A critical PSA for anyone leaving chapter 3 in GTA 6 that's useful to know even if you're already in the middle of chapter 4",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-with-gun.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:34:11.140578+06:00",
-      "last_seen": "2026-12-29T00:34:11.140581+06:00"
-    },
-    "polygon.com/devolver-reflecting-on-going-private": {
-      "title": "Cult of the Lamb Publisher Is Officially Entering a New Era of Freedom",
-      "url": "https://www.polygon.com/devolver-reflecting-on-going-private/",
-      "canonical": "polygon.com/devolver-reflecting-on-going-private",
-      "published_dt": "2026-12-28T22:45:14+06:00",
-      "published_date": "2026-12-28T22:45:14+06:00",
-      "source": "Polygon",
-      "region": "Gaming",
-      "excerpt": "'As long as we stay kind of faithful to that and give fans what they want, then there'll always be a place for us'",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25123060/vlcsnap_2023_11_30_13h07m17s053.png",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:34:11.140676+06:00",
-      "last_seen": "2026-12-29T00:34:11.140678+06:00"
-    },
-    "gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-2-lead-disregards-lucasfilm-praise-because-releasing-an-unfinished-product-that-makes-a-lot-of-money-is-not-a-victory": {
-      "title": "KOTOR 2 lead calls the Star Wars RPG's release \"miserable\" because it was \"an unfinished product\"",
-      "url": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-2-lead-disregards-lucasfilm-praise-because-releasing-an-unfinished-product-that-makes-a-lot-of-money-is-not-a-victory/",
-      "canonical": "gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-2-lead-disregards-lucasfilm-praise-because-releasing-an-unfinished-product-that-makes-a-lot-of-money-is-not-a-victory",
-      "published_dt": "2026-12-29T00:31:26+06:00",
-      "published_date": "2026-12-29T00:31:26+06:00",
-      "source": "GamesRadar+",
-      "region": "Gaming",
-      "excerpt": "The Force wasn't quite with the RPG",
-      "image": "https://cdn.mos.cms.futurecdn.net/oXibprctK9fWzfk6AWzE8W-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:34:11.710172+06:00",
-      "last_seen": "2026-12-29T00:34:11.710177+06:00"
-    },
-    "gamesradar.com/games/roguelike/in-a-year-full-of-roguelike-deckbuilders-slay-the-spire-2-is-the-only-one-that-has-the-sauce": {
-      "title": "In a year full of roguelike deckbuilders, Slay the Spire 2 is the only one that has the sauce",
-      "url": "https://www.gamesradar.com/games/roguelike/in-a-year-full-of-roguelike-deckbuilders-slay-the-spire-2-is-the-only-one-that-has-the-sauce/",
-      "canonical": "gamesradar.com/games/roguelike/in-a-year-full-of-roguelike-deckbuilders-slay-the-spire-2-is-the-only-one-that-has-the-sauce",
-      "published_dt": "2026-12-29T00:00:00+06:00",
-      "published_date": "2026-12-29T00:00:00+06:00",
-      "source": "GamesRadar+",
-      "region": "Gaming",
-      "excerpt": "Year in Review 2026 | Believe in the heart of the cards",
-      "image": "https://cdn.mos.cms.futurecdn.net/ePc9o7pHwVYZCEqdsmqUk4-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:34:11.710278+06:00",
-      "last_seen": "2026-12-29T00:34:11.710280+06:00"
-    },
-    "gamesradar.com/platforms/nintendo-switch-2/stellar-blade-and-dispatch-switch-2-publisher-says-we-actually-never-considered-the-game-key-card": {
-      "title": "Stellar Blade and Dispatch Switch 2 publisher says \"We actually never considered the Game-Key Card\"",
-      "url": "https://www.gamesradar.com/platforms/nintendo-switch-2/stellar-blade-and-dispatch-switch-2-publisher-says-we-actually-never-considered-the-game-key-card/",
-      "canonical": "gamesradar.com/platforms/nintendo-switch-2/stellar-blade-and-dispatch-switch-2-publisher-says-we-actually-never-considered-the-game-key-card",
-      "published_dt": "2026-12-28T23:53:06+06:00",
-      "published_date": "2026-12-28T23:53:06+06:00",
-      "source": "GamesRadar+",
-      "region": "Gaming",
-      "excerpt": "PM Studios CEO Michael Yum says \"I was able to convince\" developers to go full physical",
-      "image": "https://cdn.mos.cms.futurecdn.net/bgbXVXoE9BhR5RFgv7ZGmB-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:34:11.710369+06:00",
-      "last_seen": "2026-12-29T00:34:11.710371+06:00"
-    },
-    "gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia": {
-      "title": "Rockstar devs didn't want GTA 6's postgame to feel like GTA 4's \"purgatory\"",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia/",
-      "canonical": "gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia",
-      "published_dt": "2026-12-28T23:24:38+06:00",
-      "published_date": "2026-12-28T23:24:38+06:00",
-      "source": "GamesRadar+",
-      "region": "Gaming",
-      "excerpt": "\"Why would they still be criminals?\"",
-      "image": "https://cdn.mos.cms.futurecdn.net/LknmDHFCtA4v9eTgEcjHcG-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:34:11.710453+06:00",
-      "last_seen": "2026-12-29T00:34:11.710454+06:00"
-    },
-    "gamesradar.com/games/steam-feels-very-one-dimensional-and-detrimental-to-niche-work-explains-indie-dev-who-says-publishing-his-open-world-game-on-valves-store-was-absolutely-dreadful": {
-      "title": "Steam \"feels very one-dimensional and detrimental to niche work,\" explains indie dev",
-      "url": "https://www.gamesradar.com/games/steam-feels-very-one-dimensional-and-detrimental-to-niche-work-explains-indie-dev-who-says-publishing-his-open-world-game-on-valves-store-was-absolutely-dreadful/",
-      "canonical": "gamesradar.com/games/steam-feels-very-one-dimensional-and-detrimental-to-niche-work-explains-indie-dev-who-says-publishing-his-open-world-game-on-valves-store-was-absolutely-dreadful",
-      "published_dt": "2026-12-28T22:44:35+06:00",
-      "published_date": "2026-12-28T22:44:35+06:00",
-      "source": "GamesRadar+",
-      "region": "Gaming",
-      "excerpt": "\"I wanted to see if a game like this can find its audience organically\"",
-      "image": "https://cdn.mos.cms.futurecdn.net/MzGJuvr4FP7WqVy7gvgnA8-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:34:11.710549+06:00",
-      "last_seen": "2026-12-29T00:34:11.710551+06:00"
-    },
-    "rockpapershotgun.com/callum-most-anticipated-pc-games-for-2027": {
-      "title": "Callum's most anticipated PC games for 2027",
-      "url": "https://www.rockpapershotgun.com/callum-most-anticipated-pc-games-for-2027",
-      "canonical": "rockpapershotgun.com/callum-most-anticipated-pc-games-for-2027",
-      "published_dt": "2026-12-28T23:00:00+06:00",
-      "published_date": "2026-12-28T23:00:00+06:00",
-      "source": "Rock Paper Shotgun",
-      "region": "Gaming",
-      "excerpt": "2027 feels like a big year. Mainly because I turn 30 and will finally be able to relate to that one Bo Burnham song where he's terrified that no one will say \"Ah, you're in your twenties. You're still young\" ever again. But alas, I'm currently still 28 (or, actually, 29 by the time you're reading this). So, let's cover a few of the releases that will get the coveted, highly sought-after accomplishment of being the final games Callum Williams will play as a spry young man. Read more",
-      "image": "https://assetsio.gnwcdn.com/most-anticipated-callum.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:34:11.952026+06:00",
-      "last_seen": "2026-12-29T00:34:11.952031+06:00"
-    },
-    "insider-gaming.com/biggest-ai-gaming-controversies-of-2026": {
-      "title": "Biggest AI Gaming Controversies of 2026",
-      "url": "https://insider-gaming.com/biggest-ai-gaming-controversies-of-2026/",
-      "canonical": "insider-gaming.com/biggest-ai-gaming-controversies-of-2026",
-      "published_dt": "2026-12-29T00:00:00+06:00",
-      "published_date": "2026-12-29T00:00:00+06:00",
-      "source": "Insider Gaming",
-      "region": "Gaming",
-      "excerpt": "In 2026 we saw quite a few big controversies around AI use in games. These are the most notable of the year. The post Biggest AI Gaming Controversies of 2026 appeared first on Insider Gaming .",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:34:12.537283+06:00",
-      "last_seen": "2026-12-29T00:34:12.537287+06:00"
-    },
-    "insider-gaming.com/top-10-playstation-plus-games-to-play-in-2027": {
-      "title": "Top 10 PlayStation Plus Games To Play In 2027",
-      "url": "https://insider-gaming.com/top-10-playstation-plus-games-to-play-in-2027/",
-      "canonical": "insider-gaming.com/top-10-playstation-plus-games-to-play-in-2027",
-      "published_dt": "2026-12-28T22:00:00+06:00",
-      "published_date": "2026-12-28T22:00:00+06:00",
-      "source": "Insider Gaming",
-      "region": "Gaming",
-      "excerpt": "Here are ten of the best games that you should find the time to play in 2027, that are all available on PlayStation Plus. The post Top 10 PlayStation Plus Games To Play In 2027 appeared first on Insider Gaming .",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:34:12.537482+06:00",
-      "last_seen": "2026-12-29T00:34:12.537484+06:00"
-    },
-    "pushsquare.com/features/game-of-the-year-5-control-resonant-is-brilliant-remedy-quirkiness": {
-      "title": "Game of the Year: #5 - Control Resonant Is Brilliant Remedy Quirkiness",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-5-control-resonant-is-brilliant-remedy-quirkiness",
-      "canonical": "pushsquare.com/features/game-of-the-year-5-control-resonant-is-brilliant-remedy-quirkiness",
-      "published_dt": "2026-12-28T22:00:00+06:00",
-      "published_date": "2026-12-28T22:00:00+06:00",
-      "source": "Push Square",
-      "region": "Gaming",
-      "excerpt": "Weird and wonderful. Remedy is quite possibly the most inventive developer working today. Across everything from Quantum Break to Alan Wake 2 , each game has that undeniable Remedy flare. That intangible quirkiness that permeates every gameplay system, every story moment, and every music choice. Read the full article on pushsquare.com",
-      "image": "https://images.pushsquare.com/edf88d362d429/large.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:34:13.055772+06:00",
-      "last_seen": "2026-12-29T00:34:13.055777+06:00"
-    },
-    "purexbox.com/news/2026/12/ex-playstation-boss-highlights-why-a-successful-xbox-is-beneficial-for-both-companies": {
-      "title": "Ex-PlayStation Boss Highlights Why A Successful Xbox Is Beneficial For Both Companies",
-      "url": "https://www.purexbox.com/news/2026/12/ex-playstation-boss-highlights-why-a-successful-xbox-is-beneficial-for-both-companies",
-      "canonical": "purexbox.com/news/2026/12/ex-playstation-boss-highlights-why-a-successful-xbox-is-beneficial-for-both-companies",
-      "published_dt": "2026-12-28T23:00:00+06:00",
-      "published_date": "2026-12-28T23:00:00+06:00",
-      "source": "Pure Xbox",
-      "region": "Gaming",
-      "excerpt": "\"That will make both of them stronger\". Ex-PlayStation boss Shawn Layden has been speaking recently as part of an episode of the Kit & Krysta podcast, and as is often the case when he appears on these shows, he usually ends up talking a little bit about the Xbox brand. There's nothing negative here though - in fact, Layden suggests PlayStation needs a strong Xbox in order to thrive at its best. He says he wants Xbox to \"get its mojo back\" on being a platform and a good competitor to the PlayStation brand, feeling that when both sides are firing on all cylinders, they encourage each other to get even better. Read the full article on purexbox.com",
-      "image": "https://images.purexbox.com/cd37c423b55b9/large.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:34:13.319713+06:00",
-      "last_seen": "2026-12-29T00:34:13.319718+06:00"
-    },
-    "siliconera.com/granblue-fantasy-shaman-king-and-shangri-la-frontier-crossovers-announced": {
-      "title": "Granblue Fantasy Shaman King and Shangri-La Frontier Crossovers Announced",
-      "url": "https://www.siliconera.com/granblue-fantasy-shaman-king-and-shangri-la-frontier-crossovers-announced/",
-      "canonical": "siliconera.com/granblue-fantasy-shaman-king-and-shangri-la-frontier-crossovers-announced",
-      "published_dt": "2026-12-29T00:00:26+06:00",
-      "published_date": "2026-12-29T00:00:26+06:00",
-      "source": "Siliconera",
-      "region": "Gaming",
-      "excerpt": "Cygames also confirmed the addition of side stories for several crossover titles.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:34:13.594700+06:00",
-      "last_seen": "2026-12-29T00:34:13.594704+06:00"
-    },
-    "siliconera.com/bartlet-fairy-basslet-was-manga-plus-most-popular-new-series": {
-      "title": "Bartlet Fairy Basslet Was Manga Plus’ Most Popular New Series",
-      "url": "https://www.siliconera.com/bartlet-fairy-basslet-was-manga-plus-most-popular-new-series/",
-      "canonical": "siliconera.com/bartlet-fairy-basslet-was-manga-plus-most-popular-new-series",
-      "published_dt": "2026-12-28T23:00:00+06:00",
-      "published_date": "2026-12-28T23:00:00+06:00",
-      "source": "Siliconera",
-      "region": "Gaming",
-      "excerpt": "Shueisha revealed the most popular Manga Plus and Shonen Jump new series and chapters, with Bartlet Fairy Basslet and Chainsaw Man on top.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:34:13.594805+06:00",
-      "last_seen": "2026-12-29T00:34:13.594807+06:00"
-    },
-    "siliconera.com/hatsune-miku-x-kura-sushi-event-starts-new-years-day": {
-      "title": "Hatsune Miku x Kura Sushi Event Starts New Year’s Day",
-      "url": "https://www.siliconera.com/hatsune-miku-x-kura-sushi-event-starts-new-years-day/",
-      "canonical": "siliconera.com/hatsune-miku-x-kura-sushi-event-starts-new-years-day",
-      "published_dt": "2026-12-28T22:00:00+06:00",
-      "published_date": "2026-12-28T22:00:00+06:00",
-      "source": "Siliconera",
-      "region": "Gaming",
-      "excerpt": "2027 will start with a Kura Sushi promotion that involves Hatsune Miku and Vocaloid merchandise and menu items.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:34:13.594896+06:00",
-      "last_seen": "2026-12-29T00:34:13.594897+06:00"
-    },
-    "nintendolife.com/guides/nintendo-switch-2-all-confirmed-games-and-release-dates": {
-      "title": "Nintendo Switch 2: All Confirmed Games & Release Dates - Nintendo Life",
-      "url": "https://www.nintendolife.com/guides/nintendo-switch-2-all-confirmed-games-and-release-dates",
-      "canonical": "nintendolife.com/guides/nintendo-switch-2-all-confirmed-games-and-release-dates",
-      "published_dt": "2026-12-28T21:52:50+06:00",
-      "published_date": "2026-12-28T21:52:50+06:00",
-      "source": "Nintendo Life",
-      "region": "Gaming",
-      "excerpt": "Nintendo Switch 2: All Confirmed Games & Release Dates Nintendo Life",
-      "image": "",
-      "discovery": "google_news",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:34:17.166710+06:00",
-      "last_seen": "2026-12-29T00:34:17.166716+06:00"
-    },
     "nintendolife.com/news/2026/12/final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new-content-in-2027": {
       "title": "Final Fantasy Tactics: Ivalice Chronicles Team To Unveil New Content In 2027",
       "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new-content-in-2027",
@@ -2953,285 +2553,143 @@
       "status": "pending",
       "first_seen": "2027-01-01T22:22:52.498967+06:00",
       "last_seen": "2027-01-01T22:22:52.498970+06:00"
+    },
+    "gamespot.com/articles/dressmaker-finally-helped-me-understand-the-importance-of-sewing-to-the-women-in-my-family": {
+      "title": "Dressmaker Finally Helped Me Understand The Importance Of Sewing To The Women In My Family",
+      "url": "https://www.gamespot.com/articles/dressmaker-finally-helped-me-understand-the-importance-of-sewing-to-the-women-in-my-family/",
+      "canonical": "gamespot.com/articles/dressmaker-finally-helped-me-understand-the-importance-of-sewing-to-the-women-in-my-family",
+      "published_dt": "2027-01-02T04:00:00+06:00",
+      "published_date": "2027-01-02T04:00:00+06:00",
+      "source": "GameSpot",
+      "region": "Gaming",
+      "excerpt": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. I don’t remember what year the button on my winter coat came off. It’s bad enough I’ve left the wool flapping in the chilly breeze for years, but what’s arguably worse is that, rather than taking the 10-15 minutes it would take to stitch it back on, I've spent well over 60 hours playing Dressmaker instead. More recently, I’ve brought a co-sewist to the Twillford atelier--my own mother. She's far from the world's biggest gamer, but has always made an effort to get involved in my hobbies, whether that's bopping heads in Yakuza 0 , or making friends in Stray . Dressmaker finally offers us a chance to meet more in the middle. Almost all the women in my family are sewists. My granny is a textile artist, and her embroidery adorns both exhibition spaces as well as the soft furnishings of my home office. My sister can make fabulous occasion wear from scratch--pattern and all. As for my mum, she’s been clothing me with her creations since I was small. Through and through, I am a theatre kid, and I have Mum’s encouragement to thank for my lifelong love of the dramatic arts. On top of ensuring I knew my lines and made it to rehearsals, Mum also made a whole lot of my costumes. As a child, I played villagers of various stripes, merry men, and even a happy little flea--on each occasion, my mum made sure that I looked the part. At least the clients in Dressmaker give you specific criteria for each commission--sometimes all my mum had to go on was a vague sketch from the director. In my family, I’m the odd one out when it comes to the needle and thread. Although I have a sewing machine, my small apartment doesn’t really afford either the space or inclination for me to make my own clothes. An ornate gown designed in Dressmaker. Space isn’t an issue in the Dressmaker atelier--nor does there appear to be any problem that can’t be solved by a fresh fr",
+      "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Dressmaker.jpg?w=300",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-02T04:32:26.176203+06:00",
+      "last_seen": "2027-01-02T04:32:26.176207+06:00"
+    },
+    "polygon.com/free-games-right-now-steam-epic-xbox-jan-1-7": {
+      "title": "Every Free Game on Steam Right Now (Jan. 1-7)",
+      "url": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-jan-1-7/",
+      "canonical": "polygon.com/free-games-right-now-steam-epic-xbox-jan-1-7",
+      "published_dt": "2027-01-02T04:00:21+06:00",
+      "published_date": "2027-01-02T04:00:21+06:00",
+      "source": "Polygon",
+      "region": "Gaming",
+      "excerpt": "Check out the free games you can try out this week across all digital platforms.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/01/payday-3-keyart.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-02T04:32:27.884879+06:00",
+      "last_seen": "2027-01-02T04:32:27.884881+06:00"
+    },
+    "polygon.com/new-movies-streaming-this-weekend-netflix-january-1-3": {
+      "title": "10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (January 1 – 3)",
+      "url": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-january-1-3/",
+      "canonical": "polygon.com/new-movies-streaming-this-weekend-netflix-january-1-3",
+      "published_dt": "2027-01-02T04:00:21+06:00",
+      "published_date": "2027-01-02T04:00:21+06:00",
+      "source": "Polygon",
+      "region": "Gaming",
+      "excerpt": "In this week's streaming movie column, there's one of the biggest blockbusters of the year, an underwatched action-thriller, and a polarizing drama.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/mcdspma_sp146.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2027-01-02T04:32:27.884956+06:00",
+      "last_seen": "2027-01-02T04:32:27.884957+06:00",
+      "posted_at": "2027-01-02T04:44:04.468499+06:00"
+    },
+    "polygon.com/new-tv-shows-streaming-this-weekend-netflix-january-1-3": {
+      "title": "8 New TV Shows to Watch This Weekend on Netflix, Paramount, and Peacock (January 1 – 3)",
+      "url": "https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-january-1-3/",
+      "canonical": "polygon.com/new-tv-shows-streaming-this-weekend-netflix-january-1-3",
+      "published_dt": "2027-01-02T03:00:21+06:00",
+      "published_date": "2027-01-02T03:00:21+06:00",
+      "source": "Polygon",
+      "region": "Gaming",
+      "excerpt": "In this week's TV column, there's an intriguing doppelganger thriller, the return of a beloved police procedural, and more.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/thetwin_001-d0db53cfe3758154f1d086a36ec059d6.png",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2027-01-02T04:32:27.885035+06:00",
+      "last_seen": "2027-01-02T04:32:27.885038+06:00",
+      "posted_at": "2027-01-02T04:43:58.697500+06:00"
+    },
+    "insider-gaming.com/xbox-ceo-asha-sharma-video-game-ai-2027-post": {
+      "title": "XBOX CEO Believes Gaming Will Drive ‘Superintelligent’ AI in 2027",
+      "url": "https://insider-gaming.com/xbox-ceo-asha-sharma-video-game-ai-2027-post/",
+      "canonical": "insider-gaming.com/xbox-ceo-asha-sharma-video-game-ai-2027-post",
+      "published_dt": "2027-01-02T03:27:16+06:00",
+      "published_date": "2027-01-02T03:27:16+06:00",
+      "source": "Insider Gaming",
+      "region": "Gaming",
+      "excerpt": "In a new post on social media, XBOX CEO Asha Sharma has addressed the immediate future of gaming and the role that AI has to play. The post XBOX CEO Believes Gaming Will Drive ‘Superintelligent’ AI in 2027 appeared first on Insider Gaming .",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2027-01-02T04:32:29.976805+06:00",
+      "last_seen": "2027-01-02T04:32:29.976807+06:00",
+      "posted_at": "2027-01-02T04:43:46.756630+06:00"
+    },
+    "insider-gaming.com/spt-shut-down-battlestate-cease-and-desist": {
+      "title": "SPT Shutting Down As Battlestate Games Serves Cease-and-Desist Order",
+      "url": "https://insider-gaming.com/spt-shut-down-battlestate-cease-and-desist/",
+      "canonical": "insider-gaming.com/spt-shut-down-battlestate-cease-and-desist",
+      "published_dt": "2027-01-02T03:03:51+06:00",
+      "published_date": "2027-01-02T03:03:51+06:00",
+      "source": "Insider Gaming",
+      "region": "Gaming",
+      "excerpt": "Battlestate Games has reportedly issued a cease-and-desist notice to the team behind SPT, leading to the project shutting down (again). The post SPT Shutting Down As Battlestate Games Serves Cease-and-Desist Order appeared first on Insider Gaming .",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2027-01-02T04:32:29.976942+06:00",
+      "last_seen": "2027-01-02T04:32:29.976943+06:00",
+      "posted_at": "2027-01-02T04:43:41.767061+06:00"
+    },
+    "pushsquare.com/features/game-of-the-year-20-most-anticipated-ps5-games-of-2027": {
+      "title": "Game of the Year: 20 Most Anticipated PS5 Games of 2027",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-20-most-anticipated-ps5-games-of-2027",
+      "canonical": "pushsquare.com/features/game-of-the-year-20-most-anticipated-ps5-games-of-2027",
+      "published_dt": "2027-01-02T02:00:00+06:00",
+      "published_date": "2027-01-02T02:00:00+06:00",
+      "source": "Push Square",
+      "region": "Gaming",
+      "excerpt": "Another huge year for PS5. As has become a Push Square tradition, we're wrapping up our Game of the Year coverage by looking towards the future. Near the end of 2026, we asked the community to vote for their most anticipated PS5 games of 2027 — and thousands upon thousands of you answered the call. Read the full article on pushsquare.com",
+      "image": "https://images.pushsquare.com/7614f30d9730b/large.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2027-01-02T04:32:30.602771+06:00",
+      "last_seen": "2027-01-02T04:32:30.602774+06:00",
+      "posted_at": "2027-01-02T04:43:52.411216+06:00"
+    },
+    "siliconera.com/siliconeras-best-overall-game-of-the-year-2026": {
+      "title": "Siliconera’s Best Overall Game of the Year 2026",
+      "url": "https://www.siliconera.com/siliconeras-best-overall-game-of-the-year-2026/",
+      "canonical": "siliconera.com/siliconeras-best-overall-game-of-the-year-2026",
+      "published_dt": "2027-01-02T02:00:00+06:00",
+      "published_date": "2027-01-02T02:00:00+06:00",
+      "source": "Siliconera",
+      "region": "Gaming",
+      "excerpt": "There were some releases this year that captured the hearts of our staff, but one stood head and shoulders above the rest.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2027-01-02T04:32:31.466682+06:00",
+      "last_seen": "2027-01-02T04:32:31.466685+06:00",
+      "posted_at": "2027-01-02T04:44:09.949042+06:00"
     }
   },
   "events": {
-    "evt_8101ee56d72e42": {
-      "event_id": "evt_8101ee56d72e42",
-      "event_key": "xbox developer tools change",
-      "event_subject": "Xbox CEO announces changes to simplify game development",
-      "event_type": "other",
-      "event_frame": {
-        "event_key": "xbox developer tools change",
-        "subject": "Xbox CEO announces changes to simplify game development",
-        "event_type": "other",
-        "action": "announced",
-        "status": "published",
-        "modality": "unknown",
-        "game": "",
-        "franchise": "",
-        "institution": "Xbox",
-        "target": "developers",
-        "platforms": [],
-        "topic": "development"
-      },
-      "sources": [
-        "Insider Gaming"
-      ],
-      "event_sources": [
-        "Insider Gaming"
-      ],
-      "claims": [],
-      "importance_score": 48,
-      "coverage_score": 2,
-      "originality_score": 12,
-      "significance_score": 14,
-      "freshness_score": 10,
-      "source_trust_score": 10,
-      "headline": "Xbox Announces New Devkit Access and FSR Tools to Streamline Development",
-      "summary": "Xbox CEO Asha Sharma revealed updates that let retail consoles serve as devkits and provide AMD FSR 4.1.2 tools, aiming to speed game creation.",
-      "published_at": "2026-12-03T01:38:51+06:00",
-      "selected_at": "2026-12-02T22:32:30.803943+00:00",
-      "status": "published",
-      "message_id": 1162,
-      "published_versions": [
-        {
-          "published_at": "2026-12-02T22:32:30.803943+00:00",
-          "headline": "Xbox Announces New Devkit Access and FSR Tools to Streamline Development",
-          "claims": []
-        }
-      ]
-    },
-    "evt_5cedb898bc6346": {
-      "event_id": "evt_5cedb898bc6346",
-      "event_key": "riotgames second arena brazil",
-      "event_subject": "Riot Games opens second arena in Brazil for VCT and CBLOL",
-      "event_type": "other",
-      "event_frame": {
-        "event_key": "riotgames second arena brazil",
-        "subject": "Riot Games opens second arena in Brazil for VCT and CBLOL",
-        "event_type": "other",
-        "action": "opened",
-        "status": "announced",
-        "modality": "unknown",
-        "game": "",
-        "franchise": "",
-        "institution": "Riot Games",
-        "target": "Valorant, League of Legends",
-        "platforms": [],
-        "topic": "e‑sports"
-      },
-      "sources": [
-        "Insider Gaming"
-      ],
-      "event_sources": [
-        "Insider Gaming"
-      ],
-      "claims": [],
-      "importance_score": 44,
-      "coverage_score": 2,
-      "originality_score": 12,
-      "significance_score": 10,
-      "freshness_score": 10,
-      "source_trust_score": 10,
-      "headline": "Riot Games Opens Second São Paulo Arena for VCT and CBLOL",
-      "summary": "Riot Games will launch a second arena in São Paulo on January 14 2027, hosting VCT Americas Kickoff and the upcoming CBLOL Winter Split.",
-      "published_at": "2026-12-03T03:48:40+06:00",
-      "selected_at": "2026-12-02T22:32:35.752399+00:00",
-      "status": "published",
-      "message_id": 1163,
-      "published_versions": [
-        {
-          "published_at": "2026-12-02T22:32:35.752399+00:00",
-          "headline": "Riot Games Opens Second São Paulo Arena for VCT and CBLOL",
-          "claims": []
-        }
-      ]
-    },
-    "evt_ba64de950f053a": {
-      "event_id": "evt_ba64de950f053a",
-      "event_key": "genshin impact 7 3 special program",
-      "event_subject": "Genshin Impact 7.3 special program shows Tsaritsa on Friday",
-      "event_type": "other",
-      "event_frame": {
-        "event_key": "genshin impact 7 3 special program",
-        "subject": "Genshin Impact 7.3 special program shows Tsaritsa on Friday",
-        "event_type": "other",
-        "action": "aired",
-        "status": "upcoming",
-        "modality": "unknown",
-        "game": "Genshin Impact",
-        "franchise": "Genshin Impact",
-        "institution": "",
-        "target": "players",
-        "platforms": [],
-        "topic": "content"
-      },
-      "sources": [
-        "Siliconera"
-      ],
-      "event_sources": [
-        "Siliconera"
-      ],
-      "claims": [],
-      "importance_score": 38,
-      "coverage_score": 2,
-      "originality_score": 8,
-      "significance_score": 12,
-      "freshness_score": 10,
-      "source_trust_score": 6,
-      "headline": "Genshin Impact 7.3 Special Program Reveals Playable Tsaritsa Anastasya",
-      "summary": "HoYoVerse announced the December 4 live stream for Genshin Impact 7.3, showcasing the new Cryo Archon Tsaritsa Anastasya and other Snezhnaya content.",
-      "published_at": "2026-12-03T02:00:00+06:00",
-      "selected_at": "2026-12-02T22:32:41.545145+00:00",
-      "status": "published",
-      "message_id": 1164,
-      "published_versions": [
-        {
-          "published_at": "2026-12-02T22:32:41.545145+00:00",
-          "headline": "Genshin Impact 7.3 Special Program Reveals Playable Tsaritsa Anastasya",
-          "claims": []
-        }
-      ]
-    },
-    "evt_2c2bfa0e9acb7c": {
-      "event_id": "evt_2c2bfa0e9acb7c",
-      "event_key": "diablo4 season16 exploit disable",
-      "event_subject": "Diablo 4 season 16 disables popular leveling exploit",
-      "event_type": "patch",
-      "event_frame": {
-        "event_key": "diablo4 season16 exploit disable",
-        "subject": "Diablo 4 season 16 disables popular leveling exploit",
-        "event_type": "patch",
-        "action": "disabled",
-        "status": "implemented",
-        "modality": "unknown",
-        "game": "Diablo 4",
-        "franchise": "Diablo",
-        "institution": "Blizzard",
-        "target": "players",
-        "platforms": [],
-        "topic": "balance"
-      },
-      "sources": [
-        "GamesRadar+"
-      ],
-      "event_sources": [
-        "GamesRadar+"
-      ],
-      "claims": [],
-      "importance_score": 37,
-      "coverage_score": 2,
-      "originality_score": 8,
-      "significance_score": 11,
-      "freshness_score": 10,
-      "source_trust_score": 6,
-      "headline": "Blizzard Blocks Leveling Exploit in Diablo 4 Season 16",
-      "summary": "Blizzard has temporarily blocklisted the Sack of Ill Trinkets and its powerful Uniques, ending the early‑game boost that players exploited to speed‑level season 16.",
-      "published_at": "2026-12-03T01:26:12+06:00",
-      "selected_at": "2026-12-02T22:32:46.549482+00:00",
-      "status": "published",
-      "message_id": 1165,
-      "published_versions": [
-        {
-          "published_at": "2026-12-02T22:32:46.549482+00:00",
-          "headline": "Blizzard Blocks Leveling Exploit in Diablo 4 Season 16",
-          "claims": []
-        }
-      ]
-    },
-    "evt_0b90345e92a169": {
-      "event_id": "evt_0b90345e92a169",
-      "event_key": "secret mode state of decay3 publishing",
-      "event_subject": "Secret Mode takes publishing duties for State of Decay 3",
-      "event_type": "business",
-      "event_frame": {
-        "event_key": "secret mode state of decay3 publishing",
-        "subject": "Secret Mode takes publishing duties for State of Decay 3",
-        "event_type": "business",
-        "action": "assumed publishing",
-        "status": "reported",
-        "modality": "unknown",
-        "game": "State of Decay 3",
-        "franchise": "State of Decay",
-        "institution": "",
-        "target": "game",
-        "platforms": [],
-        "topic": "industry"
-      },
-      "sources": [
-        "TechRaptor"
-      ],
-      "event_sources": [
-        "TechRaptor"
-      ],
-      "claims": [],
-      "importance_score": 36,
-      "coverage_score": 2,
-      "originality_score": 8,
-      "significance_score": 10,
-      "freshness_score": 10,
-      "source_trust_score": 6,
-      "headline": "Secret Mode Takes Over Publishing for State of Decay 3",
-      "summary": "Secret Mode will publish State of Decay 3 after Microsoft divests Undead Labs, with Early Access on Steam and Xbox PC Game Preview starting March 2, 2027.",
-      "published_at": "2026-12-03T01:43:56+06:00",
-      "selected_at": "2026-12-02T22:32:52.195026+00:00",
-      "status": "published",
-      "message_id": 1166,
-      "published_versions": [
-        {
-          "published_at": "2026-12-02T22:32:52.195026+00:00",
-          "headline": "Secret Mode Takes Over Publishing for State of Decay 3",
-          "claims": []
-        }
-      ]
-    },
-    "evt_9c0b45967a4375": {
-      "event_id": "evt_9c0b45967a4375",
-      "event_key": "wow roguelite mode",
-      "event_subject": "World of Warcraft gets a roguelite game mode",
-      "event_type": "other",
-      "event_frame": {
-        "event_key": "wow roguelite mode",
-        "subject": "World of Warcraft gets a roguelite game mode",
-        "event_type": "other",
-        "action": "added",
-        "status": "reported",
-        "modality": "unknown",
-        "game": "World of Warcraft",
-        "franchise": "World of Warcraft",
-        "institution": "",
-        "target": "players",
-        "platforms": [],
-        "topic": "gameplay"
-      },
-      "sources": [
-        "adria.ign.com"
-      ],
-      "event_sources": [
-        "adria.ign.com"
-      ],
-      "claims": [],
-      "importance_score": 33,
-      "coverage_score": 2,
-      "originality_score": 5,
-      "significance_score": 13,
-      "freshness_score": 10,
-      "source_trust_score": 3,
-      "headline": "World of Warcraft introduces Talebound roguelite mode in 12.1.7 patch",
-      "summary": "The new Talebound mode lets players choose Witch, Slayer or Inquisitor classes to progress through four story loops while earning currency for their main retail characters.",
-      "published_at": "2026-12-03T01:30:44+06:00",
-      "selected_at": "2026-12-02T22:32:56.810228+00:00",
-      "status": "published",
-      "message_id": 1167,
-      "published_versions": [
-        {
-          "published_at": "2026-12-02T22:32:56.810228+00:00",
-          "headline": "World of Warcraft introduces Talebound roguelite mode in 12.1.7 patch",
-          "claims": []
-        }
-      ]
-    },
     "evt_cd8b3ddc7aa590": {
       "event_id": "evt_cd8b3ddc7aa590",
       "event_key": "playstation 5 preorder refurbished units hardware preorder",
@@ -13660,6 +13118,292 @@
           "claims": [
             "Cyberleek remains at large after 4 months of leaks"
           ]
+        }
+      ]
+    },
+    "evt_bd42a3e4688195": {
+      "event_id": "evt_bd42a3e4688195",
+      "event_key": "spt shutdown battlestate cease desist 2027",
+      "event_subject": "SPT project",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "spt shutdown battlestate cease desist 2027",
+        "subject": "SPT project",
+        "event_type": "other",
+        "action": "close",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Battlestate Games",
+        "target": "SPT team",
+        "platforms": [],
+        "topic": "legal cease-and-desist"
+      },
+      "sources": [
+        "Insider Gaming"
+      ],
+      "event_sources": [
+        "Insider Gaming"
+      ],
+      "claims": [],
+      "importance_score": 46,
+      "coverage_score": 2,
+      "originality_score": 12,
+      "significance_score": 12,
+      "freshness_score": 10,
+      "source_trust_score": 10,
+      "headline": "Battlestate Games Serves Cease‑and‑Desist, Shutting Down SPT Platforms",
+      "summary": "The SPT team announced the closure of sp-mod and sp‑tushonka sites after a new legal notice from Battlestate Games forced a cease‑and‑desist effective January 14, 2027.",
+      "published_at": "2027-01-02T03:03:51+06:00",
+      "selected_at": "2027-01-01T22:43:41.767086+00:00",
+      "status": "published",
+      "message_id": 1386,
+      "published_versions": [
+        {
+          "published_at": "2027-01-01T22:43:41.767086+00:00",
+          "headline": "Battlestate Games Serves Cease‑and‑Desist, Shutting Down SPT Platforms",
+          "claims": []
+        }
+      ]
+    },
+    "evt_3bb205f53a4bad": {
+      "event_id": "evt_3bb205f53a4bad",
+      "event_key": "xbox ceo ai statement 2027",
+      "event_subject": "Xbox CEO Asha Sharma",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "xbox ceo ai statement 2027",
+        "subject": "Xbox CEO Asha Sharma",
+        "event_type": "other",
+        "action": "comment",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Xbox",
+        "target": "gaming industry",
+        "platforms": [],
+        "topic": "AI in gaming"
+      },
+      "sources": [
+        "Insider Gaming"
+      ],
+      "event_sources": [
+        "Insider Gaming"
+      ],
+      "claims": [],
+      "importance_score": 42,
+      "coverage_score": 2,
+      "originality_score": 12,
+      "significance_score": 8,
+      "freshness_score": 10,
+      "source_trust_score": 10,
+      "headline": "Xbox CEO Predicts Superintelligent AI Transforming Gaming by 2027",
+      "summary": "Asha Sharma says AI will flood the market with new titles, driving cheaper hardware and reshaping development economics, even as discovery costs rise.",
+      "published_at": "2027-01-02T03:27:16+06:00",
+      "selected_at": "2027-01-01T22:43:46.756655+00:00",
+      "status": "published",
+      "message_id": 1387,
+      "published_versions": [
+        {
+          "published_at": "2027-01-01T22:43:46.756655+00:00",
+          "headline": "Xbox CEO Predicts Superintelligent AI Transforming Gaming by 2027",
+          "claims": []
+        }
+      ]
+    },
+    "evt_c1ef64f79a23a9": {
+      "event_id": "evt_c1ef64f79a23a9",
+      "event_key": "pushsquare ps5 2027 anticipation poll",
+      "event_subject": "Push Square community poll",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "pushsquare ps5 2027 anticipation poll",
+        "subject": "Push Square community poll",
+        "event_type": "other",
+        "action": "publish",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "PS5",
+        "institution": "Push Square",
+        "target": "gaming community",
+        "platforms": [
+          "PS5"
+        ],
+        "topic": "most anticipated games"
+      },
+      "sources": [
+        "Push Square"
+      ],
+      "event_sources": [
+        "Push Square"
+      ],
+      "claims": [],
+      "importance_score": 36,
+      "coverage_score": 2,
+      "originality_score": 10,
+      "significance_score": 6,
+      "freshness_score": 10,
+      "source_trust_score": 8,
+      "headline": "Push Square Reveals Top 20 Most Anticipated PS5 Games for 2027",
+      "summary": "Community voting identified God of War Laufey, Final Fantasy 7 Revelation, and Resident Evil Veronica among the most eagerly awaited PS5 releases in 2027.",
+      "published_at": "2027-01-02T02:00:00+06:00",
+      "selected_at": "2027-01-01T22:43:52.411238+00:00",
+      "status": "published",
+      "message_id": 1388,
+      "published_versions": [
+        {
+          "published_at": "2027-01-01T22:43:52.411238+00:00",
+          "headline": "Push Square Reveals Top 20 Most Anticipated PS5 Games for 2027",
+          "claims": []
+        }
+      ]
+    },
+    "evt_485895c376b070": {
+      "event_id": "evt_485895c376b070",
+      "event_key": "polygon streaming tv guide jan1 2027",
+      "event_subject": "Streaming TV shows",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "polygon streaming tv guide jan1 2027",
+        "subject": "Streaming TV shows",
+        "event_type": "other",
+        "action": "list",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Polygon",
+        "target": "viewers",
+        "platforms": [
+          "Netflix",
+          "Paramount",
+          "Peacock"
+        ],
+        "topic": "TV recommendations"
+      },
+      "sources": [
+        "Polygon"
+      ],
+      "event_sources": [
+        "Polygon"
+      ],
+      "claims": [],
+      "importance_score": 33,
+      "coverage_score": 2,
+      "originality_score": 10,
+      "significance_score": 3,
+      "freshness_score": 10,
+      "source_trust_score": 8,
+      "headline": "Weekend Streaming Picks: Thriller, Anime, and Reality Hits",
+      "summary": "Eight fresh series debut on Netflix, Peacock, Paramount, and Crunchyroll this weekend, offering thrillers, comedy, anime, and reality TV for binge‑watchers.",
+      "published_at": "2027-01-02T03:00:21+06:00",
+      "selected_at": "2027-01-01T22:43:58.697522+00:00",
+      "status": "published",
+      "message_id": 1389,
+      "published_versions": [
+        {
+          "published_at": "2027-01-01T22:43:58.697522+00:00",
+          "headline": "Weekend Streaming Picks: Thriller, Anime, and Reality Hits",
+          "claims": []
+        }
+      ]
+    },
+    "evt_7668e9989a6ce1": {
+      "event_id": "evt_7668e9989a6ce1",
+      "event_key": "polygon streaming movies guide jan1 2027",
+      "event_subject": "Streaming movies",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "polygon streaming movies guide jan1 2027",
+        "subject": "Streaming movies",
+        "event_type": "other",
+        "action": "list",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Polygon",
+        "target": "viewers",
+        "platforms": [
+          "Netflix",
+          "Prime Video",
+          "Hulu"
+        ],
+        "topic": "movie recommendations"
+      },
+      "sources": [
+        "Polygon"
+      ],
+      "event_sources": [
+        "Polygon"
+      ],
+      "claims": [],
+      "importance_score": 33,
+      "coverage_score": 2,
+      "originality_score": 10,
+      "significance_score": 3,
+      "freshness_score": 10,
+      "source_trust_score": 8,
+      "headline": "Weekend Streaming Picks: Spider-Man: Brand New Day, Your Mother Your Mother Your Mother, and More",
+      "summary": "Polygon highlights ten fresh streaming releases across Netflix, Prime Video, and VOD, offering diverse genres for weekend binge‑watching.",
+      "published_at": "2027-01-02T04:00:21+06:00",
+      "selected_at": "2027-01-01T22:44:04.468519+00:00",
+      "status": "published",
+      "message_id": 1390,
+      "published_versions": [
+        {
+          "published_at": "2027-01-01T22:44:04.468519+00:00",
+          "headline": "Weekend Streaming Picks: Spider-Man: Brand New Day, Your Mother Your Mother Your Mother, and More",
+          "claims": []
+        }
+      ]
+    },
+    "evt_58e6ef802c89dc": {
+      "event_id": "evt_58e6ef802c89dc",
+      "event_key": "siliconera best game 2026",
+      "event_subject": "Siliconera award",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "siliconera best game 2026",
+        "subject": "Siliconera award",
+        "event_type": "other",
+        "action": "announce",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Siliconera",
+        "target": "readers",
+        "platforms": [],
+        "topic": "best overall game of 2026"
+      },
+      "sources": [
+        "Siliconera"
+      ],
+      "event_sources": [
+        "Siliconera"
+      ],
+      "claims": [],
+      "importance_score": 31,
+      "coverage_score": 2,
+      "originality_score": 8,
+      "significance_score": 5,
+      "freshness_score": 10,
+      "source_trust_score": 6,
+      "headline": "Pokemon Pokopia Crowned Siliconera’s Best Overall Game of 2026",
+      "summary": "Siliconera’s staff selected Pokemon Pokopia as the overall Game of the Year, praising its polished gameplay and expansive creative freedom.",
+      "published_at": "2027-01-02T02:00:00+06:00",
+      "selected_at": "2027-01-01T22:44:09.949065+00:00",
+      "status": "published",
+      "message_id": 1391,
+      "published_versions": [
+        {
+          "published_at": "2027-01-01T22:44:09.949065+00:00",
+          "headline": "Pokemon Pokopia Crowned Siliconera’s Best Overall Game of 2026",
+          "claims": []
         }
       ]
     }
@@ -308919,15 +308663,333 @@
         "total": 33
       },
       "last_seen": "2027-01-01T22:23:01.166627+06:00"
+    },
+    "evt_bd42a3e4688195": {
+      "event_id": "evt_bd42a3e4688195",
+      "event_key": "spt shutdown battlestate cease desist 2027",
+      "event_subject": "SPT project",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "spt shutdown battlestate cease desist 2027",
+        "subject": "SPT project",
+        "event_type": "other",
+        "action": "close",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Battlestate Games",
+        "target": "SPT team",
+        "platforms": [],
+        "topic": "legal cease-and-desist"
+      },
+      "modality": "unknown",
+      "topic": "legal cease-and-desist",
+      "institution": "Battlestate Games",
+      "sources": [
+        "Insider Gaming"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 46,
+      "score_breakdown": {
+        "significance": 12,
+        "coverage": 2,
+        "originality": 12,
+        "freshness": 10,
+        "source_trust": 10,
+        "total": 46
+      },
+      "last_seen": "2027-01-02T04:33:38.290598+06:00"
+    },
+    "evt_3bb205f53a4bad": {
+      "event_id": "evt_3bb205f53a4bad",
+      "event_key": "xbox ceo ai statement 2027",
+      "event_subject": "Xbox CEO Asha Sharma",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "xbox ceo ai statement 2027",
+        "subject": "Xbox CEO Asha Sharma",
+        "event_type": "other",
+        "action": "comment",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Xbox",
+        "target": "gaming industry",
+        "platforms": [],
+        "topic": "AI in gaming"
+      },
+      "modality": "unknown",
+      "topic": "AI in gaming",
+      "institution": "Xbox",
+      "sources": [
+        "Insider Gaming"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 42,
+      "score_breakdown": {
+        "significance": 8,
+        "coverage": 2,
+        "originality": 12,
+        "freshness": 10,
+        "source_trust": 10,
+        "total": 42
+      },
+      "last_seen": "2027-01-02T04:33:38.290613+06:00"
+    },
+    "evt_c1ef64f79a23a9": {
+      "event_id": "evt_c1ef64f79a23a9",
+      "event_key": "pushsquare ps5 2027 anticipation poll",
+      "event_subject": "Push Square community poll",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "pushsquare ps5 2027 anticipation poll",
+        "subject": "Push Square community poll",
+        "event_type": "other",
+        "action": "publish",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "PS5",
+        "institution": "Push Square",
+        "target": "gaming community",
+        "platforms": [
+          "PS5"
+        ],
+        "topic": "most anticipated games"
+      },
+      "modality": "unknown",
+      "topic": "most anticipated games",
+      "institution": "Push Square",
+      "sources": [
+        "Push Square"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 36,
+      "score_breakdown": {
+        "significance": 6,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 36
+      },
+      "last_seen": "2027-01-02T04:33:38.290618+06:00"
+    },
+    "evt_ab835499237e75": {
+      "event_id": "evt_ab835499237e75",
+      "event_key": "dressmaker feature story 2026",
+      "event_subject": "Dressmaker",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "dressmaker feature story 2026",
+        "subject": "Dressmaker",
+        "event_type": "other",
+        "action": "profile",
+        "status": "published",
+        "modality": "unknown",
+        "game": "Dressmaker",
+        "franchise": "Dressmaker",
+        "institution": "GameSpot",
+        "target": "readers",
+        "platforms": [],
+        "topic": "sewing and family"
+      },
+      "modality": "unknown",
+      "topic": "sewing and family",
+      "institution": "GameSpot",
+      "sources": [
+        "GameSpot"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 35,
+      "score_breakdown": {
+        "significance": 5,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 35
+      },
+      "last_seen": "2027-01-02T04:33:38.290621+06:00"
+    },
+    "evt_58e6ef802c89dc": {
+      "event_id": "evt_58e6ef802c89dc",
+      "event_key": "siliconera best game 2026",
+      "event_subject": "Siliconera award",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "siliconera best game 2026",
+        "subject": "Siliconera award",
+        "event_type": "other",
+        "action": "announce",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Siliconera",
+        "target": "readers",
+        "platforms": [],
+        "topic": "best overall game of 2026"
+      },
+      "modality": "unknown",
+      "topic": "best overall game of 2026",
+      "institution": "Siliconera",
+      "sources": [
+        "Siliconera"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 31,
+      "score_breakdown": {
+        "significance": 5,
+        "coverage": 2,
+        "originality": 8,
+        "freshness": 10,
+        "source_trust": 6,
+        "total": 31
+      },
+      "last_seen": "2027-01-02T04:33:38.290625+06:00"
+    },
+    "evt_49e6f619ffca8e": {
+      "event_id": "evt_49e6f619ffca8e",
+      "event_key": "steam weekly free games jan1 2027",
+      "event_subject": "Steam",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "steam weekly free games jan1 2027",
+        "subject": "Steam",
+        "event_type": "other",
+        "action": "list",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Valve",
+        "target": "players",
+        "platforms": [
+          "PC"
+        ],
+        "topic": "free games"
+      },
+      "modality": "unknown",
+      "topic": "free games",
+      "institution": "Valve",
+      "sources": [
+        "Polygon"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 34,
+      "score_breakdown": {
+        "significance": 4,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 34
+      },
+      "last_seen": "2027-01-02T04:33:38.290628+06:00"
+    },
+    "evt_485895c376b070": {
+      "event_id": "evt_485895c376b070",
+      "event_key": "polygon streaming tv guide jan1 2027",
+      "event_subject": "Streaming TV shows",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "polygon streaming tv guide jan1 2027",
+        "subject": "Streaming TV shows",
+        "event_type": "other",
+        "action": "list",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Polygon",
+        "target": "viewers",
+        "platforms": [
+          "Netflix",
+          "Paramount",
+          "Peacock"
+        ],
+        "topic": "TV recommendations"
+      },
+      "modality": "unknown",
+      "topic": "TV recommendations",
+      "institution": "Polygon",
+      "sources": [
+        "Polygon"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 33,
+      "score_breakdown": {
+        "significance": 3,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 33
+      },
+      "last_seen": "2027-01-02T04:33:38.290631+06:00"
+    },
+    "evt_7668e9989a6ce1": {
+      "event_id": "evt_7668e9989a6ce1",
+      "event_key": "polygon streaming movies guide jan1 2027",
+      "event_subject": "Streaming movies",
+      "event_type": "other",
+      "event_frame": {
+        "event_key": "polygon streaming movies guide jan1 2027",
+        "subject": "Streaming movies",
+        "event_type": "other",
+        "action": "list",
+        "status": "published",
+        "modality": "unknown",
+        "game": "",
+        "franchise": "",
+        "institution": "Polygon",
+        "target": "viewers",
+        "platforms": [
+          "Netflix",
+          "Prime Video",
+          "Hulu"
+        ],
+        "topic": "movie recommendations"
+      },
+      "modality": "unknown",
+      "topic": "movie recommendations",
+      "institution": "Polygon",
+      "sources": [
+        "Polygon"
+      ],
+      "source_count": 1,
+      "independent_source_count": 1,
+      "claims": [],
+      "importance_score": 33,
+      "score_breakdown": {
+        "significance": 3,
+        "coverage": 2,
+        "originality": 10,
+        "freshness": 10,
+        "source_trust": 8,
+        "total": 33
+      },
+      "last_seen": "2027-01-02T04:33:38.290634+06:00"
     }
   },
   "posted_event_ids": [
-    "evt_01e08a66e8a222",
-    "evt_09df3110db785b",
-    "evt_02d1509207bc07",
-    "evt_ccb44189cd9aaa",
-    "evt_846649f40d89e1",
-    "evt_eb35a77be69265",
     "evt_917a6e17874110",
     "evt_088e28bf15bc3e",
     "evt_322eca4257e137",
@@ -309421,13 +309483,15 @@
     "evt_6e8a7ee357ed23",
     "evt_483cc148f99719",
     "evt_9f52860cc2904d",
-    "evt_9055106efb3cd8"
+    "evt_9055106efb3cd8",
+    "evt_bd42a3e4688195",
+    "evt_3bb205f53a4bad",
+    "evt_c1ef64f79a23a9",
+    "evt_485895c376b070",
+    "evt_7668e9989a6ce1",
+    "evt_58e6ef802c89dc"
   ],
   "recent_titles": [
-    "gears of war e day launches legacy season with classic maps modes skins",
-    "canadian mp pushes government funding to rescue bioware from ea",
-    "ratchet clank ranger rumble mobile game shuts down before global launch",
-    "nier automata update swells file size to 366 gb square enix investigates",
     "bit reactor lays off staff after furloughs amid zero company turmoil",
     "xbox tests phone as controller feature for smart tv cloud gaming",
     "ananta announces free to play open world launch on jan 15 2027",
@@ -309827,10 +309891,16 @@
     "russian government labels 4a games undesirable ahead of metro 2039 launch",
     "playstation plus january lineup adds ghost of yotei legends kena bridge of spirits more",
     "skyblivion release date set for march 20 2027 fans celebrate",
-    "cyberleek s gta 6 leak threatens take two s 3 79 billion launch"
+    "cyberleek s gta 6 leak threatens take two s 3 79 billion launch",
+    "battlestate games serves cease and desist shutting down spt platforms",
+    "xbox ceo predicts superintelligent ai transforming gaming by 2027",
+    "push square reveals top 20 most anticipated ps5 games for 2027",
+    "weekend streaming picks thriller anime and reality hits",
+    "weekend streaming picks spider man brand new day your mother your mother your mother and more",
+    "pokemon pokopia crowned siliconera s best overall game of 2026"
   ],
   "category_coverage": {
-    "Game Updates": "2027-01-01T22:26:07.176281+06:00",
+    "Game Updates": "2027-01-02T04:44:09.949085+06:00",
     "Major Releases": "2027-01-01T22:26:12.655267+06:00",
     "Steam": "2026-11-10T23:08:27.321312+06:00",
     "Xbox": "2026-10-20T21:50:12.177319+06:00",
